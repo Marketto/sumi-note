@@ -1,0 +1,24 @@
+{
+  "name": "sumi-note",
+  "private": true,
+  "type": "module",
+  "description": "Note con sync su Dropbox, Google Drive e OneDrive; import da Keep e Note di Apple",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs && node tools/i18n-check.mjs && node tools/legal-check.mjs && node tools/privacy-check.mjs",
+    "check": "node tools/i18n-check.mjs --tutte && node tools/legal-check.mjs --tutte && npm run ui",
+    "ui": "node tools/ui-audit.mjs",
+    "icons": "node tools/icons.mjs",
+    "font": "node tools/build-font.mjs",
+    "serve": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright": "^1.49.0",
+    "potrace": "^2.1.8",
+    "sharp": "^0.35.5",
+    "svg2ttf": "^6.1.0",
+    "svgicons2svgfont": "^15.0.1",
+    "ttf2woff2": "^8.0.1"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,28 @@
+{
+  "model": "sonnet",
+  "extraKnownMarketplaces": {
+    "app-forge": {
+      "source": {
+        "source": "github",
+        "repo": "Marketto/app-forge"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "app-forge@app-forge": true
+  },
+  "permissions": {
+    "allow": [
+      "Bash(node --test:*)",
+      "Bash(node tools/:*)",
+      "Bash(npm test:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)"
+    ],
+    "deny": [
+      "Read(vendor/**)",
+      "Read(./.env*)",
+      "Read(./config.local.js)"
+    ]
+  }
+}

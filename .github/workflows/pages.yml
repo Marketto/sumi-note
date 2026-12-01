@@ -9,11 +9,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      # Pubblica la cartella site/ se esiste, altrimenti la radice del repo.
-      - id: dir
-        run: if [ -d site ]; then echo "path=site" >> "$GITHUB_OUTPUT"; else echo "path=." >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test tests/*.test.mjs
+      - run: node tools/privacy-check.mjs
+      # R08 e R14: tutte le lingue e testi legali adattati all'app, altrimenti non si pubblica.
+      - run: node tools/i18n-check.mjs --tutte
+      - run: node tools/legal-check.mjs --tutte
+      - name: Prepara il sito
+        run: |
+          [ -f icons/icon-192.png ] || { echo "::error::Mancano le icone: lancia npm run icons e fai commit di icons/"; exit 1; }
+          V=$(grep -oP 'APP_VERSION = "\K[^"]+' js/version.js)
+          mkdir _site && cp -r index.html manifest.webmanifest sw.js css js fonts locales icons _site/
+          for d in vendor assets proposte; do [ -d $d ] && cp -r $d _site/ || true; done
+          sed -i "s/const VERSION = \"dev\"/const VERSION = \"$V\"/" _site/sw.js
+          touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
-        with: { path: "${{ steps.dir.outputs.path }}" }
   deploy:
     needs: build
     runs-on: ubuntu-latest

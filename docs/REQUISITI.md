@@ -1,0 +1,42 @@
+# Requisiti di Sumi Note
+
+Ogni richiesta diventa prima una voce qui (`R-AREA-nn`), poi codice.
+
+Sumi Note: note in stile Evernote (taccuini, etichette, ricerca) che restano sul dispositivo
+e si sincronizzano, se l'utente vuole, sul **suo** cloud. Mascotte: Sumi, seppia giallo limone (#ffe36e).
+
+## NOTE — Note e organizzazione
+- R-NOTE-01 Creare, modificare, eliminare note: titolo + testo in Markdown semplice, liste di controllo, immagini allegate. (R12)
+- R-NOTE-02 Taccuini (cartelle) ed etichette; nota fissata in alto. (R12)
+- R-NOTE-03 Ricerca veloce in titolo, testo ed etichette, anche offline. (R06)
+- R-NOTE-04 Cestino con ripristino per 30 giorni. (R12)
+- R-NOTE-05 Salvataggio automatico mentre si scrive, anche a `visibilitychange`. (R06)
+
+## DATI — Archivio e sync (R18)
+- R-DATI-01 Archivio locale in IndexedDB; ogni nota ha id, data di modifica e versione per la sync.
+- R-DATI-02 Sync facoltativa su Dropbox, Google Drive, OneDrive (OAuth PKCE nel browser, nessun server nostro). Una nota = un file `.md` con intestazione YAML in una cartella `Sumi Note/` del cloud dell'utente, così le note restano leggibili anche senza l'app.
+- R-DATI-03 Conflitti: vince la modifica più recente; l'altra versione resta come «copia in conflitto». Mai cancellare senza traccia.
+- R-DATI-04 Più cloud insieme possibili; uno è il «principale».
+- R-DATI-05 Esporta tutto in `.zip` di `.md` e importa da `.zip`/`.md`/`.txt`.
+
+## IMP — Import da Google Keep e Note di Apple (R18)
+- R-IMP-01 Google Keep: import dello zip di Google Takeout (JSON + allegati), con etichette, colori e liste. Keep non ha API pubbliche per account personali: niente scrittura su Keep.
+- R-IMP-02 Note di Apple: import di file `.txt`/`.md`/`.html` (esportati o salvati con un Comando rapido di iOS); export in `.md` reimportabile. Nessuna API web per iCloud Note.
+- R-IMP-03 Import con anteprima e conteggio; nessun doppione (stesso titolo + testo).
+
+## PRI — Privacy
+- R-PRI-01 I dati restano sul dispositivo e sul cloud scelto dall'utente; nessun server nostro. (R20)
+- R-PRI-02 Token di accesso solo in locale, revocabili da Impostazioni → «Scollega». (R14)
+
+## APP — Installazione
+- R-APP-01 Installabile come PWA, funziona offline dopo il primo caricamento. (R05, R06)
+- R-APP-02 Si aggiorna da sola quando esce una nuova versione. (R06)
+
+## UI
+- R-UI-01 Temi chiaro, scuro, alto contrasto, daltonici; contrasto AA, bersagli ≥ 44 px. (R09, R10)
+- R-UI-02 Sumi commenta le azioni con frasi brevi e gentili (nota salvata, sync fatta, cestino vuoto…), cambia colore con l'umore come le seppie vere. (R01, R02)
+- R-UI-03 Schermate: Note (elenco + ricerca), Nota (editor), Taccuini, Sync, Impostazioni. (R12)
+- R-UI-04 Musica a tema mare, spenta finché non si accende. (R16)
+
+## I18N
+- R-I18N-01 Ogni testo visibile è tradotto in tutte le 42 lingue. (R08)
