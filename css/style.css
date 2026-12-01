@@ -143,14 +143,26 @@ details summary { cursor: pointer; min-height: var(--tap); display: flex; align-
 .tour-dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--line); }
 .tour-dots i.on { background: var(--accent); }
 
-/* Mascotte: respiro, ciglia, salto. Spente da «riduci movimento». */
-.m-body { transform-origin: 60px 104px; animation: breathe 3.6s ease-in-out infinite; }
-.m-eyes { transform-origin: 60px 62px; animation: blink 5.2s infinite; }
-.m-pupils { transition: transform .12s ease-out; }
-.jump { animation: jump .55s cubic-bezier(.3, 1.6, .5, 1); }
-@keyframes breathe { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.025, .975); } }
-@keyframes blink { 0%, 93%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
-@keyframes jump { 0% { transform: translateY(0) scale(1); } 30% { transform: translateY(-14px) scale(1.04, .96); } 60% { transform: translateY(0) scale(.97, 1.03); } 100% { transform: none; } }
+/* Mascotte (R01–R02): movimenti fluidi e realistici. Easing morbidi (mai lineari), parti secondarie sfalsate
+   (braccine, pinna, cromatofori), salto con anticipazione, schiacciamento e assestamento. --t tiene la fase al cambio di stato.
+   Spente da «riduci movimento». */
+:root { --t: 0s; --ease: cubic-bezier(.45, 0, .55, 1); }
+.m-body { transform-origin: 60px 100px; animation: m-float 4.8s var(--ease) var(--t) infinite; }
+.m-ground { transform-box: fill-box; transform-origin: center; animation: m-ground 4.8s var(--ease) var(--t) infinite; }
+.m-eyes { transform-box: fill-box; transform-origin: center; animation: m-blink 6.4s var(--t) infinite; }
+.m-arm { animation: m-sway 1.6s var(--ease) calc(var(--t) + var(--d, 0s)) infinite alternate; }
+.m-spots circle { transform-box: fill-box; transform-origin: center; animation: m-chroma 3.6s var(--ease) calc(var(--t) + var(--d, 0s)) infinite; }
+.mascot svg[data-mood="wow"] .m-spots circle { animation-duration: 1.2s; }
+.mascot svg[data-mood="sleep"] .m-body { animation-duration: 7s; }
+.jump { transform-origin: 50% 92%; animation: m-jump .75s cubic-bezier(.33, 0, .2, 1); }
+@keyframes m-float { 0%, 100% { transform: translateY(0) scale(1.012, .988); } 50% { transform: translateY(-3px) scale(.992, 1.01); } }
+@keyframes m-ground { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(.88); opacity: .7; } }
+@keyframes m-blink { 0%, 44%, 48%, 90%, 100% { transform: scaleY(1); animation-timing-function: ease-in; }
+  46%, 92%, 96% { transform: scaleY(.08); animation-timing-function: ease-out; } 94%, 98% { transform: scaleY(1); } }
+@keyframes m-sway { from { transform: rotate(-5deg); } to { transform: rotate(6deg); } }
+@keyframes m-chroma { 0%, 100% { opacity: .25; transform: scale(.8); } 50% { opacity: .8; transform: scale(1.15); } }
+@keyframes m-jump { 0% { transform: none; } 16% { transform: translateY(2px) scale(1.08, .9); } 42% { transform: translateY(-16px) scale(.94, 1.08); }
+  58% { transform: translateY(-18px) scale(1, 1); } 78% { transform: translateY(0) scale(1.07, .92); } 90% { transform: scale(.98, 1.02); } 100% { transform: none; } }
 .pop { animation: pop .35s ease-out; }
 @keyframes pop { from { transform: scale(.94); opacity: .4; } to { transform: none; opacity: 1; } }
 .tour .pop { animation: none; }
