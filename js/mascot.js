@@ -1,6 +1,6 @@
 // R01: Sumi, seppia giallo limone con la matita. UNICA fonte della mascotte: la usano la pagina (js/mascot-live.js) e tools/icons.mjs.
 // Funzione pura (niente DOM): restituisce l'SVG. Gruppi animati: m-body (respiro), m-eyes (ciglia), m-pupils (occhi che seguono),
-// m-arm (braccine che ondeggiano sfalsate), m-spots (cromatofori che pulsano), pinna ondulata con <animate> (in pausa con «riduci movimento»).
+// m-sway (braccine che ondeggiano sfalsate), m-spots (cromatofori che pulsano), pinna ondulata con <animate> (in pausa con «riduci movimento»).
 export const COLORS = {
   light: "#fff7c9", body: "#ffe36e", shade: "#f5bd45", fin: "#ffd25a", finEdge: "#ff9fbe",
   stripe: "#f0ad35", spot: "#f29a3a", ink: "#4a3550", iris: "#7b4a8f", cheek: "#ff8fb0", shine: "#ffffff",
@@ -22,7 +22,7 @@ export function finPath(phase = 0, cx = 60, cy = 54, rx = 45, ry = 30, waves = 8
 }
 
 // Braccino affusolato con punta tonda e due ventose.
-const arm = (x, len, rot, delay, id) => `<g transform="rotate(${rot} ${x} 74)"><g class="m-arm" style="transform-origin:${x}px 74px;--d:${delay}s">
+const arm = (x, len, rot, delay, id) => `<g transform="rotate(${rot} ${x} 74)"><g class="m-sway" style="transform-origin:${x}px 74px;--d:${delay}s">
   <path d="M${x - 5.5} 72C${x - 5.5} ${74 + len * .55} ${x - 4} ${74 + len} ${x} ${74 + len}C${x + 4} ${74 + len} ${x + 5.5} ${74 + len * .55} ${x + 5.5} 72Z" fill="url(#${id}-arm)" stroke="${COLORS.ink}" stroke-width="2.6" stroke-linejoin="round"/>
   <circle cx="${x}" cy="${74 + len - 5}" r="1.6" fill="#fff3c4" opacity=".85"/><circle cx="${x}" cy="${74 + len - 10}" r="1.3" fill="#fff3c4" opacity=".7"/></g></g>`;
 

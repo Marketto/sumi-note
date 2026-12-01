@@ -18,6 +18,7 @@ e si sincronizzano, se l'utente vuole, sul **suo** cloud. Mascotte: Sumi, seppia
 - R-DATI-03 Conflitti: vince la modifica più recente; l'altra versione resta come «copia in conflitto». Mai cancellare senza traccia.
 - R-DATI-04 Più cloud insieme possibili; uno è il «principale».
 - R-DATI-05 Esporta tutto in `.zip` di `.md` e importa da `.zip`/`.md`/`.txt`.
+- R-DATI-06 Permessi minimi, come promesso nella privacy (R14): Dropbox «App folder», Google Drive `drive.file`, OneDrive `Files.ReadWrite.AppFolder`. Token solo in locale.
 
 ## IMP — Import da Google Keep e Note di Apple (R18)
 - R-IMP-01 Google Keep: import dello zip di Google Takeout (JSON + allegati), con etichette, colori e liste. Keep non ha API pubbliche per account personali: niente scrittura su Keep.

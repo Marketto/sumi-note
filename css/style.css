@@ -150,7 +150,7 @@ details summary { cursor: pointer; min-height: var(--tap); display: flex; align-
 .m-body { transform-origin: 60px 100px; animation: m-float 4.8s var(--ease) var(--t) infinite; }
 .m-ground { transform-box: fill-box; transform-origin: center; animation: m-ground 4.8s var(--ease) var(--t) infinite; }
 .m-eyes { transform-box: fill-box; transform-origin: center; animation: m-blink 6.4s var(--t) infinite; }
-.m-arm { animation: m-sway 1.6s var(--ease) calc(var(--t) + var(--d, 0s)) infinite alternate; }
+.m-sway { animation: m-sway 1.6s var(--ease) calc(var(--t) + var(--d, 0s)) infinite alternate; }
 .m-spots circle { transform-box: fill-box; transform-origin: center; animation: m-chroma 3.6s var(--ease) calc(var(--t) + var(--d, 0s)) infinite; }
 .mascot svg[data-mood="wow"] .m-spots circle { animation-duration: 1.2s; }
 .mascot svg[data-mood="sleep"] .m-body { animation-duration: 7s; }

@@ -2,13 +2,13 @@
   "title": "Informativa privacy e condizioni d'uso di Sumi Note",
   "updated": "Versione {v}",
   "summary": [
-    "I dati che inserisci restano su questo dispositivo: lo sviluppatore non li riceve e non li vede.",
-    "Non servono account e non ci sono pubblicità.",
+    "Le note restano su questo dispositivo. Se colleghi Dropbox, Google Drive o OneDrive, vengono copiate solo nel tuo account: lo sviluppatore non le riceve e non le vede.",
+    "Non serve un account Sumi Note e non ci sono pubblicità.",
     "Le statistiche anonime d'uso sono facoltative e puoi spegnerle quando vuoi dalle Impostazioni.",
     "Usi l'app sotto la tua responsabilità: leggi lo scarico di responsabilità qui sotto."
   ],
   "disclaimerTitle": "Scarico di responsabilità",
-  "disclaimer": "L'app è fornita gratuitamente «così com'è», senza garanzie di alcun tipo. Installandola e usandola sul tuo dispositivo accetti che lo sviluppatore non risponde di danni diretti o indiretti, perdita di dati, malfunzionamenti del dispositivo o decisioni prese in base a quanto mostrato dall'app. Fai copie dei dati importanti con la funzione di esportazione.",
+  "disclaimer": "L'app è fornita gratuitamente «così com'è», senza garanzie di alcun tipo. Installandola e usandola sul tuo dispositivo accetti che lo sviluppatore non risponde di danni diretti o indiretti, perdita o alterazione di note (anche per errori di sincronizzazione o di importazione), malfunzionamenti del dispositivo o dei servizi cloud collegati. Fai copie regolari delle note importanti con la funzione di esportazione.",
   "approve": "Approvo in modo specifico lo scarico di responsabilità (artt. 1341 e 1342 del Codice civile).",
   "privacy": [
     [
@@ -17,7 +17,7 @@
     ],
     [
       "p",
-      "Sumi Note è un'app gratuita e open source sviluppata da Marketto a titolo non professionale. Lo sviluppatore non riceve e non conserva i dati che inserisci: il trattamento avviene sul tuo dispositivo per finalità personali o domestiche (art. 2, par. 2, lett. c del Regolamento UE 2016/679). Per domande: github.com/Marketto/sumi-note/issues."
+      "Sumi Note è un'app gratuita e open source sviluppata da Marketto a titolo non professionale. Lo sviluppatore non riceve e non conserva le tue note: il trattamento avviene sul tuo dispositivo e nel cloud che scegli tu, per finalità personali o domestiche (art. 2, par. 2, lett. c del Regolamento UE 2016/679). Per domande: github.com/Marketto/sumi-note/issues."
     ],
     [
       "h",
@@ -25,23 +25,39 @@
     ],
     [
       "p",
-      "I dati che inserisci e le impostazioni (lingua, tema, consensi) sono salvati solo nella memoria del browser su questo dispositivo. Li cancelli eliminando i dati del sito dal browser o disinstallando l'app."
+      "Note (titoli, testi, liste, immagini allegate), taccuini, etichette e impostazioni (lingua, tema, consensi) sono salvati solo nella memoria del browser su questo dispositivo. Li cancelli eliminando le note, svuotando il cestino, eliminando i dati del sito dal browser o disinstallando l'app."
     ],
     [
       "h",
-      "3. Servizi esterni"
+      "3. Sincronizzazione con il tuo cloud"
     ],
     [
       "p",
-      "L'app è pubblicata su GitHub Pages (GitHub Inc.), che riceve come ogni sito i dati tecnici della richiesta (indirizzo IP, browser, data e ora). Se acconsenti alle statistiche, l'app invia a GoatCounter solo il nome di eventi anonimi (es. «apertura»), senza cookie e senza identificativi. [Aggiungi qui ogni altro servizio usato dall'app, ad esempio il cloud scelto per il salvataggio.]"
+      "La sincronizzazione è facoltativa. Se colleghi Dropbox (Dropbox Inc.), Google Drive (Google LLC) o OneDrive (Microsoft Corporation), l'app comunica direttamente dal tuo browser con quel servizio, senza server intermedi, e salva le note come file nella cartella «Sumi Note» del tuo account, chiedendo solo i permessi necessari per quella cartella. Il codice di accesso rilasciato dal servizio resta solo su questo dispositivo. Puoi scollegarti in qualsiasi momento dalle Impostazioni e revocare l'accesso anche dalle impostazioni del tuo account. I file nel cloud sono trattati dal fornitore secondo la sua informativa, anche fuori dall'Unione europea."
     ],
     [
       "h",
-      "4. I tuoi diritti"
+      "4. Importazione da Google Keep e Note di Apple"
     ],
     [
       "p",
-      "Puoi revocare il consenso alle statistiche in qualsiasi momento dalle Impostazioni. Per i dati tecnici trattati dai servizi esterni valgono le loro informative."
+      "Puoi importare note da file: l'archivio di Google Takeout per Google Keep e i file .txt, .md o .html esportati da Note di Apple. I file sono letti solo su questo dispositivo. L'app non accede al tuo account Google Keep né a iCloud."
+    ],
+    [
+      "h",
+      "5. Altri servizi esterni"
+    ],
+    [
+      "p",
+      "L'app è pubblicata su GitHub Pages (GitHub Inc.), che riceve come ogni sito i dati tecnici della richiesta (indirizzo IP, browser, data e ora). Se acconsenti alle statistiche, l'app invia a GoatCounter solo il nome di eventi anonimi (es. «apertura»), senza cookie, senza identificativi e mai il contenuto delle note."
+    ],
+    [
+      "h",
+      "6. I tuoi diritti"
+    ],
+    [
+      "p",
+      "Puoi revocare il consenso alle statistiche e scollegare i servizi cloud in qualsiasi momento dalle Impostazioni. Per i dati trattati dai servizi esterni valgono le loro informative e i diritti che ti riconoscono."
     ]
   ],
   "terms": [
@@ -55,23 +71,31 @@
     ],
     [
       "h",
-      "2. Nessuna garanzia"
+      "2. Le tue note e i servizi collegati"
     ],
     [
       "p",
-      "L'app è fornita «così com'è». Lo sviluppatore non garantisce che sia priva di errori, sempre disponibile o adatta a uno scopo particolare."
+      "Sei tu responsabile delle note che scrivi o importi e dell'uso dei servizi cloud che colleghi, nel rispetto delle loro condizioni. Se la stessa nota cambia su due dispositivi, l'app tiene la versione più recente e conserva l'altra come copia in conflitto: controlla le copie e tieni un'esportazione delle note importanti."
     ],
     [
       "h",
-      "3. Limitazione di responsabilità"
+      "3. Nessuna garanzia"
     ],
     [
       "p",
-      "Nei limiti consentiti dalla legge, lo sviluppatore non è responsabile di danni derivanti dall'uso o dall'impossibilità di usare l'app sul tuo dispositivo, inclusa la perdita di dati."
+      "L'app è fornita «così com'è». Lo sviluppatore non garantisce che sia priva di errori, sempre disponibile, compatibile con i servizi cloud o con i formati di importazione, o adatta a uno scopo particolare."
     ],
     [
       "h",
-      "4. Modifiche"
+      "4. Limitazione di responsabilità"
+    ],
+    [
+      "p",
+      "Nei limiti consentiti dalla legge, lo sviluppatore non è responsabile di danni derivanti dall'uso o dall'impossibilità di usare l'app sul tuo dispositivo, inclusa la perdita di note."
+    ],
+    [
+      "h",
+      "5. Modifiche"
     ],
     [
       "p",
