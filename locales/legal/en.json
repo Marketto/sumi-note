@@ -37,11 +37,11 @@
     ],
     [
       "h",
-      "4. Importing from Google Keep and Apple Notes"
+      "4. Importing from Evernote, Google Keep and Apple Notes"
     ],
     [
       "p",
-      "You can import notes from files: the Google Takeout archive for Google Keep and .txt, .md or .html files exported from Apple Notes. Files are read only on this device. The app does not access your Google Keep account or iCloud."
+      "You can import notes from files: .enex files exported from Evernote, the Google Takeout archive for Google Keep and .txt, .md or .html files exported from Apple Notes. Files are read only on this device. The app does not access your Evernote, Google Keep or iCloud account."
     ],
     [
       "h",

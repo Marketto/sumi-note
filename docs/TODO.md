@@ -10,4 +10,5 @@
 - [ ] Statistiche anonime: creare il sito su goatcounter.com e mettere il codice in `js/config.js` (R15).
 - [ ] `npm run check` verde: lingue, legali, interfaccia in tutti i temi e larghezze (R08–R11).
 - [ ] Salvataggio cloud (dropbox, gdrive, onedrive — OneDrive con MSAL.js PKCE, nuovo rispetto a Kapibo): porta la sync da Kapibo (`js/sync/`) con la skill porta-funzione e citala nella privacy (R18, R14).
-- [ ] Import da Google Keep (zip Takeout) e da Note di Apple (.txt/.md/.html, anche via Comandi rapidi iOS); export in .md/.zip (R18).
+- [x] Logica di importazione da Evernote (.enex), Google Keep (Takeout) e Note di Apple (.md/.txt/.html, anche in .zip): `js/logic/import/`, test in `tests/import.test.mjs`.
+- [ ] Schermata «Importa» (prima la pagina di proposte, R00) e salvataggio delle note importate; export in .md/.zip (R18).

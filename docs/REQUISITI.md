@@ -20,10 +20,12 @@ e si sincronizzano, se l'utente vuole, sul **suo** cloud. Mascotte: Sumi, seppia
 - R-DATI-05 Esporta tutto in `.zip` di `.md` e importa da `.zip`/`.md`/`.txt`.
 - R-DATI-06 Permessi minimi, come promesso nella privacy (R14): Dropbox «App folder», Google Drive `drive.file`, OneDrive `Files.ReadWrite.AppFolder`. Token solo in locale.
 
-## IMP — Import da Google Keep e Note di Apple (R18)
+## IMP — Import da Evernote, Google Keep e Note di Apple (R18)
+- R-IMP-00 Evernote: file `.enex` (un file = un taccuino), con testo formattato, liste e caselle, etichette, date e allegati collegati al punto giusto del testo.
 - R-IMP-01 Google Keep: import dello zip di Google Takeout (JSON + allegati), con etichette, colori e liste. Keep non ha API pubbliche per account personali: niente scrittura su Keep.
 - R-IMP-02 Note di Apple: import di file `.txt`/`.md`/`.html` (esportati o salvati con un Comando rapido di iOS); export in `.md` reimportabile. Nessuna API web per iCloud Note.
 - R-IMP-03 Import con anteprima e conteggio; nessun doppione (stesso titolo + testo).
+- R-IMP-04 Si possono scegliere più file insieme, anche `.zip`; i file non riconosciuti si elencano senza bloccare il resto. Tutto avviene sul dispositivo (logica in `js/logic/import/`).
 
 ## PRI — Privacy
 - R-PRI-01 I dati restano sul dispositivo e sul cloud scelto dall'utente; nessun server nostro. (R20)
