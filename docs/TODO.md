@@ -2,7 +2,7 @@
 
 `pages.yml` non pubblica finché i punti segnati con 🔒 non sono fatti.
 
-- [ ] 🔒 Ridisegnare la mascotte Sumi (seppia) in `js/mascot.js` (skill `mascotte-e-icone`), poi `npm run icons` (R01, R04).
+- [x] 🔒 Ridisegnare la mascotte Sumi (seppia) in `js/mascot.js` (skill `mascotte-e-icone`), poi `npm run icons` (R01, R04).
 - [ ] Scrivere i requisiti veri in `docs/REQUISITI.md` e sostituire la lista d'esempio con la prima funzione (R12, R19).
 - [ ] 🔒 Adattare privacy e condizioni a quello che fa l'app: `locales/legal/*.json`, togliere le parti tra [parentesi] (R14).
 - [ ] 🔒 Portare testi e testi legali a tutte le 42 lingue (skill `traduzioni`, R08).
