@@ -39,15 +39,20 @@
     <p class="bubble" id="bubble" aria-live="polite"></p>
   </section>
 
-  <section class="card" id="listCard">
-    <h2 data-i18n="home.title"></h2>
-    <p class="muted" data-i18n="home.text"></p>
-    <form id="add" class="row">
-      <label class="sr" for="item" data-i18n="home.placeholder"></label>
-      <input id="item" autocomplete="off" data-i18n-placeholder="home.placeholder">
-      <button class="btn" type="submit"><i class="ic ic-plus" aria-hidden="true"></i><span data-i18n="home.add"></span></button>
-    </form>
-    <ul id="list" class="list"></ul>
+  <section class="card" id="welcome" hidden>
+    <h2 data-i18n="welcome.title"></h2>
+    <div class="src" role="group" data-i18n-aria="imp.from">
+      <button class="btn soft" type="button" data-src="evernote"><i class="ic ic-upload" aria-hidden="true"></i><span>Evernote</span><small>.enex</small></button>
+      <button class="btn soft" type="button" data-src="keep"><i class="ic ic-upload" aria-hidden="true"></i><span>Google Keep</span><small>Takeout .zip</small></button>
+      <button class="btn soft" type="button" data-src="apple"><i class="ic ic-upload" aria-hidden="true"></i><span data-i18n="imp.apple"></span><small>.md .txt .html</small></button>
+    </div>
+    <p class="muted small"><button class="link" type="button" data-howto data-i18n="imp.howto"></button> · <span data-i18n="imp.multi"></span></p>
+    <p class="muted small"><span data-i18n="welcome.or"></span> <button class="link" type="button" id="firstNote" data-i18n="welcome.first"></button></p>
+  </section>
+
+  <section class="card" id="notesCard" hidden>
+    <div class="row between"><h2 data-i18n="notes.title"></h2><button class="btn" type="button" id="newNote"><i class="ic ic-plus" aria-hidden="true"></i><span data-i18n="notes.new"></span></button></div>
+    <ul id="notes" class="notes"></ul>
     <p class="muted" id="count"></p>
   </section>
 </main>
@@ -75,6 +80,10 @@
         <label><input type="radio" name="theme" value="cb"><span><i class="ic ic-eye" aria-hidden="true"></i><span data-i18n="theme.cb"></span></span></label>
       </div>
     </fieldset>
+    <div class="field">
+      <span data-i18n="imp.settings"></span>
+      <div class="btns start"><button class="btn soft" type="button" id="importNotes"><i class="ic ic-upload" aria-hidden="true"></i><span data-i18n="imp.settingsBtn"></span></button></div>
+    </div>
     <fieldset class="field">
       <legend data-i18n="backup.title"></legend>
       <div class="btns start">
@@ -94,6 +103,46 @@
   </form>
 </dialog>
 
+<dialog id="impDlg" aria-labelledby="impDlgT">
+  <form method="dialog" class="sheet">
+    <div class="sheet-head"><h2 id="impDlgT" data-i18n="imp.settings"></h2><button class="icon-btn" value="close" data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
+    <div class="src" role="group" data-i18n-aria="imp.from">
+      <button class="btn soft" type="button" data-src="evernote"><i class="ic ic-upload" aria-hidden="true"></i><span>Evernote</span><small>.enex</small></button>
+      <button class="btn soft" type="button" data-src="keep"><i class="ic ic-upload" aria-hidden="true"></i><span>Google Keep</span><small>Takeout .zip</small></button>
+      <button class="btn soft" type="button" data-src="apple"><i class="ic ic-upload" aria-hidden="true"></i><span data-i18n="imp.apple"></span><small>.md .txt .html</small></button>
+    </div>
+    <p class="muted small"><button class="link" type="button" data-howto data-i18n="imp.howto"></button> · <span data-i18n="imp.multi"></span></p>
+  </form>
+</dialog>
+
+<dialog id="howto" aria-labelledby="howtoT">
+  <form method="dialog" class="sheet">
+    <div class="sheet-head"><h2 id="howtoT" data-i18n="imp.howto"></h2><button class="icon-btn" value="close" data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
+    <h3>Evernote</h3><p data-i18n="howto.evernote"></p>
+    <h3>Google Keep</h3><p data-i18n="howto.keep"></p>
+    <h3 data-i18n="imp.apple"></h3><p data-i18n="howto.apple"></p>
+  </form>
+</dialog>
+
+<dialog id="preview" aria-labelledby="previewT">
+  <form method="dialog" class="sheet">
+    <div class="sheet-head"><h2 id="previewT"></h2><button class="icon-btn" value="cancel" data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
+    <ul class="groups" id="groups"></ul>
+    <p class="muted small" id="previewNote"></p>
+    <div class="btns"><button class="btn soft" value="cancel" data-i18n="imp.cancel"></button><button class="btn" value="ok" id="previewGo"></button></div>
+  </form>
+</dialog>
+
+<dialog id="noteDlg" aria-labelledby="noteDlgT">
+  <form method="dialog" class="sheet" id="noteForm">
+    <div class="sheet-head"><h2 id="noteDlgT" data-i18n="note.new"></h2><button class="icon-btn" value="cancel" data-i18n-aria="ui.close" formnovalidate><i class="ic ic-close" aria-hidden="true"></i></button></div>
+    <label class="field"><span data-i18n="note.title"></span><input id="noteTitle" autocomplete="off"></label>
+    <label class="field"><span data-i18n="note.text"></span><textarea id="noteBody" rows="8"></textarea></label>
+    <div class="btns"><button class="btn" value="save" data-i18n="note.save"></button></div>
+  </form>
+</dialog>
+
+<input type="file" id="impFile" multiple hidden>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 </body>
 </html>

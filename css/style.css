@@ -1,19 +1,20 @@
 /* Token di design: colori SOLO da variabili. Temi: chiaro, scuro, alto contrasto, daltonici (Okabe-Ito).
    «auto» non ha CSS proprio: js/theme.js (e lo script in index.html) lo traduce nel tema del sistema. */
 :root {
-  --bg: #fff8fb; --surface: #ffffff; --ink: #3a2e4a; --muted: #6a5d7a; --line: #f0dce6;
-  --accent: #c2416b; --accent-ink: #ffffff; --soft: #fde7ef; --soft-ink: #6b2440;
-  --ok: #2f7d4f; --warn: #9a5b00; --danger: #b3261e; --focus: #c2416b;
-  --shadow: 0 6px 18px rgb(120 60 100 / .12); --veil: rgb(30 20 40 / .55);
+  /* Palette «Inchiostro e limone» con azzurro pastello (proposta P6-A, 2026-12-01): intonata a Sumi. */
+  --bg: #fffdf0; --surface: #ffffff; --ink: #1f2547; --muted: #4f5680; --line: #e3e8f8;
+  --accent: #2f3b86; --accent-ink: #ffffff; --soft: #dcebff; --soft-ink: #1f2a66;
+  --ok: #2f7d4f; --warn: #8a5300; --danger: #b3261e; --focus: #2f3b86;
+  --shadow: 0 6px 18px rgb(47 59 134 / .12); --veil: rgb(22 26 51 / .55);
   --radius: 24px; --radius-s: 14px; --tap: 44px; --border: 2px;
   --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
   --max: 720px;
   color-scheme: light;
 }
 :root[data-theme="dark"] {
-  --bg: #1d1a2b; --surface: #2b2540; --ink: #f6eefc; --muted: #c9bddc; --line: #3d3456;
-  --accent: #ff9cbd; --accent-ink: #2b1530; --soft: #3b2f52; --soft-ink: #ffd3e2;
-  --ok: #7ad3a0; --warn: #f3c46b; --danger: #ff9b8f; --focus: #ff9cbd;
+  --bg: #161a33; --surface: #222852; --ink: #f3f5ff; --muted: #c4c9ea; --line: #343b70;
+  --accent: #ffe36e; --accent-ink: #1f2547; --soft: #2c3570; --soft-ink: #dcebff;
+  --ok: #7ad3a0; --warn: #f3c46b; --danger: #ff9b8f; --focus: #ffe36e;
   --shadow: 0 6px 18px rgb(0 0 0 / .35); --veil: rgb(0 0 0 / .65);
   color-scheme: dark;
 }
@@ -84,6 +85,27 @@ main:focus { outline: none; }
 .list li { display: flex; align-items: center; gap: var(--s2); padding: var(--s1) var(--s1) var(--s1) var(--s3); border-radius: var(--radius-s); background: var(--bg); border: 1px solid var(--line); }
 .list li span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
 .list .icon-btn { color: var(--muted); font-size: 1.2rem; }
+.small { font-size: .875rem; }
+.between { justify-content: space-between; align-items: center; }
+.between h2 { margin: 0; }
+/* Importa (P1): fonti come pulsanti a tutta larghezza con il formato a destra. */
+.src { display: grid; gap: var(--s2); margin-top: var(--s3); }
+.src .btn { justify-content: flex-start; }
+.src small { margin-inline-start: auto; font-weight: 400; opacity: .8; }
+/* Elenco delle note */
+.notes { list-style: none; padding: 0; margin: var(--s3) 0 0; display: grid; gap: var(--s2); }
+.notes li { display: grid; gap: 2px; padding: var(--s3) var(--s4); border-radius: var(--radius-s); background: var(--bg); border: 1px solid var(--line); overflow-wrap: anywhere; }
+.notes .meta { font-size: .875rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.notes .pin { color: var(--accent); }
+/* Anteprima dell'importazione (P4) */
+.groups { list-style: none; padding: 0; margin: 0; display: grid; }
+.groups li { border-bottom: 1px solid var(--line); }
+.groups label { display: flex; align-items: center; gap: var(--s3); min-height: var(--tap); padding: var(--s1) 0; }
+.groups input { width: 22px; height: 22px; accent-color: var(--accent); flex: none; }
+.groups b { flex: 1; min-width: 0; overflow-wrap: anywhere; font-weight: 600; }
+.groups .n { color: var(--muted); font-variant-numeric: tabular-nums; }
+.field input, .field textarea { min-height: var(--tap); border-radius: var(--radius-s); border: var(--border) solid var(--line); background: var(--bg); color: var(--ink); font: inherit; padding: var(--s2) var(--s3); width: 100%; box-sizing: border-box; }
+.field textarea { resize: vertical; line-height: 1.5; }
 .link { background: none; border: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; min-height: var(--tap); padding: 0 var(--s2); }
 .foot { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--s1) var(--s3); color: var(--muted); font-size: .85rem; padding: var(--s3) var(--s4) var(--s5); text-align: center; }
 .ver { font-variant-numeric: tabular-nums; }

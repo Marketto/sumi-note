@@ -33,7 +33,7 @@ export function parsePlain(file, files = new Map(), now = Date.now()) {
   const folder = dir.split("/").filter(s => !/^(notes?|note|export|exported|apple notes|icloud)$/i.test(s)).pop() || "";
   return makeNote({
     title: title || titleFrom(body, baseName(path)) || baseName(path), body,
-    notebook: folder || "Note di Apple", attachments,
+    notebook: folder, attachments,
     created: file.date, updated: file.date, source: "apple",
   }, now);
 }

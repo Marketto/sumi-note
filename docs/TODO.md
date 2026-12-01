@@ -11,4 +11,6 @@
 - [ ] `npm run check` verde: lingue, legali, interfaccia in tutti i temi e larghezze (R08–R11).
 - [ ] Salvataggio cloud (dropbox, gdrive, onedrive — OneDrive con MSAL.js PKCE, nuovo rispetto a Kapibo): porta la sync da Kapibo (`js/sync/`) con la skill porta-funzione e citala nella privacy (R18, R14).
 - [x] Logica di importazione da Evernote (.enex), Google Keep (Takeout) e Note di Apple (.md/.txt/.html, anche in .zip): `js/logic/import/`, test in `tests/import.test.mjs`.
-- [ ] Schermata «Importa» (prima la pagina di proposte, R00) e salvataggio delle note importate; export in .md/.zip (R18).
+- [x] Schermata «Importa» (P1 + P4), archivio note in IndexedDB, elenco note, nuova nota semplice, palette (P6-A).
+- [ ] Editor completo delle note, taccuini, etichette, ricerca, cestino (R-NOTE-*): prima la pagina di proposte.
+- [ ] Export in .md/.zip (R-DATI-05). Importazioni grandi in un Worker (R17).

@@ -25,6 +25,8 @@ e si sincronizzano, se l'utente vuole, sul **suo** cloud. Mascotte: Sumi, seppia
 - R-IMP-01 Google Keep: import dello zip di Google Takeout (JSON + allegati), con etichette, colori e liste. Keep non ha API pubbliche per account personali: niente scrittura su Keep.
 - R-IMP-02 Note di Apple: import di file `.txt`/`.md`/`.html` (esportati o salvati con un Comando rapido di iOS); export in `.md` reimportabile. Nessuna API web per iCloud Note.
 - R-IMP-03 Import con anteprima e conteggio; nessun doppione (stesso titolo + testo).
+- R-IMP-05 Dove: al primo avvio (nessuna nota) la schermata principale propone Evernote, Keep e Note di Apple, con «Come esporto le note?»; poi «Importa note» nelle Impostazioni (proposta P1, 2026-12-01).
+- R-IMP-06 Prima di salvare: anteprima con il numero di note per provenienza e taccuino, gruppi da togliere, doppioni e file scartati; poi «Importa N note» (proposta P4).
 - R-IMP-04 Si possono scegliere più file insieme, anche `.zip`; i file non riconosciuti si elencano senza bloccare il resto. Tutto avviene sul dispositivo (logica in `js/logic/import/`).
 
 ## PRI — Privacy
@@ -37,6 +39,7 @@ e si sincronizzano, se l'utente vuole, sul **suo** cloud. Mascotte: Sumi, seppia
 
 ## UI
 - R-UI-01 Temi chiaro, scuro, alto contrasto, daltonici; contrasto AA, bersagli ≥ 44 px. (R09, R10)
+- R-UI-05 Palette «Inchiostro e limone» con azzurro pastello: fondo limone chiarissimo, pulsanti blu inchiostro, riquadri azzurri; di notte blu inchiostro con pulsanti limone (proposta P6-A).
 - R-UI-02 Sumi commenta le azioni con frasi brevi e gentili (nota salvata, sync fatta, cestino vuoto…), cambia colore con l'umore come le seppie vere. (R01, R02)
 - R-UI-03 Schermate: Note (elenco + ricerca), Nota (editor), Taccuini, Sync, Impostazioni. (R12)
 - R-UI-04 Musica a tema mare, spenta finché non si accende. (R16)

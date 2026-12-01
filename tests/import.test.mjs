@@ -135,3 +135,11 @@ test("doppioni e nomi unici", () => {
   const s = new Set();
   assert.deepEqual(["f.png", "f.png", "f.png"].map(n => uniqueName(n, s)), ["f.png", "f-2.png", "f-3.png"]);
 });
+
+test("anteprima: gruppi per provenienza e taccuino, scelta a gruppi", async () => {
+  const { groups, pickGroups } = await import("../js/logic/import/preview.js");
+  const ns = [makeNote({ title: "a", source: "apple", notebook: "Lavoro" }), makeNote({ title: "b", source: "evernote", notebook: "P" }), makeNote({ title: "c", source: "evernote", notebook: "P" }), makeNote({ title: "d", source: "keep", notebook: "Google Keep" })];
+  const g = groups(ns);
+  assert.deepEqual(g.map(x => [x.source, x.count]), [["evernote", 2], ["keep", 1], ["apple", 1]]);
+  assert.deepEqual(pickGroups(ns, [g[0].key, g[2].key]).map(n => n.title), ["a", "b", "c"]);
+});

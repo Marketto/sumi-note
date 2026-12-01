@@ -14,27 +14,47 @@ import { gate, showLegal } from "./legal.js";
 import * as usage from "./usage.js";
 import * as bg from "./background.js";
 import { setMusic, wanted, playing } from "./music.js";
-import { load, save } from "./store.js";
-import { addItem, removeItem } from "./logic/items.js";
+import { allNotes, putNotes, replaceAll } from "./notes-db.js";
+import { makeNote } from "./logic/note.js";
 import { makeBackup, readBackup } from "./logic/backup.js";
+import { setupImport } from "./import-ui.js";
 
 const $ = s => document.querySelector(s);
-let state = load();
+let notes = [];
 let mascot = { say: (ev) => toast(t(`mascot.ev.${ev}`)) }; // senza mascotte i messaggi diventano avvisi
 
+// Prima riga utile del testo, senza segni Markdown, per l'anteprima nell'elenco.
+const preview = body => body.split("\n").map(l => l.replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/^[#>\-*\s]+|\[[ x]\]\s*|[*_~`]/g, "").trim()).filter(Boolean).slice(0, 2).join(" · ");
+
 function render() {
-  $("#list").replaceChildren(...state.items.map(i => {
+  const has = notes.length > 0;
+  $("#welcome").hidden = has;
+  $("#notesCard").hidden = !has;
+  const sorted = [...notes].sort((a, b) => (b.pinned - a.pinned) || (b.updated - a.updated));
+  $("#notes").replaceChildren(...sorted.slice(0, 200).map(n => {
     const li = document.createElement("li");
-    const span = Object.assign(document.createElement("span"), { textContent: i.text });
-    const del = document.createElement("button");
-    del.type = "button"; del.className = "icon-btn"; del.setAttribute("aria-label", t("home.remove", { item: i.text }));
-    del.innerHTML = '<i class="ic ic-trash" aria-hidden="true"></i>';
-    del.onclick = () => { state = removeItem(state, i.id); save(state); render(); mascot.say("removed", "think"); };
-    li.append(span, del);
+    const title = Object.assign(document.createElement("b"), { textContent: n.title || t("note.untitled") });
+    if (n.pinned) title.prepend(Object.assign(document.createElement("span"), { className: "pin", textContent: "● " }));
+    const meta = Object.assign(document.createElement("span"), { className: "meta", textContent: [n.notebook, preview(n.body)].filter(Boolean).join(" · ") });
+    li.append(title, meta);
     return li;
   }));
-  $("#count").textContent = t("home.count", { n: state.items.length });
+  $("#count").textContent = t("notes.count", { n: notes.length });
   $("#ver").textContent = t("ui.version", { v: APP_VERSION });
+}
+const reload = async () => { notes = await allNotes(); render(); };
+
+function setupNotes() {
+  const dlg = $("#noteDlg");
+  const open = () => { $("#noteTitle").value = ""; $("#noteBody").value = ""; dlg.returnValue = ""; dlg.showModal(); };
+  $("#newNote").onclick = open; $("#firstNote").onclick = open;
+  dlg.onclose = async () => {
+    if (dlg.returnValue !== "save") return;
+    const title = $("#noteTitle").value.trim(), body = $("#noteBody").value;
+    if (!title && !body.trim()) { mascot.say("empty", "think"); return; }
+    await putNotes([makeNote({ title, body, source: "sumi" })]); await reload();
+    mascot.say("added"); usage.track("add");
+  };
 }
 
 function setupSettings() {
@@ -55,7 +75,7 @@ function setupSettings() {
   $("#tourAgain").onclick = () => { dlg.close(); tour(STEPS); };
   // R18: esporta/importa da file
   $("#exportBtn").onclick = () => {
-    const url = URL.createObjectURL(new Blob([makeBackup(CONFIG.id, APP_VERSION, state)], { type: "application/json" }));
+    const url = URL.createObjectURL(new Blob([makeBackup(CONFIG.id, APP_VERSION, notes)], { type: "application/json" }));
     Object.assign(document.createElement("a"), { href: url, download: `${CONFIG.id}-${new Date().toISOString().slice(0, 10)}.json` }).click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     usage.track("export");
@@ -65,9 +85,9 @@ function setupSettings() {
     const f = e.target.files[0]; e.target.value = "";
     if (!f) return;
     try {
-      const before = state;
-      state = readBackup(await f.text(), CONFIG.id); save(state); render(); dlg.close(); mascot.say("imported", "wow"); usage.track("import");
-      toast(t("backup.done"), { label: t("backup.undo"), run: () => { state = before; save(state); render(); } }); // si può annullare
+      const before = notes;
+      await replaceAll(readBackup(await f.text(), CONFIG.id)); await reload(); dlg.close(); mascot.say("imported", "wow"); usage.track("import");
+      toast(t("backup.done"), { label: t("backup.undo"), run: async () => { await replaceAll(before); await reload(); } }); // si può annullare
     }
     catch { toast(t("backup.bad")); }
   };
@@ -100,14 +120,9 @@ async function start() {
     if (wanted()) addEventListener("pointerdown", e => { if (!btn.contains(e.target) && !playing()) { setMusic(true); paint(); } }, { once: true });
   }
 
-  $("#add").onsubmit = e => {
-    e.preventDefault();
-    const before = state.items.length;
-    state = addItem(state, $("#item").value);
-    if (state.items.length > before) { save(state); $("#item").value = ""; render(); mascot.say("added"); usage.track("add"); }
-    else mascot.say("empty", "think");
-  };
-  render();
+  setupNotes();
+  setupImport({ existing: allNotes, save: async chosen => { await putNotes(chosen); await reload(); }, say: (e, m) => mascot.say(e, m), track: usage.track });
+  await reload();
 
   const ok = await gate({ mascotSvg: CONFIG.mascot ? mascotSVG({ size: 72 }) : "", askStats: usage.available() && usage.consent() === null });
   if (ok && usage.available()) usage.setConsent(ok.stats);
