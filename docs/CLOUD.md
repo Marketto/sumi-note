@@ -17,9 +17,9 @@ node ../app-forge/tools/icona-cloud.mjs --scatola "#a9cdf5" --sfondo "#2f3b86" -
 ## Dropbox → variabile `DROPBOX_APP_KEY`
 1. https://www.dropbox.com/developers/apps → *Create app* → *Scoped access* → **App folder**, nome «Sumi Note» (cartella `Applicazioni/Sumi Note`). ✅
 2. *Permissions*: `files.metadata.read`, `files.content.read`, `files.content.write` → *Submit*. ✅
-3. *Settings* → *Redirect URIs*: `https://marketto.github.io/sumi-note/`; *Allow public clients (PKCE)*: Allow.
-4. *Settings* → *Branding*: icone `branding/cloud-icon-64.png` e `cloud-icon-256.png`.
-5. Copia l'*App key* nella variabile `DROPBOX_APP_KEY`. In *Development* fino a 500 utenti; oltre: *Apply for production*.
+3. *Settings* → *Redirect URIs*: `https://marketto.github.io/sumi-note/`; *Allow public clients (PKCE)*: Allow. ✅
+4. *Settings* → *Branding*: icone `branding/cloud-icon-64.png` e `cloud-icon-256.png`. ✅
+5. Copia l'*App key* nella variabile `DROPBOX_APP_KEY`. ✅ In *Development* fino a 500 utenti; oltre: *Apply for production*.
 
 ## Google Drive → variabile `GOOGLE_CLIENT_ID`
 1. https://console.cloud.google.com → nuovo progetto «Sumi Note» → abilita **Google Drive API**.

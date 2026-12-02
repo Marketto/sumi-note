@@ -10,5 +10,10 @@ export const CONFIG = {
     "gdrive",
     "onedrive"
   ],
-  "repo": "Marketto/sumi-note"
+  "repo": "Marketto/sumi-note",
+  // Identificativi pubblici delle app registrate (docs/CLOUD.md): vuoti nel sorgente,
+  // li scrive pages.yml dalle variabili del repo DROPBOX_APP_KEY, GOOGLE_CLIENT_ID, ONEDRIVE_CLIENT_ID.
+  "dropboxKey": "",
+  "googleClientId": "",
+  "onedriveClientId": ""
 };
