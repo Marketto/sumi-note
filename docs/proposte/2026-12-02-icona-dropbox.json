@@ -1,0 +1,56 @@
+{
+ "id": "sumi-note-2026-12-02-icona-dropbox",
+ "titolo": "Sumi Note — icona per Dropbox e Google",
+ "app": "Sumi Note",
+ "contesto": "Obiettivo: l'icona da caricare su Dropbox (Settings → Branding, 64 e 256 px) e più avanti su Google (120 px), come da skill icona-dropbox di app-forge: scatola isometrica aperta nei colori dell'app, Sumi che esce, simbolino dell'app su un adesivo sotto l'aletta, ombre e riflessi come la mascotte, niente loghi di Dropbox o Google.\nAnalisi: i colori dell'app sono limone, blu inchiostro e azzurro pastello (P6-A); il simbolo ricorda le note (foglio con righe) o la scrittura (matita).\nRevisione: le tre varianti si leggono a 64 px anche su sfondo scuro; nella A la scatola gialla si stacca meno da Sumi, nella B è la scatola a dare contrasto.",
+ "proposte": [
+  {
+   "id": "P1",
+   "titolo": "Icona per Dropbox e Google",
+   "descrizione": "Stessa composizione, tre abbinamenti di colori e simbolo. Ogni variante mostra 256 px e 64 px (anche su scuro).",
+   "regole": [
+    "R00",
+    "R04",
+    "R18"
+   ],
+   "lavoro": "piccolo",
+   "pro": [
+    "Riconoscibile anche a 64 px",
+    "Stessi colori dell'app"
+   ],
+   "contro": [
+    "A 64 px il simbolo è piccolo: conta soprattutto Sumi"
+   ],
+   "prima": {
+    "html": "<div style=\"display:flex;justify-content:center;padding:16px;background:#fff\"><img src=\"2026-12-02-icona/prima.png\" width=\"150\" height=\"150\" alt=\"Icona attuale dell'app\"></div>",
+    "altezza": 190
+   },
+   "varianti": [
+    {
+     "id": "A",
+     "titolo": "Scatola limone su blu inchiostro, foglio di note",
+     "dopo": {
+      "html": "<div style=\"display:flex;flex-wrap:wrap;gap:18px;align-items:end;justify-content:center;padding:16px;background:#fff\"><img src=\"2026-12-02-icona/A/cloud-icon-256.png\" width=\"256\" height=\"256\" style=\"max-width:100%;height:auto\" alt=\"Icona 256 px\"><img src=\"2026-12-02-icona/A/cloud-icon-64.png\" width=\"64\" height=\"64\" alt=\"Icona 64 px\"></div><div style=\"display:flex;justify-content:center;padding:16px;background:#161a33\"><img src=\"2026-12-02-icona/A/cloud-icon-64.png\" width=\"64\" height=\"64\" alt=\"Icona 64 px su sfondo scuro\"></div>",
+      "altezza": 540
+     }
+    },
+    {
+     "id": "B",
+     "titolo": "Scatola blu inchiostro su azzurro pastello, foglio di note",
+     "dopo": {
+      "html": "<div style=\"display:flex;flex-wrap:wrap;gap:18px;align-items:end;justify-content:center;padding:16px;background:#fff\"><img src=\"2026-12-02-icona/B/cloud-icon-256.png\" width=\"256\" height=\"256\" style=\"max-width:100%;height:auto\" alt=\"Icona 256 px\"><img src=\"2026-12-02-icona/B/cloud-icon-64.png\" width=\"64\" height=\"64\" alt=\"Icona 64 px\"></div><div style=\"display:flex;justify-content:center;padding:16px;background:#161a33\"><img src=\"2026-12-02-icona/B/cloud-icon-64.png\" width=\"64\" height=\"64\" alt=\"Icona 64 px su sfondo scuro\"></div>",
+      "altezza": 540
+     }
+    },
+    {
+     "id": "C",
+     "titolo": "Scatola azzurra su blu inchiostro, matita",
+     "dopo": {
+      "html": "<div style=\"display:flex;flex-wrap:wrap;gap:18px;align-items:end;justify-content:center;padding:16px;background:#fff\"><img src=\"2026-12-02-icona/C/cloud-icon-256.png\" width=\"256\" height=\"256\" style=\"max-width:100%;height:auto\" alt=\"Icona 256 px\"><img src=\"2026-12-02-icona/C/cloud-icon-64.png\" width=\"64\" height=\"64\" alt=\"Icona 64 px\"></div><div style=\"display:flex;justify-content:center;padding:16px;background:#161a33\"><img src=\"2026-12-02-icona/C/cloud-icon-64.png\" width=\"64\" height=\"64\" alt=\"Icona 64 px su sfondo scuro\"></div>",
+      "altezza": 540
+     }
+    }
+   ]
+  }
+ ]
+}
