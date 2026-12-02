@@ -1,0 +1,34 @@
+# Collegare Dropbox, Google Drive e OneDrive
+
+Sumi Note non ha server: ogni utente collega il proprio cloud dal browser (OAuth con PKCE, nessun segreto).
+Chi pubblica l'app registra una volta l'app presso ogni servizio e mette l'identificativo (non segreto) nelle
+**variabili** del repository (Settings › Secrets and variables › Actions › Variables); `pages.yml` lo scrive nell'app pubblicata.
+Indirizzo dell'app: `https://marketto.github.io/sumi-note/`. Permessi minimi come promesso nella privacy (R-DATI-06).
+
+## Icona (skill `icona-dropbox` di app-forge)
+`branding/cloud-icon.svg` e `cloud-icon-64.png`, `-256.png` (Dropbox), `-120.png` (Google).
+Variante C scelta il 2026-12-02 (`docs/proposte/2026-12-02-icona-dropbox.json`): scatola azzurra `#a9cdf5`, sfondo blu inchiostro `#2f3b86`, matita (`branding/simbolo-matita.svg`).
+Per rigenerarla (da app-forge):
+```bash
+node -e "import('./js/mascot.js').then(m => process.stdout.write(m.mascotSVG({ size: 120, uid: 'sb' }).replace(/<animate [^>]*\/>/g, '')))" > /tmp/m.svg
+node ../app-forge/tools/icona-cloud.mjs --scatola "#a9cdf5" --sfondo "#2f3b86" --simbolo branding/simbolo-matita.svg --mascotte /tmp/m.svg --inchiostro "#4a3550" --zampe "#ffe36e" --dest branding
+```
+
+## Dropbox → variabile `DROPBOX_APP_KEY`
+1. https://www.dropbox.com/developers/apps → *Create app* → *Scoped access* → **App folder**, nome «Sumi Note» (cartella `Applicazioni/Sumi Note`). ✅
+2. *Permissions*: `files.metadata.read`, `files.content.read`, `files.content.write` → *Submit*. ✅
+3. *Settings* → *Redirect URIs*: `https://marketto.github.io/sumi-note/`; *Allow public clients (PKCE)*: Allow.
+4. *Settings* → *Branding*: icone `branding/cloud-icon-64.png` e `cloud-icon-256.png`.
+5. Copia l'*App key* nella variabile `DROPBOX_APP_KEY`. In *Development* fino a 500 utenti; oltre: *Apply for production*.
+
+## Google Drive → variabile `GOOGLE_CLIENT_ID`
+1. https://console.cloud.google.com → nuovo progetto «Sumi Note» → abilita **Google Drive API**.
+2. *Google Auth Platform*: pubblico esterno, ambito `.../auth/drive.file`; *Branding*: logo `branding/cloud-icon-120.png` (in produzione il logo compare dopo la verifica del brand).
+3. *Client* → *ID client OAuth* → **Applicazione web** → origine autorizzata `https://marketto.github.io`.
+
+## OneDrive → variabile `ONEDRIVE_CLIENT_ID`
+1. https://portal.azure.com → *Microsoft Entra ID* → *App registrations* → *New registration* «Sumi Note».
+2. Account: **qualsiasi organizzazione e account Microsoft personali**.
+3. Redirect URI, piattaforma **Single-page application (SPA)**: `https://marketto.github.io/sumi-note/`.
+4. *API permissions*: Microsoft Graph, delegate, `Files.ReadWrite.AppFolder`, `offline_access`.
+5. Copia l'*Application (client) ID*.
