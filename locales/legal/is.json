@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Þú getur flutt inn minnismiða úr skrám: .enex-skrám sem fluttar eru út úr Evernote, Google Takeout-safni fyrir Google Keep og .txt-, .md- eða .html-skrám sem fluttar eru út úr Apple-minnismiðum. Skrár eru aðeins lesnar í þessu tæki. Appið fær ekki aðgang að Evernote-, Google Keep- eða iCloud-reikningnum þínum."
+      "Þú getur flutt inn minnismiða úr skrám (.enex frá Evernote, Google Takeout-safn fyrir Keep, .txt, .md eða .html úr Minnismiðum frá Apple): skrárnar eru aðeins lesnar á þessu tæki. Ef þú tengir Evernote les appið minnismiðana þína í gegnum litla þjónustu sem þróunaraðilinn rekur hjá Cloudflare (Cloudflare Inc.), sem geymir lykil appsins og áframsendir beiðnir án þess að vista efni þeirra; aðgangskóðinn þinn að Evernote verður eftir á þessu tæki eingöngu og þú fjarlægir hann með „Aftengja Evernote“ (þú getur einnig afturkallað hann í stillingum Evernote-reikningsins þíns). Fyrir Google Keep geturðu valið Takeout-zip úr Google Drive: appið sér aðeins skrána sem þú velur. Appið hefur ekki aðgang að Google Keep eða iCloud."
     ],
     [
       "h",

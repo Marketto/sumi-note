@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Voit tuoda muistiinpanoja tiedostoista: Evernotesta viedyt .enex-tiedostot, Google Keepin Google Takeout -arkisto sekä Applen Muistiinpanoista viedyt .txt-, .md- tai .html-tiedostot. Tiedostot luetaan vain tällä laitteella. Sovellus ei käytä Evernote-, Google Keep- tai iCloud-tiliäsi."
+      "Voit tuoda muistiinpanoja tiedostoista (Evernoten .enex, Keepin Google Takeout -arkisto, Applen Muistiinpanot-sovelluksen .txt, .md tai .html): tiedostot luetaan vain tällä laitteella. Jos yhdistät Evernoten, sovellus lukee muistiinpanosi kehittäjän ylläpitämän pienen palvelun kautta Cloudflaressa (Cloudflare Inc.), joka säilyttää sovelluksen avainta ja välittää pyynnöt tallentamatta niiden sisältöä; Evernoten käyttökoodisi pysyy vain tällä laitteella ja poistat sen painikkeella ”Katkaise Evernote-yhteys” (voit myös perua sen Evernote-tilisi asetuksista). Google Keepiä varten voit valita Takeout-zipin Google Drivestasi: sovellus näkee vain valitsemasi tiedoston. Sovellus ei käytä Google Keepiä eikä iCloudia."
     ],
     [
       "h",

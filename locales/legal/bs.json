@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Bilješke možeš uvesti iz datoteka: .enex datoteka izvezenih iz Evernotea, arhive Google Takeout za Google Keep te .txt, .md ili .html datoteka izvezenih iz Apple Notes. Datoteke se čitaju samo na ovom uređaju. Aplikacija ne pristupa tvom računu na Evernoteu, Google Keepu ili iCloudu."
+      "Bilješke možeš uvesti iz datoteka: .enex datoteka iz Evernotea, arhive Google Takeouta za Keep, .txt, .md ili .html datoteka iz Apple Notes. Datoteke se čitaju samo na ovom uređaju. Ako povežeš Evernote, aplikacija čita tvoje bilješke putem male usluge koju razvijač vodi na Cloudflareu (Cloudflare Inc.), koja čuva ključ aplikacije i prosljeđuje zahtjeve bez pohranjivanja njihovog sadržaja. Tvoj pristupni kod za Evernote ostaje samo na ovom uređaju, a uklanjaš ga opcijom «Prekini vezu s Evernoteom» (možeš ga opozvati i u postavkama svog Evernote računa). Za Google Keep možeš odabrati Takeout zip iz svog Google Drivea: aplikacija vidi samo datoteku koju odabereš. Aplikacija ne pristupa Google Keepu niti iCloudu."
     ],
     [
       "h",

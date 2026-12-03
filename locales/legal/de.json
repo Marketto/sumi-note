@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Du kannst Notizen aus Dateien importieren: .enex-Dateien aus Evernote, das Google-Takeout-Archiv für Google Keep und .txt-, .md- oder .html-Dateien aus Apple Notizen. Die Dateien werden nur auf diesem Gerät gelesen. Die App greift nicht auf dein Evernote-, Google-Keep- oder iCloud-Konto zu."
+      "Du kannst Notizen aus Dateien importieren: .enex-Dateien aus Evernote, das Google-Takeout-Archiv für Keep, .txt-, .md- oder .html-Dateien aus Apple Notizen. Die Dateien werden nur auf diesem Gerät gelesen. Wenn du Evernote verbindest, liest die App deine Notizen über einen kleinen Dienst des Entwicklers bei Cloudflare (Cloudflare Inc.), der den Schlüssel der App verwahrt und Anfragen weiterleitet, ohne deren Inhalt zu speichern. Dein Zugangscode für Evernote bleibt nur auf diesem Gerät, und du entfernst ihn mit «Evernote trennen» (du kannst ihn auch in den Einstellungen deines Evernote-Kontos widerrufen). Für Google Keep kannst du das Takeout-Zip aus deinem Google Drive auswählen: Die App sieht nur die Datei, die du auswählst. Die App greift weder auf Google Keep noch auf iCloud zu."
     ],
     [
       "h",

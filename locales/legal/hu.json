@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Jegyzeteket fájlokból importálhatsz: az Evernote-ból exportált .enex fájlokból, a Google Keephez tartozó Google Takeout archívumból, valamint az Apple Jegyzetekből exportált .txt, .md vagy .html fájlokból. A fájlokat csak ezen az eszközön olvassa be az alkalmazás. Az alkalmazás nem fér hozzá az Evernote-, a Google Keep- vagy az iCloud-fiókodhoz."
+      "Jegyzeteket fájlokból importálhatsz (az Evernote .enex fájljai, a Keephez a Google Takeout archívum, az Apple Jegyzetek alkalmazásból .txt, .md vagy .html): a fájlokat csak ezen az eszközön olvassa be az alkalmazás. Ha összekapcsolod az Evernote-ot, az alkalmazás a fejlesztő által a Cloudflare-en (Cloudflare Inc.) üzemeltetett kis szolgáltatáson keresztül olvassa a jegyzeteidet; ez őrzi az alkalmazás kulcsát, és a kéréseket a tartalmuk tárolása nélkül továbbítja; az Evernote-hozzáférési kódod csak ezen az eszközön marad, és az „Evernote leválasztása” gombbal törölheted (az Evernote-fiókod beállításaiban is visszavonhatod). A Google Keephez kiválaszthatod a Takeout zip fájlt a Google Drive-odról: az alkalmazás csak az általad kiválasztott fájlt látja. Az alkalmazás nem fér hozzá a Google Keephez és az iCloudhoz."
     ],
     [
       "h",

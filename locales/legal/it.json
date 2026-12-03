@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Puoi importare note da file: i file .enex esportati da Evernote, l'archivio di Google Takeout per Google Keep e i file .txt, .md o .html esportati da Note di Apple. I file sono letti solo su questo dispositivo. L'app non accede al tuo account Evernote, Google Keep o iCloud."
+      "Puoi importare note da file (.enex di Evernote, archivio di Google Takeout per Keep, .txt, .md o .html da Note di Apple): i file sono letti solo su questo dispositivo. Se colleghi Evernote, l'app legge le tue note attraverso un piccolo servizio dello sviluppatore su Cloudflare (Cloudflare Inc.), che custodisce la chiave dell'app e inoltra le richieste senza salvare il contenuto; il codice di accesso a Evernote resta solo su questo dispositivo e lo togli con «Scollega Evernote» (puoi revocarlo anche dalle impostazioni del tuo account Evernote). Per Google Keep puoi scegliere lo zip di Takeout dal tuo Google Drive: l'app vede solo il file che scegli. L'app non accede a Google Keep né a iCloud."
     ],
     [
       "h",

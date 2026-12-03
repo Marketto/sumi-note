@@ -37,11 +37,11 @@
     ],
     [
       "h",
-      "4. Imports no Evernote, Google Keep un Apple piezīmēm"
+      "4. Importēšana no Evernote, Google Keep un Apple piezīmēm"
     ],
     [
       "p",
-      "Piezīmes vari importēt no failiem: no Evernote eksportētiem .enex failiem, Google Takeout arhīva Google Keep un no Apple piezīmēm eksportētiem .txt, .md vai .html failiem. Faili tiek lasīti tikai šajā ierīcē. Lietotne nepiekļūst tavam Evernote, Google Keep vai iCloud kontam."
+      "Piezīmes var importēt no failiem (Evernote .enex, Google Takeout arhīvs Keep piezīmēm, .txt, .md vai .html no Apple piezīmēm): faili tiek lasīti tikai šajā ierīcē. Ja savienojat Evernote, lietotne lasa jūsu piezīmes, izmantojot nelielu izstrādātāja uzturētu pakalpojumu platformā Cloudflare (Cloudflare Inc.), kas glabā lietotnes atslēgu un pārsūta pieprasījumus, nesaglabājot to saturu; jūsu Evernote piekļuves kods paliek tikai šajā ierīcē, un to var noņemt ar “Atvienot Evernote” (to var atsaukt arī sava Evernote konta iestatījumos). Google Keep gadījumā Takeout zip failu var izvēlēties no sava Google Drive: lietotne redz tikai jūsu izvēlēto failu. Lietotnei nav piekļuves Google Keep vai iCloud."
     ],
     [
       "h",

@@ -28,6 +28,12 @@ node ../app-forge/tools/icona-cloud.mjs --scatola "#a9cdf5" --sfondo "#2f3b86" -
 4. *Client* → **Applicazione web**, origine `https://marketto.github.io`, nessun URI di reindirizzamento → ID client nella variabile `GOOGLE_CLIENT_ID`. ✅
 5. *Pubblico* → **Pubblica app** (in produzione; `drive.file` non è sensibile, nessuna verifica). ✅
 
+### Selettore di Drive per il Takeout di Keep → variabile `GOOGLE_API_KEY`
+Serve a «Prendi da Google Drive» (guida di Google Keep): Sumi apre il selettore di Google che mostra solo gli zip di Takeout.
+1. Stesso progetto «Sumi Note»: *API e servizi › Libreria* → abilita **Google Picker API**.
+2. *Credenziali › Crea credenziali › Chiave API*. Limitazioni: *Siti web* `https://marketto.github.io/*`; *Limita chiave* → solo **Google Picker API**.
+3. Copia la chiave nella variabile `GOOGLE_API_KEY` (è pubblica per natura: la proteggono le limitazioni). Senza, la guida di Keep usa lo zip dal telefono.
+
 ## OneDrive → variabile `ONEDRIVE_CLIENT_ID` (rimandato, 2026-12-03)
 Con un account Microsoft personale il portale Entra dà l'errore AADSTS16000: serve una directory propria, che si ottiene attivando un account Azure gratuito (telefono e carta solo come verifica; la registrazione dell'app è gratis). Finché `ONEDRIVE_CLIENT_ID` è vuoto, OneDrive non compare nell'app.
 

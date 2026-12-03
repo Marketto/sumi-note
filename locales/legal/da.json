@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Du kan importere noter fra filer: .enex-filer eksporteret fra Evernote, Google Takeout-arkivet for Google Keep og .txt-, .md- eller .html-filer eksporteret fra Apple Noter. Filerne læses kun på denne enhed. Appen får ikke adgang til din Evernote-, Google Keep- eller iCloud-konto."
+      "Du kan importere noter fra filer: .enex-filer fra Evernote, Google Takeout-arkivet til Keep, .txt-, .md- eller .html-filer fra Apple Noter. Filerne læses kun på denne enhed. Hvis du forbinder Evernote, læser appen dine noter via en lille tjeneste, som udvikleren driver på Cloudflare (Cloudflare Inc.), og som opbevarer appens nøgle og videresender forespørgsler uden at gemme indholdet. Din adgangskode til Evernote bliver kun på denne enhed, og du fjerner den med «Afbryd Evernote» (du kan også tilbagekalde den i indstillingerne for din Evernote-konto). Til Google Keep kan du vælge Takeout-zip-filen fra dit Google Drive: appen ser kun den fil, du vælger. Appen får ikke adgang til Google Keep eller iCloud."
     ],
     [
       "h",

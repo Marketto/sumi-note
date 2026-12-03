@@ -37,11 +37,11 @@
     ],
     [
       "h",
-      "4. Import z Evernote, Google Keep i Apple Notes"
+      "4. Import z Evernote, Google Keep i Apple Notatek"
     ],
     [
       "p",
-      "Możesz importować notatki z plików: plików .enex wyeksportowanych z Evernote, archiwum Google Takeout dla Google Keep oraz plików .txt, .md lub .html wyeksportowanych z Apple Notes. Pliki są odczytywane wyłącznie na tym urządzeniu. Aplikacja nie ma dostępu do Twojego konta Evernote, Google Keep ani iCloud."
+      "Notatki możesz importować z plików (.enex z Evernote, archiwum Google Takeout dla Keep, .txt, .md lub .html z Apple Notatek): pliki są odczytywane wyłącznie na tym urządzeniu. Jeśli połączysz Evernote, aplikacja odczytuje Twoje notatki za pośrednictwem niewielkiej usługi prowadzonej przez twórcę w Cloudflare (Cloudflare Inc.), która przechowuje klucz aplikacji i przekazuje żądania bez zapisywania ich treści; Twój kod dostępu do Evernote pozostaje tylko na tym urządzeniu, a usuwasz go przyciskiem „Odłącz Evernote” (możesz go też unieważnić w ustawieniach konta Evernote). W przypadku Google Keep możesz wybrać plik zip z Takeout ze swojego Google Drive: aplikacja widzi tylko wybrany przez Ciebie plik. Aplikacja nie ma dostępu do Google Keep ani iCloud."
     ],
     [
       "h",

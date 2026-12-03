@@ -1,61 +1,147 @@
-// Interfaccia dell'importazione (proposte P1 + P4): fonti nel benvenuto e nelle Impostazioni, istruzioni «Come esporto?»,
-// scelta di più file, anteprima per provenienza e taccuino, conferma. Tutto sul dispositivo; la logica è in js/logic/import/.
-import { t } from "./i18n.js";
+// Importa (proposte 2026-12-01 P1+P4 e 2026-12-03 P2+P3): scegli il servizio → guida in 3 passi con il pulsante giusto.
+//   Evernote: «Collega Evernote» (ponte worker/), poi resta collegato e «Importa le novità» prende solo le note cambiate.
+//   Google Keep: Takeout già impostato su Keep → «Aggiungi a Drive» → «Prendi da Google Drive» (solo zip di Takeout).
+//   Note di Apple: Comando rapido «Esporta in Sumi» → file in File → scegli il file.
+// Sempre: «oppure scegli un file dal telefono». Prima di salvare, l'anteprima per provenienza e taccuino (P4).
+import { t, lang } from "./i18n.js";
 import { toast } from "./ui.js";
+import { CONFIG } from "./config.js";
 import { groups, pickGroups } from "./logic/import/preview.js";
+import { dedupe } from "./logic/note.js";
+import { evernote } from "./import/evernote.js";
+import { drivePickerReady, pickTakeoutFromDrive } from "./import/drive-picker.js";
 
 const $ = s => document.querySelector(s);
-const ACCEPT = {
-  evernote: ".enex,.xml,.zip",
-  keep: ".zip,.json",
-  apple: ".md,.markdown,.txt,.html,.htm,.zip",
-};
+const ACCEPT = { evernote: ".enex,.xml,.zip", keep: ".zip,.json", apple: ".md,.markdown,.txt,.html,.htm,.zip" };
 const ALL = ".enex,.xml,.zip,.json,.md,.markdown,.txt,.html,.htm";
 const SOURCE = { evernote: "Evernote", keep: "Google Keep" };
+const TAKEOUT_KEEP = "https://takeout.google.com/settings/takeout/custom/keep";
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter(Boolean)); return e; };
+const day = ms => new Date(ms).toLocaleDateString(document.documentElement.lang || undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 
-/** existing(): note già salvate; save(notes): salva quelle scelte; say(event, mood): parla la mascotte. */
+/** existing(): note già salvate; save(notes): salva quelle scelte; say(event, mood): mascotte; track(evento). */
 export function setupImport({ existing, save, say, track = () => {} }) {
-  const input = $("#impFile"), dlg = $("#preview");
+  const input = $("#impFile"), dlg = $("#preview"), guide = $("#guide");
 
-  document.querySelectorAll("[data-src]").forEach(b => b.onclick = () => {
-    input.accept = ACCEPT[b.dataset.src] || ALL;
-    $("#impDlg").close();
-    input.click();
-  });
-  document.querySelectorAll("[data-howto]").forEach(b => b.onclick = () => $("#howto").showModal());
-  $("#importNotes").onclick = () => { $("#settings").close(); $("#impDlg").showModal(); };
+  const pickFiles = svc => { input.accept = ACCEPT[svc] || ALL; input.click(); };
+  document.querySelectorAll("[data-src]").forEach(b => b.onclick = () => { $("#impDlg").close(); pickFiles(b.dataset.src); });
+  document.querySelectorAll("[data-svc]").forEach(b => b.onclick = () => { $("#impDlg").close(); openGuide(b.dataset.svc); });
+  $("#importNotes").onclick = () => { $("#settings").close(); paintStates(); $("#impDlg").showModal(); };
 
+  function paintStates() {
+    document.querySelectorAll('[data-svc-state="evernote"]').forEach(s => (s.textContent = evernote.available() && evernote.connected() ? t("imp.en.connected") : ""));
+  }
+
+  // ---- Guida per servizio (P2) ----
+  function openGuide(svc, { autoStart = false } = {}) {
+    const steps = [], acts = [];
+    let title = t("imp.apple"), state = "", alt = svc;
+    const btn = (text, onclick, soft = false) => el("button", { type: "button", className: soft ? "btn soft" : "btn", textContent: text, onclick });
+    const link = (text, href) => el("a", { className: "btn soft", href, target: "_blank", rel: "noopener", textContent: text });
+    if (svc === "evernote") {
+      title = "Evernote";
+      if (evernote.available() && evernote.connected()) {
+        const last = evernote.lastImport();
+        state = last ? t("imp.en.connectedLast", { date: day(last) }) : t("imp.en.connected");
+        acts.push(btn(t("imp.en.again"), () => importEvernote()), btn(t("imp.en.disconnect"), () => { evernote.disconnect(); toast(t("imp.en.disconnected")); paintStates(); guide.close(); }, true));
+      } else if (evernote.available()) {
+        steps.push(t("imp.en.step1"));
+        acts.push(btn(t("imp.en.connect"), () => evernote.connect()));
+      } else {
+        steps.push(t("imp.enx.step1"), t("imp.enx.step2"));
+        acts.push(btn(t("imp.pickFile"), () => { guide.close(); pickFiles("evernote"); }));
+        alt = "";
+      }
+    } else if (svc === "keep") {
+      title = "Google Keep";
+      steps.push(el("li", {}, t("imp.keep.step1"), el("br"), link(t("imp.keep.openTakeout"), TAKEOUT_KEEP)), t(drivePickerReady() ? "imp.keep.step2" : "imp.keep.step2x"), t("imp.keep.step3"));
+      if (drivePickerReady()) acts.push(btn(t("imp.keep.fromDrive"), async () => {
+        try { const f = await pickTakeoutFromDrive(lang()); if (f) { guide.close(); await analyse([f]); } }
+        catch { toast(t("imp.keep.driveFail")); }
+      }));
+      else { acts.push(btn(t("imp.pickFile"), () => { guide.close(); pickFiles("keep"); })); alt = ""; }
+    } else {
+      const s1 = el("li", {}, t(CONFIG.appleShortcutUrl ? "imp.apple.step1" : "imp.apple.step1x"));
+      if (CONFIG.appleShortcutUrl) s1.append(el("br"), link(t("imp.apple.addShortcut"), CONFIG.appleShortcutUrl));
+      steps.push(s1, t("imp.apple.step2"), t("imp.apple.step3"));
+      acts.push(btn(t("imp.pickFile"), () => { guide.close(); pickFiles("apple"); }));
+      alt = "";
+    }
+    $("#guideT").textContent = title;
+    $("#guideState").textContent = state; $("#guideState").hidden = !state;
+    $("#guideSteps").replaceChildren(...steps.map(s => (typeof s === "string" ? el("li", { textContent: s }) : s)));
+    $("#guideSteps").hidden = !steps.length;
+    $("#guideProg").textContent = "";
+    $("#guideActs").replaceChildren(...acts);
+    $("#guideAlt").replaceChildren(...(alt ? [t("welcome.or") + " ", el("button", { type: "button", className: "link", textContent: t("imp.fromPhone"), onclick: () => { guide.close(); pickFiles(alt); } })] : []));
+    if (!guide.open) guide.showModal();
+    if (autoStart) importEvernote();
+  }
+
+  // ---- Evernote collegato (P3) ----
+  let busy = false;
+  async function importEvernote() {
+    if (busy) return; busy = true;
+    const prog = $("#guideProg"), buttons = [...$("#guideActs").querySelectorAll("button")];
+    buttons.forEach(b => (b.disabled = true));
+    say("reading", "think");
+    try {
+      const r = await evernote.fetchNew((done, total) => { prog.textContent = total ? t("imp.en.progress", { done, total }) : t("imp.en.checking"); });
+      guide.close();
+      if (!r.total) { say("importNone", "think"); toast(t("imp.en.nothingNew")); return; }
+      const d = dedupe(await existing(), r.notes);
+      if (!d.added.length) { evernote.markDone(r.upTo); toast(t("imp.en.nothingNew")); return; }
+      preview({ notes: d.added, duplicates: d.duplicates, skipped: [], pause: r.pause }, groups(d.added), () => evernote.markDone(r.upTo));
+    } catch (e) {
+      prog.textContent = "";
+      if (e.message === "evernote-auth") { evernote.disconnect(); paintStates(); toast(t("imp.en.expired")); }
+      else toast(t("imp.en.fail"));
+      say("importFail", "think");
+    } finally {
+      busy = false;
+      buttons.forEach(b => (b.disabled = false));
+    }
+  }
+
+  // Ritorno dal ponte dopo «Collega Evernote»: si parte subito con l'import.
+  const back = evernote.finish();
+  if (back === true) { say("syncOn", "wow"); openGuide("evernote", { autoStart: true }); }
+  else if (back === false) toast(t("imp.en.fail"));
+  paintStates();
+
+  // ---- File (dal telefono o da Drive) ----
   input.onchange = async () => {
     const files = [...input.files]; input.value = "";
     if (!files.length) return;
+    await analyse(await Promise.all(files.map(async f => ({ name: f.name, bytes: new Uint8Array(await f.arrayBuffer()), date: f.lastModified }))));
+  };
+  async function analyse(read) {
     say("reading", "think");
     let r;
     try {
       const { importFiles } = await import("./logic/import/index.js");
-      const read = await Promise.all(files.map(async f => ({ name: f.name, bytes: new Uint8Array(await f.arrayBuffer()), date: f.lastModified })));
       r = await importFiles(read, await existing());
     } catch { say("importFail", "think"); return; }
-    if (!r.notes.length) { say("importNone", "think"); preview(r, []); return; }
+    if (!r.notes.length) say("importNone", "think");
     preview(r, groups(r.notes));
-  };
+  }
 
-  function preview(r, gs) {
+  // ---- Anteprima (P4 del 1° dicembre) ----
+  function preview(r, gs, after = () => {}) {
     const total = () => [...dlg.querySelectorAll("#groups input:checked")].reduce((s, c) => s + +c.dataset.n, 0);
     $("#previewT").textContent = gs.length ? t("imp.found", { n: r.notes.length }) : t("imp.none");
     $("#groups").replaceChildren(...gs.map(g => {
-      const li = document.createElement("li"), lab = document.createElement("label");
       const box = Object.assign(document.createElement("input"), { type: "checkbox", checked: true, value: g.key });
       box.dataset.n = g.count;
-      const name = document.createElement("b");
       const src = SOURCE[g.source] || t("imp.apple");
-      name.textContent = [src, g.notebook !== src ? g.notebook : ""].filter(Boolean).join(" · ");
-      const n = Object.assign(document.createElement("span"), { className: "n", textContent: String(g.count) });
-      lab.append(box, name, n); li.append(lab); return li;
+      const name = el("b", { textContent: [src, g.notebook !== src ? g.notebook : ""].filter(Boolean).join(" · ") });
+      return el("li", {}, el("label", {}, box, name, el("span", { className: "n", textContent: String(g.count) })));
     }));
-    const notes = [];
-    if (r.duplicates.length) notes.push(t("imp.dups", { n: r.duplicates.length }));
-    if (r.skipped.length) notes.push(t("imp.skipped", { files: r.skipped.map(s => s.name).join(", ") }));
-    $("#previewNote").textContent = notes.join(" · ");
+    const info = [];
+    if (r.duplicates?.length) info.push(t("imp.dups", { n: r.duplicates.length }));
+    if (r.skipped?.length) info.push(t("imp.skipped", { files: r.skipped.map(s => s.name).join(", ") }));
+    if (r.pause) info.push(t("imp.en.pause", { min: Math.ceil(r.pause / 60) }));
+    $("#previewNote").textContent = info.join(" · ");
     const go = $("#previewGo");
     const paint = () => { const n = total(); go.textContent = t("imp.go", { n }); go.disabled = !n; };
     go.hidden = !gs.length;
@@ -63,9 +149,9 @@ export function setupImport({ existing, save, say, track = () => {} }) {
     dlg.returnValue = "";
     dlg.onclose = async () => {
       if (dlg.returnValue !== "ok") return;
-      const keys = [...dlg.querySelectorAll("#groups input:checked")].map(c => c.value);
-      const chosen = pickGroups(r.notes, keys);
+      const chosen = pickGroups(r.notes, [...dlg.querySelectorAll("#groups input:checked")].map(c => c.value));
       await save(chosen);
+      after();
       say("notesIn", "wow");
       toast(t("imp.done", { n: chosen.length }));
       track("import-notes");

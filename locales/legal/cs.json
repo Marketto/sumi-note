@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Poznámky můžeš importovat ze souborů: souborů .enex exportovaných z Evernote, archivu Google Takeout pro Google Keep a souborů .txt, .md nebo .html exportovaných z Poznámek Apple. Soubory se čtou pouze v tomto zařízení. Aplikace nemá přístup k tvému účtu Evernote, Google Keep ani iCloud."
+      "Poznámky můžeš importovat ze souborů: souborů .enex z Evernote, archivu Google Takeout pro Keep, souborů .txt, .md nebo .html z Poznámek Apple. Soubory se čtou pouze na tomto zařízení. Pokud připojíš Evernote, aplikace čte tvé poznámky prostřednictvím malé služby vývojáře na Cloudflare (Cloudflare Inc.), která uchovává klíč aplikace a předává požadavky, aniž by ukládala jejich obsah. Tvůj přístupový kód k Evernote zůstává pouze na tomto zařízení a odstraníš ho tlačítkem «Odpojit Evernote» (můžeš ho také zrušit v nastavení svého účtu Evernote). U Google Keep můžeš vybrat zip z Takeout ze svého Google Drive: aplikace vidí jen soubor, který vybereš. Aplikace nemá přístup ke Google Keep ani k iCloudu."
     ],
     [
       "h",

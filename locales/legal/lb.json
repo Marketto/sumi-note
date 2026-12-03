@@ -37,11 +37,11 @@
     ],
     [
       "h",
-      "4. Import aus Evernote, Google Keep an Apple Notizen"
+      "4. Import vun Evernote, Google Keep an Apple Notizen"
     ],
     [
       "p",
-      "Du kanns Notizen aus Dateien importéieren: .enex-Dateien, déi aus Evernote exportéiert goufen, d'Google-Takeout-Archiv fir Google Keep an .txt-, .md- oder .html-Dateien, déi aus Apple Notizen exportéiert goufen. D'Dateie ginn nëmmen op dësem Apparat gelies. D'App hëlt keen Zougrëff op däi Evernote-, Google-Keep- oder iCloud-Kont."
+      "Du kanns Notizen aus Dateien importéieren (.enex vun Evernote, d’Google-Takeout-Archiv fir Keep, .txt, .md oder .html vun Apple Notizen): D’Dateie ginn nëmmen op dësem Apparat gelies. Wann s du Evernote verbënns, liest d’App deng Notizen iwwer e klenge Service, deen der Entwéckler op Cloudflare (Cloudflare Inc.) bedreift, dee de Schlëssel vun der App opbewahrt an Ufroen weiderleet, ouni hiren Inhalt ze späicheren. Däin Evernote-Zougangscode bleift nëmmen op dësem Apparat, an du läscht en mat „Evernote trennen“ (du kanns en och an den Astellunge vun dengem Evernote-Kont widderruffen). Fir Google Keep kanns du den Takeout-Zip vun dengem Google Drive wielen: D’App gesäit nëmmen d’Datei, déi du wiels. D’App hëlt keen Zougrëff op Google Keep oder iCloud."
     ],
     [
       "h",

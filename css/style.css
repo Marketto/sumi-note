@@ -107,6 +107,13 @@ main:focus { outline: none; }
 .cmp p { margin: var(--s1) 0 0; overflow-wrap: anywhere; }
 .cmp .cmp-t { font-weight: 700; }
 .cmp .cmp-b { white-space: pre-wrap; max-height: 40vh; overflow: auto; font-size: .9rem; }
+/* Guida per servizio (P2, 2026-12-03) */
+.steps { margin: 0 0 var(--s3); padding-inline-start: 1.4em; display: grid; gap: var(--s3); }
+.steps li { padding-inline-start: var(--s1); overflow-wrap: anywhere; }
+.steps .btn { margin-top: var(--s2); }
+.guide-prog:empty { display: none; }
+.guide-prog { margin: 0 0 var(--s3); font-weight: 600; }
+.src small:empty { display: none; }
 /* Elenco delle note */
 .notes { list-style: none; padding: 0; margin: var(--s3) 0 0; display: grid; gap: var(--s2); }
 .notes li { display: grid; gap: 2px; padding: var(--s3) var(--s4); border-radius: var(--radius-s); background: var(--bg); border: 1px solid var(--line); overflow-wrap: anywhere; }

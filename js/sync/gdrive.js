@@ -29,6 +29,15 @@ async function askToken(prompt) {
   });
 }
 
+/** Token per il selettore di Drive (import da Takeout): quello della sincronizzazione se valido, altrimenti lo chiede (serve un tocco).
+ *  Non attiva la sincronizzazione. */
+export async function driveToken() {
+  const t = saved.get(KEY);
+  if (t?.access && t.exp > Date.now()) return t.access;
+  const oauth = await loadGis();
+  return new Promise((ok, ko) => oauth.initTokenClient({ client_id: CONFIG.googleClientId, scope: SCOPE, prompt: "", callback: r => (r.access_token ? ok(r.access_token) : ko(new Error("auth"))), error_callback: () => ko(new Error("auth")) }).requestAccessToken());
+}
+
 function token() {
   const t = saved.get(KEY);
   if (!t) throw new Error("not-connected");

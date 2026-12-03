@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Du kan importera anteckningar från filer: .enex-filer exporterade från Evernote, Google Takeout-arkivet för Google Keep och .txt-, .md- eller .html-filer exporterade från Apple Anteckningar. Filerna läses bara på den här enheten. Appen kommer inte åt ditt Evernote-, Google Keep- eller iCloud-konto."
+      "Du kan importera anteckningar från filer (.enex från Evernote, Google Takeout-arkivet för Keep, .txt, .md eller .html från Apple Anteckningar): filerna läses bara på den här enheten. Om du ansluter Evernote läser appen dina anteckningar via en liten tjänst som utvecklaren driver på Cloudflare (Cloudflare Inc.), som förvarar appens nyckel och vidarebefordrar förfrågningar utan att lagra deras innehåll; din åtkomstkod till Evernote stannar bara på den här enheten och du tar bort den med ”Koppla från Evernote” (du kan också återkalla den i inställningarna för ditt Evernote-konto). För Google Keep kan du välja Takeout-zipfilen från din Google Drive: appen ser bara filen du väljer. Appen har ingen åtkomst till Google Keep eller iCloud."
     ],
     [
       "h",

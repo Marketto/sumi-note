@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Pots importar notes des de fitxers: fitxers .enex exportats d'Evernote, l'arxiu de Google Takeout per a Google Keep i fitxers .txt, .md o .html exportats de Notes d'Apple. Els fitxers només es llegeixen en aquest dispositiu. L'aplicació no accedeix al teu compte d'Evernote, Google Keep o iCloud."
+      "Pots importar notes des de fitxers: fitxers .enex d'Evernote, l'arxiu de Google Takeout per a Keep, fitxers .txt, .md o .html de Notes d'Apple. Els fitxers només es llegeixen en aquest dispositiu. Si connectes Evernote, l'aplicació llegeix les teves notes mitjançant un petit servei del desenvolupador a Cloudflare (Cloudflare Inc.), que guarda la clau de l'aplicació i reenvia les peticions sense desar-ne el contingut. El codi d'accés a Evernote es queda només en aquest dispositiu i l'elimines amb «Desconnecta Evernote» (també el pots revocar des de la configuració del teu compte d'Evernote). Per a Google Keep pots triar el zip de Takeout des del teu Google Drive: l'aplicació només veu el fitxer que tries. L'aplicació no accedeix a Google Keep ni a iCloud."
     ],
     [
       "h",

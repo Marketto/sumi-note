@@ -13,27 +13,31 @@ const b64 = s => { const bin = atob(s.replace(/\s+/g, "")); const u = new Uint8A
 
 export const isEnex = text => /<en-export[\s>]/.test(String(text).slice(0, 2000));
 
+/** Nota di Sumi da una nota di Evernote già letta (da .enex o dall'API): ENML → Markdown, immagini e allegati al loro posto.
+ *  resources: [{ bytes, mime, name }] (l'MD5 dei byte collega l'allegato al tag en-media nel testo). */
+export function noteFromEnml({ title, enml, created, updated, tags = [], notebook = "", resources = [] }, now = Date.now()) {
+  const taken = new Set(), byHash = new Map(), attachments = [];
+  for (const r of resources) {
+    if (!r?.bytes) continue;
+    const mime = r.mime || "application/octet-stream";
+    const ext = mime.split("/")[1]?.replace("jpeg", "jpg").replace(/[^a-z0-9]/g, "") || "bin";
+    const a = { name: uniqueName(String(r.name || "").trim() || `allegato.${ext}`, taken), mime, bytes: r.bytes };
+    attachments.push(a); byHash.set(md5(r.bytes), a);
+  }
+  const used = new Set();
+  let body = htmlToMarkdown(enml || "")
+    .replace(/!\[\]\(en-media:([0-9a-f]+)\)/g, (_, h) => { const a = byHash.get(h); if (!a) return ""; used.add(a); return attLink(a); });
+  const rest = attachments.filter(a => !used.has(a));
+  if (rest.length) body += "\n\n" + rest.map(attLink).join("\n");
+  return makeNote({ title: String(title || "").trim() || titleFrom(body, "Nota"), body, notebook, tags, attachments, created, updated, source: "evernote" }, now);
+}
+
 export function parseEnex(xml, notebook = "", now = Date.now()) {
-  return all(xml, "note").map(x => {
-    const taken = new Set(), byHash = new Map(), attachments = [];
-    for (const r of all(x, "resource")) {
-      const data = one(r, "data"); if (!data) continue;
-      const bytes = b64(data), mime = one(r, "mime").trim() || "application/octet-stream";
-      const ext = mime.split("/")[1]?.replace("jpeg", "jpg").replace(/[^a-z0-9]/g, "") || "bin";
-      const a = { name: uniqueName(decodeEntities(one(r, "file-name")).trim() || `allegato.${ext}`, taken), mime, bytes };
-      attachments.push(a); byHash.set(md5(bytes), a);
-    }
-    const used = new Set();
-    let body = htmlToMarkdown(unCdata(one(x, "content")))
-      .replace(/!\[\]\(en-media:([0-9a-f]+)\)/g, (_, h) => { const a = byHash.get(h); if (!a) return ""; used.add(a); return attLink(a); });
-    const rest = attachments.filter(a => !used.has(a));
-    if (rest.length) body += "\n\n" + rest.map(attLink).join("\n");
-    const title = decodeEntities(one(x, "title")).trim();
-    return makeNote({
-      title: title || titleFrom(body, "Nota"), body, notebook,
-      tags: all(x, "tag").map(t => decodeEntities(t)), attachments,
-      created: enDate(one(x, "created")), updated: enDate(one(x, "updated")),
-      source: "evernote",
-    }, now);
-  });
+  return all(xml, "note").map(x => noteFromEnml({
+    title: decodeEntities(one(x, "title")),
+    enml: unCdata(one(x, "content")),
+    created: enDate(one(x, "created")), updated: enDate(one(x, "updated")),
+    tags: all(x, "tag").map(t => decodeEntities(t)), notebook,
+    resources: all(x, "resource").map(r => { const data = one(r, "data"); return data ? { bytes: b64(data), mime: one(r, "mime").trim(), name: decodeEntities(one(r, "file-name")) } : null; }),
+  }, now));
 }

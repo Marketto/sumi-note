@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Is féidir leat nótaí a iompórtáil ó chomhaid: comhaid .enex a easpórtáladh ó Evernote, cartlann Google Takeout do Google Keep agus comhaid .txt, .md nó .html a easpórtáladh ó Nótaí Apple. Léitear comhaid ar an ngléas seo amháin. Ní dhéanann an aip rochtain ar do chuntas Evernote, Google Keep ná iCloud."
+      "Is féidir leat nótaí a iompórtáil ó chomhaid (.enex ó Evernote, cartlann Google Takeout do Keep, .txt, .md nó .html ó Nótaí Apple): léitear na comhaid ar an ngléas seo amháin. Má cheanglaíonn tú Evernote, léann an aip do nótaí trí sheirbhís bheag atá á rith ag an bhforbróir ar Cloudflare (Cloudflare Inc.), a choinníonn eochair na haipe agus a sheolann ar aghaidh iarratais gan a n-ábhar a stóráil; ní fhanann do chód rochtana Evernote ach ar an ngléas seo agus bainfidh tú é le “Dícheangail Evernote” (is féidir leat é a chúlghairm freisin i socruithe do chuntais Evernote). Maidir le Google Keep, is féidir leat zip Takeout a roghnú ó do Google Drive: ní fheiceann an aip ach an comhad a roghnaíonn tú. Ní dhéanann an aip rochtain ar Google Keep ná ar iCloud."
     ],
     [
       "h",

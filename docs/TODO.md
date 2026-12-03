@@ -19,6 +19,6 @@
 - [ ] Ripristino da backup con sync attiva: le note non presenti nel backup vengono tolte anche dal cloud (finiscono nel cestino del servizio). Valutare un avviso.
 - [x] 42 lingue e testi legali tradotti (2026-12-03).
 - [x] Ponte Evernote (`worker/`) con pubblicazione da GitHub Actions; test. In attesa di chiave Evernote e segreti Cloudflare (docs/EVERNOTE.md).
-- [ ] Client Evernote nell'app (Thrift via ponte: taccuini, note, allegati → logica di import esistente) e schermata scelta nelle proposte 2026-12-03-importa-diretto.
+- [x] Client Evernote (Thrift via ponte, testato con risposte finte) e guide per servizio (P2 + P3). Da provare con un account vero dopo chiave e ponte.
 - [ ] Privacy: ponte Evernote in 42 lingue prima di attivare l'import diretto.
-- [ ] Google Keep: prendere lo zip di Takeout da Drive (Google Picker, drive.file). Note di Apple: Comando rapido «Esporta in Sumi».
+- [x] Keep da Drive (Google Picker) e guida Apple. Servono le variabili GOOGLE_API_KEY e APPLE_SHORTCUT_URL (docs/CLOUD.md, docs/APPLE.md).

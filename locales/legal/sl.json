@@ -37,11 +37,11 @@
     ],
     [
       "h",
-      "4. Uvoz iz Evernote, Google Keep in Apple Notes"
+      "4. Uvoz iz Evernote, Google Keep in Zapiskov Apple"
     ],
     [
       "p",
-      "Zapiske lahko uvoziš iz datotek: datotek .enex, izvoženih iz Evernote, arhiva Google Takeout za Google Keep ter datotek .txt, .md ali .html, izvoženih iz Apple Notes. Datoteke se berejo samo na tej napravi. Aplikacija ne dostopa do tvojega računa Evernote, Google Keep ali iCloud."
+      "Zapiske lahko uvozite iz datotek (.enex iz Evernote, arhiv Google Takeout za Keep, .txt, .md ali .html iz Zapiskov Apple): datoteke se berejo samo na tej napravi. Če povežete Evernote, aplikacija prebere vaše zapiske prek majhne storitve razvijalca na Cloudflare (Cloudflare Inc.), ki hrani ključ aplikacije in posreduje zahteve, ne da bi shranjevala njihovo vsebino; vaša dostopna koda za Evernote ostane samo na tej napravi, odstranite pa jo z gumbom »Prekini povezavo z Evernote« (prekličete jo lahko tudi v nastavitvah svojega računa Evernote). Za Google Keep lahko izberete zip arhiv Takeout iz svojega Google Drive: aplikacija vidi samo datoteko, ki jo izberete. Aplikacija nima dostopa do Google Keep ali iCloud."
     ],
     [
       "h",

@@ -2,5 +2,12 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.2.0
+- Importa: scegli Evernote, Google Keep o Note di Apple e segui la guida in 3 passi.
+- Evernote si collega al tuo account e «Importa le novità» prende solo le note nuove.
+- Google Keep: Takeout già impostato su Keep e zip preso da Google Drive con un tocco.
+- Sincronizzazione con Dropbox e Google Drive, con confronto se una nota cambia su due dispositivi.
+- 42 lingue. Privacy aggiornata (Evernote e Google Drive).
+
 ## 0.1.0
 - Prima versione.

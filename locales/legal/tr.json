@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Notları dosyalardan içe aktarabilirsin: Evernote'tan dışa aktarılan .enex dosyaları, Google Keep için Google Takeout arşivi ve Apple Notlar'dan dışa aktarılan .txt, .md veya .html dosyaları. Dosyalar yalnızca bu cihazda okunur. Uygulama Evernote, Google Keep veya iCloud hesabına erişmez."
+      "Notları dosyalardan içe aktarabilirsiniz (Evernote'tan .enex, Keep için Google Takeout arşivi, Apple Notlar'dan .txt, .md veya .html): dosyalar yalnızca bu cihazda okunur. Evernote'u bağlarsanız uygulama notlarınızı, geliştiricinin Cloudflare (Cloudflare Inc.) üzerinde çalıştırdığı küçük bir hizmet aracılığıyla okur; bu hizmet uygulamanın anahtarını saklar ve istekleri içeriklerini depolamadan iletir; Evernote erişim kodunuz yalnızca bu cihazda kalır ve “Evernote bağlantısını kes” ile kaldırırsınız (Evernote hesabınızın ayarlarından da iptal edebilirsiniz). Google Keep için Google Drive'ınızdaki Takeout zip dosyasını seçebilirsiniz: uygulama yalnızca seçtiğiniz dosyayı görür. Uygulama Google Keep'e veya iCloud'a erişmez."
     ],
     [
       "h",

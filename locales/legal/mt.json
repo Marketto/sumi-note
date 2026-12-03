@@ -37,11 +37,11 @@
     ],
     [
       "h",
-      "4. Importazzjoni minn Evernote, Google Keep u Apple Notes"
+      "4. Importazzjoni minn Evernote, Google Keep u Notes ta’ Apple"
     ],
     [
       "p",
-      "Tista' timporta noti minn fajls: fajls .enex esportati minn Evernote, l-arkivju Google Takeout għal Google Keep u fajls .txt, .md jew .html esportati minn Apple Notes. Il-fajls jinqraw biss fuq dan l-apparat. L-app ma taċċedix il-kont Evernote, Google Keep jew iCloud tiegħek."
+      "Tista’ timporta noti minn fajls (.enex minn Evernote, l-arkivju ta’ Google Takeout għal Keep, .txt, .md jew .html minn Notes ta’ Apple): il-fajls jinqraw biss fuq dan l-apparat. Jekk tgħaqqad Evernote, l-app taqra n-noti tiegħek permezz ta’ servizz żgħir imħaddem mill-iżviluppatur fuq Cloudflare (Cloudflare Inc.), li jżomm iċ-ċavetta tal-app u jgħaddi t-talbiet mingħajr ma jaħżen il-kontenut tagħhom; il-kodiċi ta’ aċċess tiegħek għal Evernote jibqa’ biss fuq dan l-apparat u tneħħih b’“Aqta’ Evernote” (tista’ tirrevokah ukoll mis-settings tal-kont tiegħek ta’ Evernote). Għal Google Keep tista’ tagħżel iz-zip ta’ Takeout mill-Google Drive tiegħek: l-app tara biss il-fajl li tagħżel. L-app ma taċċessax Google Keep jew iCloud."
     ],
     [
       "h",

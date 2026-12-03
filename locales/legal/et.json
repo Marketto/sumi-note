@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Märkmeid saad importida failidest: Evernote'ist eksporditud .enex-failid, Google Keepi Google Takeout arhiiv ning Apple'i Märkmetest eksporditud .txt-, .md- või .html-failid. Faile loetakse ainult selles seadmes. Rakendus ei pääse ligi sinu Evernote'i, Google Keepi ega iCloudi kontole."
+      "Märkmeid saad importida failidest (Evernote'i .enex, Keepi jaoks Google Takeouti arhiiv, Apple'i rakenduse Märkmed .txt, .md või .html): faile loetakse ainult selles seadmes. Kui ühendad Evernote'i, loeb rakendus sinu märkmeid arendaja väikese teenuse kaudu Cloudflare'is (Cloudflare Inc.), mis hoiab rakenduse võtit ja edastab päringuid ilma nende sisu salvestamata; sinu Evernote'i juurdepääsukood jääb ainult sellesse seadmesse ja sa eemaldad selle nupuga „Katkesta Evernote'i ühendus“ (saad selle tühistada ka oma Evernote'i konto seadetes). Google Keepi jaoks saad valida Takeouti zip-faili oma Google Drive'ist: rakendus näeb ainult sinu valitud faili. Rakendus ei pääse ligi Google Keepile ega iCloudile."
     ],
     [
       "h",

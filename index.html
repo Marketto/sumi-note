@@ -43,11 +43,11 @@
   <section class="card" id="welcome" hidden>
     <h2 data-i18n="welcome.title"></h2>
     <div class="src" role="group" data-i18n-aria="imp.from">
-      <button class="btn soft" type="button" data-src="evernote"><i class="ic ic-upload" aria-hidden="true"></i><span>Evernote</span><small>.enex</small></button>
-      <button class="btn soft" type="button" data-src="keep"><i class="ic ic-upload" aria-hidden="true"></i><span>Google Keep</span><small>Takeout .zip</small></button>
-      <button class="btn soft" type="button" data-src="apple"><i class="ic ic-upload" aria-hidden="true"></i><span data-i18n="imp.apple"></span><small>.md .txt .html</small></button>
+      <button class="btn soft" type="button" data-svc="evernote"><i class="ic ic-upload" aria-hidden="true"></i><span>Evernote</span><small data-svc-state="evernote"></small></button>
+      <button class="btn soft" type="button" data-svc="keep"><i class="ic ic-upload" aria-hidden="true"></i><span>Google Keep</span></button>
+      <button class="btn soft" type="button" data-svc="apple"><i class="ic ic-upload" aria-hidden="true"></i><span data-i18n="imp.apple"></span></button>
     </div>
-    <p class="muted small"><button class="link" type="button" data-howto data-i18n="imp.howto"></button> · <span data-i18n="imp.multi"></span></p>
+    <p class="muted small"><span data-i18n="welcome.or"></span> <button class="link" type="button" data-src="any" data-i18n="imp.fromPhone"></button></p>
     <p class="muted small"><span data-i18n="welcome.or"></span> <button class="link" type="button" id="firstNote" data-i18n="welcome.first"></button></p>
   </section>
 
@@ -115,20 +115,22 @@
   <form method="dialog" class="sheet">
     <div class="sheet-head"><h2 id="impDlgT" data-i18n="imp.settings"></h2><button class="icon-btn" value="close" data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
     <div class="src" role="group" data-i18n-aria="imp.from">
-      <button class="btn soft" type="button" data-src="evernote"><i class="ic ic-upload" aria-hidden="true"></i><span>Evernote</span><small>.enex</small></button>
-      <button class="btn soft" type="button" data-src="keep"><i class="ic ic-upload" aria-hidden="true"></i><span>Google Keep</span><small>Takeout .zip</small></button>
-      <button class="btn soft" type="button" data-src="apple"><i class="ic ic-upload" aria-hidden="true"></i><span data-i18n="imp.apple"></span><small>.md .txt .html</small></button>
+      <button class="btn soft" type="button" data-svc="evernote"><i class="ic ic-upload" aria-hidden="true"></i><span>Evernote</span><small data-svc-state="evernote"></small></button>
+      <button class="btn soft" type="button" data-svc="keep"><i class="ic ic-upload" aria-hidden="true"></i><span>Google Keep</span></button>
+      <button class="btn soft" type="button" data-svc="apple"><i class="ic ic-upload" aria-hidden="true"></i><span data-i18n="imp.apple"></span></button>
     </div>
-    <p class="muted small"><button class="link" type="button" data-howto data-i18n="imp.howto"></button> · <span data-i18n="imp.multi"></span></p>
+    <p class="muted small"><span data-i18n="welcome.or"></span> <button class="link" type="button" data-src="any" data-i18n="imp.fromPhone"></button></p>
   </form>
 </dialog>
 
-<dialog id="howto" aria-labelledby="howtoT">
+<dialog id="guide" aria-labelledby="guideT">
   <form method="dialog" class="sheet">
-    <div class="sheet-head"><h2 id="howtoT" data-i18n="imp.howto"></h2><button class="icon-btn" value="close" data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
-    <h3>Evernote</h3><p data-i18n="howto.evernote"></p>
-    <h3>Google Keep</h3><p data-i18n="howto.keep"></p>
-    <h3 data-i18n="imp.apple"></h3><p data-i18n="howto.apple"></p>
+    <div class="sheet-head"><h2 id="guideT"></h2><button class="icon-btn" value="close" data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
+    <p class="muted" id="guideState"></p>
+    <ol class="steps" id="guideSteps"></ol>
+    <p class="guide-prog" id="guideProg" role="status" aria-live="polite"></p>
+    <div class="src" id="guideActs"></div>
+    <p class="muted small" id="guideAlt"></p>
   </form>
 </dialog>
 
