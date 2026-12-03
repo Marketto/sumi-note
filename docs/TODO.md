@@ -15,3 +15,5 @@
 - [ ] Editor completo delle note, taccuini, etichette, ricerca, cestino (R-NOTE-*): prima la pagina di proposte.
 - [ ] Export in .md/.zip (R-DATI-05). Importazioni grandi in un Worker (R17).
 - [ ] OneDrive: registrazione rimandata (serve un account Azure gratuito, vedi docs/CLOUD.md). Nell'app resta spento finché manca `ONEDRIVE_CLIENT_ID`.
+- [x] Sincronizzazione con Dropbox e Google Drive (P1 + P5 + P8): `js/sync/`, logica in `js/logic/sync/`, test con cloud finto. Da provare sui servizi veri dopo la prima pubblicazione.
+- [ ] Ripristino da backup con sync attiva: le note non presenti nel backup vengono tolte anche dal cloud (finiscono nel cestino del servizio). Valutare un avviso.

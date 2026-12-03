@@ -14,13 +14,15 @@ import { gate, showLegal } from "./legal.js";
 import * as usage from "./usage.js";
 import * as bg from "./background.js";
 import { setMusic, wanted, playing } from "./music.js";
-import { allNotes, putNotes, replaceAll } from "./notes-db.js";
+import { allNotes, putNotes, deleteNotes, replaceAll } from "./notes-db.js";
 import { makeNote } from "./logic/note.js";
 import { makeBackup, readBackup } from "./logic/backup.js";
 import { setupImport } from "./import-ui.js";
+import { setupSync } from "./sync-ui.js";
 
 const $ = s => document.querySelector(s);
 let notes = [];
+let sync = { changed() {} }; // pronto dopo setupSync
 let mascot = { say: (ev) => toast(t(`mascot.ev.${ev}`)) }; // senza mascotte i messaggi diventano avvisi
 
 // Prima riga utile del testo, senza segni Markdown, per l'anteprima nell'elenco.
@@ -52,7 +54,7 @@ function setupNotes() {
     if (dlg.returnValue !== "save") return;
     const title = $("#noteTitle").value.trim(), body = $("#noteBody").value;
     if (!title && !body.trim()) { mascot.say("empty", "think"); return; }
-    await putNotes([makeNote({ title, body, source: "sumi" })]); await reload();
+    await putNotes([makeNote({ title, body, source: "sumi" })]); await reload(); sync.changed();
     mascot.say("added"); usage.track("add");
   };
 }
@@ -86,8 +88,8 @@ function setupSettings() {
     if (!f) return;
     try {
       const before = notes;
-      await replaceAll(readBackup(await f.text(), CONFIG.id)); await reload(); dlg.close(); mascot.say("imported", "wow"); usage.track("import");
-      toast(t("backup.done"), { label: t("backup.undo"), run: async () => { await replaceAll(before); await reload(); } }); // si può annullare
+      await replaceAll(readBackup(await f.text(), CONFIG.id)); await reload(); sync.changed(); dlg.close(); mascot.say("imported", "wow"); usage.track("import");
+      toast(t("backup.done"), { label: t("backup.undo"), run: async () => { await replaceAll(before); await reload(); sync.changed(); } }); // si può annullare
     }
     catch { toast(t("backup.bad")); }
   };
@@ -121,7 +123,8 @@ async function start() {
   }
 
   setupNotes();
-  setupImport({ existing: allNotes, save: async chosen => { await putNotes(chosen); await reload(); }, say: (e, m) => mascot.say(e, m), track: usage.track });
+  setupImport({ existing: allNotes, save: async chosen => { await putNotes(chosen); await reload(); sync.changed(); }, say: (e, m) => mascot.say(e, m), track: usage.track });
+  sync = await setupSync({ db: { all: allNotes, put: putNotes, del: deleteNotes }, onChange: reload, say: (e, m) => mascot.say(e, m) });
   await reload();
 
   const ok = await gate({ mascotSvg: CONFIG.mascot ? mascotSVG({ size: 72 }) : "", askStats: usage.available() && usage.consent() === null });

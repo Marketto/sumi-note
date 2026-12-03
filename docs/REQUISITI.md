@@ -15,8 +15,9 @@ e si sincronizzano, se l'utente vuole, sul **suo** cloud. Mascotte: Sumi, seppia
 ## DATI — Archivio e sync (R18)
 - R-DATI-01 Archivio locale in IndexedDB; ogni nota ha id, data di modifica e versione per la sync.
 - R-DATI-02 Sync facoltativa su Dropbox, Google Drive, OneDrive (OAuth PKCE nel browser, nessun server nostro). Una nota = un file `.md` con intestazione YAML in una cartella `Sumi Note/` del cloud dell'utente, così le note restano leggibili anche senza l'app.
-- R-DATI-03 Conflitti: vince la modifica più recente; l'altra versione resta come «copia in conflitto». Mai cancellare senza traccia.
-- R-DATI-04 Più cloud insieme possibili; uno è il «principale».
+- R-DATI-03 Conflitti: finestra con le due versioni affiancate e «Tieni quella del cloud / Tieni questa / Tienile entrambe» (proposta P8, 2026-12-03); chiusa senza scelta, la nota resta com'è e si richiede alla volta dopo. Le cancellazioni nel cloud vanno nel cestino del servizio (recuperabili). Mai cancellare senza traccia.
+- R-DATI-04 Più cloud insieme possibili, sincronizzati uno dopo l'altro. Sincronizzazione automatica all'apertura, dopo ogni modifica, al ritorno della rete, ogni 5 minuti con l'app aperta.
+- R-DATI-07 Dove: Impostazioni → «Sincronizza» con Collega/Scollega per ogni cloud, ultima sincronizzazione e «Sincronizza ora» (P1). Stato: riga sotto la barra «Sincronizzato alle…», «Sincronizzazione…», «Offline…», «{cloud} chiede di nuovo l'accesso · Riprendi» (Google, dopo un'ora), «Problema con {cloud} · Riprova» (P5).
 - R-DATI-05 Esporta tutto in `.zip` di `.md` e importa da `.zip`/`.md`/`.txt`.
 - R-DATI-06 Permessi minimi, come promesso nella privacy (R14): Dropbox «App folder», Google Drive `drive.file`, OneDrive `Files.ReadWrite.AppFolder`. Token solo in locale.
 

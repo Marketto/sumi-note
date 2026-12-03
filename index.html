@@ -32,6 +32,7 @@
     <button class="icon-btn" id="settingsBtn" type="button" data-i18n-aria="ui.settings" aria-haspopup="dialog"><i class="ic ic-settings" aria-hidden="true"></i></button>
   </nav>
 </header>
+<p class="sync-strip" id="syncStrip" role="status" hidden><i class="ic ic-cloud" id="syncIc" aria-hidden="true"></i><span id="syncTxt"></span><button class="link" type="button" id="syncAct" hidden></button></p>
 
 <main id="main" tabindex="-1">
   <section class="hero">
@@ -79,6 +80,13 @@
         <label><input type="radio" name="theme" value="contrast"><span><i class="ic ic-contrast" aria-hidden="true"></i><span data-i18n="theme.contrast"></span></span></label>
         <label><input type="radio" name="theme" value="cb"><span><i class="ic ic-eye" aria-hidden="true"></i><span data-i18n="theme.cb"></span></span></label>
       </div>
+    </fieldset>
+    <fieldset class="field" id="syncSet">
+      <legend><i class="ic ic-cloud" aria-hidden="true"></i> <span data-i18n="sync.title"></span></legend>
+      <ul class="clouds" id="clouds"></ul>
+      <p class="muted small" id="syncNone" data-i18n="sync.none" hidden></p>
+      <p class="muted small"><span id="syncLast"></span> <button class="link" type="button" id="syncNow" data-i18n="sync.now" hidden></button></p>
+      <p class="muted small" data-i18n="sync.where"></p>
     </fieldset>
     <div class="field">
       <span data-i18n="imp.settings"></span>
@@ -139,6 +147,17 @@
     <label class="field"><span data-i18n="note.title"></span><input id="noteTitle" autocomplete="off"></label>
     <label class="field"><span data-i18n="note.text"></span><textarea id="noteBody" rows="8"></textarea></label>
     <div class="btns"><button class="btn" value="save" data-i18n="note.save"></button></div>
+  </form>
+</dialog>
+
+<dialog id="conflict" aria-labelledby="conflictT">
+  <form method="dialog" class="sheet">
+    <div class="sheet-head"><h2 id="conflictT"></h2><button class="icon-btn" value="" data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
+    <div class="cmp">
+      <div id="cmpL"><b></b><p class="cmp-t"></p><p class="cmp-b"></p></div>
+      <div id="cmpR"><b></b><p class="cmp-t"></p><p class="cmp-b"></p></div>
+    </div>
+    <div class="src"><button class="btn" value="remote" id="keepRemote"></button><button class="btn soft" value="local" data-i18n="sync.keepLocal"></button><button class="btn soft" value="both" data-i18n="sync.keepBoth"></button></div>
   </form>
 </dialog>
 
