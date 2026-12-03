@@ -21,10 +21,12 @@ node ../app-forge/tools/icona-cloud.mjs --scatola "#a9cdf5" --sfondo "#2f3b86" -
 4. *Settings* → *Branding*: icone `branding/cloud-icon-64.png` e `cloud-icon-256.png`. ✅
 5. Copia l'*App key* nella variabile `DROPBOX_APP_KEY`. ✅ In *Development* fino a 500 utenti; oltre: *Apply for production*.
 
-## Google Drive → variabile `GOOGLE_CLIENT_ID`
-1. https://console.cloud.google.com → nuovo progetto «Sumi Note» → abilita **Google Drive API**.
-2. *Google Auth Platform*: pubblico esterno, ambito `.../auth/drive.file`; *Branding*: logo `branding/cloud-icon-120.png` (in produzione il logo compare dopo la verifica del brand).
-3. *Client* → *ID client OAuth* → **Applicazione web** → origine autorizzata `https://marketto.github.io`.
+## Google Drive → variabile `GOOGLE_CLIENT_ID` ✅
+1. https://console.cloud.google.com → progetto «Sumi Note» → abilita **Google Drive API**. ✅
+2. *Google Auth Platform* → *Inizia*: nome «Sumi Note», pubblico **Esterno**. ✅
+3. *Accesso ai dati*: solo `.../auth/drive.file`. ✅ Logo non caricato: con il logo serve la verifica del marchio (privacy online + dominio verificato); `branding/cloud-icon-120.png` è pronto per quando la si vorrà fare.
+4. *Client* → **Applicazione web**, origine `https://marketto.github.io`, nessun URI di reindirizzamento → ID client nella variabile `GOOGLE_CLIENT_ID`. ✅
+5. *Pubblico* → **Pubblica app** (in produzione; `drive.file` non è sensibile, nessuna verifica). ✅
 
 ## OneDrive → variabile `ONEDRIVE_CLIENT_ID`
 1. https://portal.azure.com → *Microsoft Entra ID* → *App registrations* → *New registration* «Sumi Note».
