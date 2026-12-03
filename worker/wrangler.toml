@@ -1,0 +1,9 @@
+# Ponte per Evernote: pubblicato da .github/workflows/worker.yml (vedi docs/EVERNOTE.md).
+name = "sumi-note-evernote"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+EVERNOTE_HOST = "www.evernote.com"
+ALLOWED_ORIGIN = "https://marketto.github.io"

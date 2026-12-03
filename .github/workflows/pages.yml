@@ -21,6 +21,7 @@ jobs:
           DROPBOX_APP_KEY: ${{ vars.DROPBOX_APP_KEY }}
           GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}
           ONEDRIVE_CLIENT_ID: ${{ vars.ONEDRIVE_CLIENT_ID }}
+          EVERNOTE_PROXY_URL: ${{ vars.EVERNOTE_PROXY_URL }}
         run: |
           [ -f icons/icon-192.png ] || { echo "::error::Mancano le icone: lancia npm run icons e fai commit di icons/"; exit 1; }
           V=$(grep -oP 'APP_VERSION = "\K[^"]+' js/version.js)
@@ -28,7 +29,7 @@ jobs:
           for d in vendor assets proposte; do [ -d $d ] && cp -r $d _site/ || true; done
           sed -i "s/const VERSION = \"dev\"/const VERSION = \"$V\"/" _site/sw.js
           # Identificativi pubblici dei cloud (non segreti, OAuth PKCE): vedi docs/CLOUD.md
-          node -e 'const fs=require("fs"),f="_site/js/config.js";let s=fs.readFileSync(f,"utf8");for(const[k,v]of[["dropboxKey","DROPBOX_APP_KEY"],["googleClientId","GOOGLE_CLIENT_ID"],["onedriveClientId","ONEDRIVE_CLIENT_ID"]]){const x=(process.env[v]||"").replace(/[^\w.-]/g,"");s=s.replace(`"${k}": ""`,`"${k}": "${x}"`)}fs.writeFileSync(f,s)'
+          node -e 'const fs=require("fs"),f="_site/js/config.js";let s=fs.readFileSync(f,"utf8");for(const[k,v]of[["dropboxKey","DROPBOX_APP_KEY"],["googleClientId","GOOGLE_CLIENT_ID"],["onedriveClientId","ONEDRIVE_CLIENT_ID"]]){const x=(process.env[v]||"").replace(/[^\w.-]/g,"");s=s.replace(`"${k}": ""`,`"${k}": "${x}"`)}const p=(process.env.EVERNOTE_PROXY_URL||"").trim().replace(/\/+$/,"");if(/^https:\/\/[\w.-]+$/.test(p))s=s.replace(`"evernoteProxy": ""`,`"evernoteProxy": "${p}"`);fs.writeFileSync(f,s)'
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
   deploy:

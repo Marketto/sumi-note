@@ -22,6 +22,7 @@ e si sincronizzano, se l'utente vuole, sul **suo** cloud. Mascotte: Sumi, seppia
 - R-DATI-06 Permessi minimi, come promesso nella privacy (R14): Dropbox «App folder», Google Drive `drive.file`, OneDrive `Files.ReadWrite.AppFolder`. Token solo in locale.
 
 ## IMP — Import da Evernote, Google Keep e Note di Apple (R18)
+- R-IMP-07 Import diretto dai servizi come modo principale (richiesta 2026-12-03), file come alternativa. Evernote: accesso all'account tramite il ponte `worker/` (Cloudflare, pubblicato con GitHub Actions, eccezione a R20, nessun dato salvato; docs/EVERNOTE.md). Google Keep: nessuna API per account personali → Takeout consegnato in Google Drive e preso da lì. Note di Apple: nessuna API → Comando rapido «Esporta in Sumi». Schermata: pagina di proposte 2026-12-03-importa-diretto.
 - R-IMP-00 Evernote: file `.enex` (un file = un taccuino), con testo formattato, liste e caselle, etichette, date e allegati collegati al punto giusto del testo.
 - R-IMP-01 Google Keep: import dello zip di Google Takeout (JSON + allegati), con etichette, colori e liste. Keep non ha API pubbliche per account personali: niente scrittura su Keep.
 - R-IMP-02 Note di Apple: import di file `.txt`/`.md`/`.html` (esportati o salvati con un Comando rapido di iOS); export in `.md` reimportabile. Nessuna API web per iCloud Note.

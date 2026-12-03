@@ -1,0 +1,51 @@
+# Pubblica il ponte per Evernote (worker/) su Cloudflare Workers. Guida: docs/EVERNOTE.md
+# Segreti del repo: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, EVERNOTE_CONSUMER_KEY, EVERNOTE_CONSUMER_SECRET.
+name: Ponte Evernote
+on:
+  push:
+    branches: [main]
+    paths: ["worker/**", ".github/workflows/worker.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: worker
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Controlla i segreti
+        id: ok
+        env:
+          CF: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          EK: ${{ secrets.EVERNOTE_CONSUMER_KEY }}
+          ES: ${{ secrets.EVERNOTE_CONSUMER_SECRET }}
+        run: |
+          missing=""
+          [ -n "$CF" ] || missing="$missing CLOUDFLARE_API_TOKEN"
+          [ -n "$ID" ] || missing="$missing CLOUDFLARE_ACCOUNT_ID"
+          [ -n "$EK" ] || missing="$missing EVERNOTE_CONSUMER_KEY"
+          [ -n "$ES" ] || missing="$missing EVERNOTE_CONSUMER_SECRET"
+          if [ -n "$missing" ]; then echo "::notice::Ponte Evernote non pubblicato: mancano i segreti$missing (docs/EVERNOTE.md)"; echo "go=no" >> "$GITHUB_OUTPUT"; else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-node@v4
+        if: steps.ok.outputs.go == 'yes'
+        with: { node-version: 22 }
+      - name: Test
+        if: steps.ok.outputs.go == 'yes'
+        run: node --test tests/worker.test.mjs
+      - name: Pubblica su Cloudflare
+        if: steps.ok.outputs.go == 'yes'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: worker
+          secrets: |
+            EVERNOTE_CONSUMER_KEY
+            EVERNOTE_CONSUMER_SECRET
+        env:
+          EVERNOTE_CONSUMER_KEY: ${{ secrets.EVERNOTE_CONSUMER_KEY }}
+          EVERNOTE_CONSUMER_SECRET: ${{ secrets.EVERNOTE_CONSUMER_SECRET }}
