@@ -14,3 +14,4 @@
 - [x] Schermata «Importa» (P1 + P4), archivio note in IndexedDB, elenco note, nuova nota semplice, palette (P6-A).
 - [ ] Editor completo delle note, taccuini, etichette, ricerca, cestino (R-NOTE-*): prima la pagina di proposte.
 - [ ] Export in .md/.zip (R-DATI-05). Importazioni grandi in un Worker (R17).
+- [ ] OneDrive: registrazione rimandata (serve un account Azure gratuito, vedi docs/CLOUD.md). Nell'app resta spento finché manca `ONEDRIVE_CLIENT_ID`.

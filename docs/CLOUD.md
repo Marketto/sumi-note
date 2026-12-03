@@ -28,7 +28,9 @@ node ../app-forge/tools/icona-cloud.mjs --scatola "#a9cdf5" --sfondo "#2f3b86" -
 4. *Client* → **Applicazione web**, origine `https://marketto.github.io`, nessun URI di reindirizzamento → ID client nella variabile `GOOGLE_CLIENT_ID`. ✅
 5. *Pubblico* → **Pubblica app** (in produzione; `drive.file` non è sensibile, nessuna verifica). ✅
 
-## OneDrive → variabile `ONEDRIVE_CLIENT_ID`
+## OneDrive → variabile `ONEDRIVE_CLIENT_ID` (rimandato, 2026-12-03)
+Con un account Microsoft personale il portale Entra dà l'errore AADSTS16000: serve una directory propria, che si ottiene attivando un account Azure gratuito (telefono e carta solo come verifica; la registrazione dell'app è gratis). Finché `ONEDRIVE_CLIENT_ID` è vuoto, OneDrive non compare nell'app.
+
 1. https://portal.azure.com → *Microsoft Entra ID* → *App registrations* → *New registration* «Sumi Note».
 2. Account: **qualsiasi organizzazione e account Microsoft personali**.
 3. Redirect URI, piattaforma **Single-page application (SPA)**: `https://marketto.github.io/sumi-note/`.
