@@ -1,0 +1,105 @@
+{
+  "title": "Avís de privacitat i condicions d'ús de Sumi Note",
+  "updated": "Versió {v}",
+  "summary": [
+    "Les teves notes es queden en aquest dispositiu. Si connectes Dropbox, Google Drive o OneDrive, es copien només al teu propi compte: el desenvolupador mai no les rep ni les veu.",
+    "No cal cap compte de Sumi Note i no hi ha publicitat.",
+    "Les estadístiques d'ús anònimes són opcionals i les pots desactivar en qualsevol moment a Configuració.",
+    "Fas servir l'aplicació sota la teva responsabilitat: llegeix l'exempció de responsabilitat a continuació."
+  ],
+  "disclaimerTitle": "Exempció de responsabilitat",
+  "disclaimer": "L'aplicació s'ofereix de franc «tal com és», sense garanties de cap mena. En instal·lar-la i fer-la servir al teu dispositiu, acceptes que el desenvolupador no és responsable dels danys directes o indirectes, de la pèrdua o l'alteració de notes (incloent-hi errors de sincronització o d'importació), ni dels mals funcionaments del teu dispositiu o dels serveis al núvol connectats. Fes còpies de seguretat periòdiques de les notes importants amb la funció d'exportació.",
+  "approve": "Aprovo expressament l'exempció de responsabilitat (articles 1341 i 1342 del Codi civil italià).",
+  "privacy": [
+    [
+      "h",
+      "1. Qui n'és el responsable"
+    ],
+    [
+      "p",
+      "Sumi Note és una aplicació gratuïta i de codi obert desenvolupada per Marketto de manera no professional. El desenvolupador no rep ni emmagatzema les teves notes: el tractament té lloc al teu dispositiu i al núvol que triïs, amb finalitats personals o domèstiques (art. 2, apartat 2, lletra c del Reglament UE 2016/679). Preguntes: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Quines dades i on"
+    ],
+    [
+      "p",
+      "Les notes (títols, text, llistes, imatges adjuntes), les llibretes, les etiquetes i la configuració (idioma, tema, consentiments) es desen només a l'emmagatzematge del navegador d'aquest dispositiu. Les esborres eliminant notes, buidant la paperera, esborrant les dades del lloc al navegador o desinstal·lant l'aplicació."
+    ],
+    [
+      "h",
+      "3. Sincronització amb el teu núvol"
+    ],
+    [
+      "p",
+      "La sincronització és opcional. Si connectes Dropbox (Dropbox Inc.), Google Drive (Google LLC) o OneDrive (Microsoft Corporation), l'aplicació es comunica directament amb aquest servei des del teu navegador, sense cap servidor intermedi, i desa les notes com a fitxers a la carpeta «Sumi Note» del teu compte, demanant només els permisos necessaris per a aquesta carpeta. El codi d'accés que emet el servei es queda només en aquest dispositiu. Pots desconnectar en qualsevol moment a Configuració i també revocar l'accés des de la configuració del teu compte. Els fitxers al núvol els tracta el proveïdor segons el seu propi avís de privacitat, possiblement fora de la Unió Europea."
+    ],
+    [
+      "h",
+      "4. Importació des d'Evernote, Google Keep i Notes d'Apple"
+    ],
+    [
+      "p",
+      "Pots importar notes des de fitxers: fitxers .enex exportats d'Evernote, l'arxiu de Google Takeout per a Google Keep i fitxers .txt, .md o .html exportats de Notes d'Apple. Els fitxers només es llegeixen en aquest dispositiu. L'aplicació no accedeix al teu compte d'Evernote, Google Keep o iCloud."
+    ],
+    [
+      "h",
+      "5. Altres serveis externs"
+    ],
+    [
+      "p",
+      "L'aplicació s'allotja a GitHub Pages (GitHub Inc.), que, com qualsevol lloc web, rep dades tècniques de la sol·licitud (adreça IP, navegador, data i hora). Si dones el consentiment per a les estadístiques, l'aplicació envia a GoatCounter només els noms d'esdeveniments anònims (p. ex. «obertura»), sense galetes, sense identificadors i mai el contingut de les teves notes."
+    ],
+    [
+      "h",
+      "6. Els teus drets"
+    ],
+    [
+      "p",
+      "Pots retirar el consentiment per a les estadístiques i desconnectar els serveis al núvol en qualsevol moment a Configuració. Les dades que tracten els serveis externs es regeixen pels seus propis avisos de privacitat i pels drets que et reconeixen."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Ús de l'aplicació"
+    ],
+    [
+      "p",
+      "Pots fer servir Sumi Note lliurement per a finalitats personals. El codi està disponible sota la llicència MIT."
+    ],
+    [
+      "h",
+      "2. Les teves notes i els serveis connectats"
+    ],
+    [
+      "p",
+      "Ets responsable de les notes que escrius o importes i de l'ús dels serveis al núvol que connectes, d'acord amb les seves condicions. Si una mateixa nota canvia en dos dispositius, l'aplicació conserva la versió més recent i desa l'altra com a còpia en conflicte: revisa aquestes còpies i guarda una exportació de les notes importants."
+    ],
+    [
+      "h",
+      "3. Sense garantia"
+    ],
+    [
+      "p",
+      "L'aplicació s'ofereix «tal com és». El desenvolupador no garanteix que estigui lliure d'errors, sempre disponible, compatible amb els serveis al núvol o els formats d'importació, ni adequada per a un propòsit determinat."
+    ],
+    [
+      "h",
+      "4. Limitació de responsabilitat"
+    ],
+    [
+      "p",
+      "En la mesura que la llei ho permeti, el desenvolupador no és responsable dels danys derivats de l'ús o de la impossibilitat d'usar l'aplicació al teu dispositiu, inclosa la pèrdua de notes."
+    ],
+    [
+      "h",
+      "5. Canvis"
+    ],
+    [
+      "p",
+      "Aquestes condicions poden canviar amb les noves versions de l'aplicació: en aquest cas et demanarem que les tornis a acceptar."
+    ]
+  ]
+}

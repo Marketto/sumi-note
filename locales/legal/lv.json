@@ -1,0 +1,105 @@
+{
+  "title": "Sumi Note privātuma paziņojums un lietošanas noteikumi",
+  "updated": "Versija {v}",
+  "summary": [
+    "Tavas piezīmes paliek šajā ierīcē. Ja pieslēgsi Dropbox, Google Drive vai OneDrive, tās tiek kopētas tikai uz tavu kontu: izstrādātājs tās nekad nesaņem un neredz.",
+    "Sumi Note konts nav vajadzīgs, un reklāmu nav.",
+    "Anonīma lietojuma statistika ir pēc izvēles, un to jebkurā brīdī vari izslēgt iestatījumos.",
+    "Lietotni lieto uz savu atbildību: izlasi tālāk redzamo atruni."
+  ],
+  "disclaimerTitle": "Atruna",
+  "disclaimer": "Lietotne tiek nodrošināta bez maksas “tāda, kāda tā ir”, bez jebkāda veida garantijām. Instalējot un lietojot to savā ierīcē, tu piekrīti, ka izstrādātājs neatbild par tiešiem vai netiešiem zaudējumiem, piezīmju zudumu vai izmaiņām (tostarp sinhronizācijas vai importa kļūdām) vai tavas ierīces vai pieslēgto mākoņpakalpojumu darbības traucējumiem. Svarīgas piezīmes regulāri dublē ar eksporta funkciju.",
+  "approve": "Es īpaši apstiprinu atrunu (Itālijas Civilkodeksa 1341. un 1342. pants).",
+  "privacy": [
+    [
+      "h",
+      "1. Kas ir atbildīgais"
+    ],
+    [
+      "p",
+      "Sumi Note ir bezmaksas atvērtā koda lietotne, ko Marketto izstrādājis neprofesionāli. Izstrādātājs tavas piezīmes nesaņem un neglabā: apstrāde notiek tavā ierīcē un tavā izvēlētajā mākonī personiskiem vai mājsaimniecības mērķiem (ES Regulas 2016/679 2. panta 2. punkta c) apakšpunkts). Jautājumi: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Kādi dati un kur"
+    ],
+    [
+      "p",
+      "Piezīmes (virsraksti, teksts, saraksti, pievienotie attēli), piezīmju grāmatas, birkas un iestatījumi (valoda, motīvs, piekrišanas) tiek glabāti tikai pārlūka krātuvē šajā ierīcē. Tu tos izdzēs, dzēšot piezīmes, iztukšojot atkritni, notīrot vietnes datus pārlūkā vai atinstalējot lietotni."
+    ],
+    [
+      "h",
+      "3. Sinhronizācija ar tavu mākoni"
+    ],
+    [
+      "p",
+      "Sinhronizācija ir pēc izvēles. Ja pieslēdz Dropbox (Dropbox Inc.), Google Drive (Google LLC) vai OneDrive (Microsoft Corporation), lietotne ar šo pakalpojumu sazinās tieši no tava pārlūka, bez starpposma servera, un saglabā piezīmes kā failus tava konta mapē “Sumi Note”, pieprasot tikai šai mapei nepieciešamās atļaujas. Pakalpojuma izsniegtais piekļuves kods paliek tikai šajā ierīcē. Jebkurā brīdī vari atvienoties iestatījumos un atsaukt piekļuvi arī sava konta iestatījumos. Mākonī esošos failus apstrādā pakalpojuma sniedzējs saskaņā ar savu privātuma paziņojumu, iespējams, ārpus Eiropas Savienības."
+    ],
+    [
+      "h",
+      "4. Imports no Evernote, Google Keep un Apple piezīmēm"
+    ],
+    [
+      "p",
+      "Piezīmes vari importēt no failiem: no Evernote eksportētiem .enex failiem, Google Takeout arhīva Google Keep un no Apple piezīmēm eksportētiem .txt, .md vai .html failiem. Faili tiek lasīti tikai šajā ierīcē. Lietotne nepiekļūst tavam Evernote, Google Keep vai iCloud kontam."
+    ],
+    [
+      "h",
+      "5. Citi ārējie pakalpojumi"
+    ],
+    [
+      "p",
+      "Lietotne tiek mitināta GitHub Pages (GitHub Inc.), kas, tāpat kā jebkura tīmekļa vietne, saņem tehniskus pieprasījuma datus (IP adresi, pārlūku, datumu un laiku). Ja piekrīti statistikai, lietotne GoatCounter sūta tikai anonīmu notikumu nosaukumus (piem., “open”), bez sīkfailiem, bez identifikatoriem un nekad nesūta tavu piezīmju saturu."
+    ],
+    [
+      "h",
+      "6. Tavas tiesības"
+    ],
+    [
+      "p",
+      "Iestatījumos jebkurā brīdī vari atsaukt piekrišanu statistikai un atvienot mākoņpakalpojumus. Ārējo pakalpojumu apstrādātajiem datiem piemēro to pašu privātuma paziņojumus un tiesības, ko tie tev piešķir."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Lietotnes lietošana"
+    ],
+    [
+      "p",
+      "Sumi Note vari brīvi lietot personiskiem mērķiem. Kods ir pieejams ar MIT licenci."
+    ],
+    [
+      "h",
+      "2. Tavas piezīmes un pieslēgtie pakalpojumi"
+    ],
+    [
+      "p",
+      "Tu esi atbildīgs par piezīmēm, ko raksti vai importē, un par pieslēgto mākoņpakalpojumu lietošanu saskaņā ar to noteikumiem. Ja viena un tā pati piezīme mainās divās ierīcēs, lietotne patur jaunāko versiju un otru saglabā kā konflikta kopiju: pārbaudi šīs kopijas un glabā svarīgu piezīmju eksportu."
+    ],
+    [
+      "h",
+      "3. Bez garantijas"
+    ],
+    [
+      "p",
+      "Lietotne tiek nodrošināta “tāda, kāda tā ir”. Izstrādātājs negarantē, ka tā ir bez kļūdām, vienmēr pieejama, saderīga ar mākoņpakalpojumiem vai importa formātiem vai piemērota konkrētam mērķim."
+    ],
+    [
+      "h",
+      "4. Atbildības ierobežojums"
+    ],
+    [
+      "p",
+      "Cik tas atļauts ar likumu, izstrādātājs neatbild par zaudējumiem, kas rodas, lietojot lietotni vai nespējot to lietot tavā ierīcē, tostarp par piezīmju zudumu."
+    ],
+    [
+      "h",
+      "5. Izmaiņas"
+    ],
+    [
+      "p",
+      "Šie noteikumi var mainīties līdz ar jaunām lietotnes versijām: tādā gadījumā lūgsim tos apstiprināt vēlreiz."
+    ]
+  ]
+}

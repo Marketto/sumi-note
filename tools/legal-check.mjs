@@ -13,6 +13,8 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith(".json"))) {
   if (!fs.existsSync(p)) { say(`manca locales/legal/${f}`); continue; }
   const d = JSON.parse(fs.readFileSync(p, "utf8"));
   for (const k of ["privacy", "terms", "summary"]) if (!Array.isArray(d[k]) || d[k].length !== en[k].length) say(`legal/${f}: «${k}» diverso dall'inglese`);
+  for (const k of ["privacy", "terms"]) if (Array.isArray(d[k]) && d[k].some((b, i) => !Array.isArray(b) || b[0] !== en[k][i]?.[0] || typeof b[1] !== "string" || !b[1].trim())) say(`legal/${f}: blocchi di «${k}» non come l'inglese (["h"|"p", "testo"])`);
+  if (Array.isArray(d.summary) && d.summary.some(x => typeof x !== "string")) say(`legal/${f}: «summary» deve contenere solo testi`);
   for (const k of ["title", "updated", "disclaimerTitle", "disclaimer", "approve"]) if (!d[k]) say(`legal/${f}: manca «${k}»`);
   if (strict && texts(d).some(s => /\[[^\]]{8,}\]/.test(s))) say(`legal/${f}: c'è ancora una parte [da adattare] a quello che fa l'app`);
 }

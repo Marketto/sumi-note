@@ -1,0 +1,105 @@
+{
+  "title": "Sumi Note privatumo pranešimas ir naudojimo sąlygos",
+  "updated": "Versija {v}",
+  "summary": [
+    "Tavo užrašai lieka šiame įrenginyje. Jei prijungsi Dropbox, Google Drive ar OneDrive, jie kopijuojami tik į tavo paskyrą: kūrėjas jų niekada negauna ir nemato.",
+    "Sumi Note paskyros nereikia ir reklamų nėra.",
+    "Anoniminė naudojimo statistika yra neprivaloma, ir ją bet kada gali išjungti nustatymuose.",
+    "Programėle naudojiesi savo rizika: perskaityk toliau pateiktą atsakomybės apribojimą."
+  ],
+  "disclaimerTitle": "Atsakomybės apribojimas",
+  "disclaimer": "Programėlė teikiama nemokamai „tokia, kokia yra“, be jokių garantijų. Įdiegdamas ir naudodamas ją savo įrenginyje sutinki, kad kūrėjas neatsako už tiesioginę ar netiesioginę žalą, užrašų praradimą ar pakeitimą (įskaitant sinchronizavimo ar importo klaidas) arba tavo įrenginio ar prijungtų debesijos paslaugų sutrikimus. Svarbius užrašus reguliariai archyvuok naudodamas eksporto funkciją.",
+  "approve": "Aiškiai patvirtinu atsakomybės apribojimą (Italijos civilinio kodekso 1341 ir 1342 straipsniai).",
+  "privacy": [
+    [
+      "h",
+      "1. Kas atsakingas"
+    ],
+    [
+      "p",
+      "Sumi Note yra nemokama atvirojo kodo programėlė, kurią Marketto sukūrė neprofesionaliai. Kūrėjas negauna ir nesaugo tavo užrašų: duomenys tvarkomi tavo įrenginyje ir tavo pasirinktame debesyje asmeniniais ar namų ūkio tikslais (ES reglamento 2016/679 2 straipsnio 2 dalies c punktas). Klausimai: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Kokie duomenys ir kur"
+    ],
+    [
+      "p",
+      "Užrašai (pavadinimai, tekstas, sąrašai, pridėti paveikslėliai), bloknotai, žymos ir nustatymai (kalba, tema, sutikimai) saugomi tik naršyklės saugykloje šiame įrenginyje. Juos ištrini ištrindamas užrašus, ištuštindamas šiukšlinę, išvalydamas svetainės duomenis naršyklėje arba pašalindamas programėlę."
+    ],
+    [
+      "h",
+      "3. Sinchronizavimas su tavo debesimi"
+    ],
+    [
+      "p",
+      "Sinchronizavimas yra neprivalomas. Jei prijungi Dropbox (Dropbox Inc.), Google Drive (Google LLC) ar OneDrive (Microsoft Corporation), programėlė su ta paslauga bendrauja tiesiogiai iš tavo naršyklės, be tarpinio serverio, ir išsaugo užrašus kaip failus tavo paskyros aplanke „Sumi Note“, prašydama tik šiam aplankui reikalingų leidimų. Paslaugos išduotas prieigos raktas lieka tik šiame įrenginyje. Bet kada gali atsijungti nustatymuose ir panaikinti prieigą paskyros nustatymuose. Debesyje esančius failus tvarko paslaugos teikėjas pagal savo privatumo pranešimą, galbūt už Europos Sąjungos ribų."
+    ],
+    [
+      "h",
+      "4. Importas iš Evernote, Google Keep ir Apple užrašų"
+    ],
+    [
+      "p",
+      "Užrašus gali importuoti iš failų: iš Evernote eksportuotų .enex failų, Google Keep skirto Google Takeout archyvo ir iš Apple užrašų eksportuotų .txt, .md ar .html failų. Failai skaitomi tik šiame įrenginyje. Programėlė neturi prieigos prie tavo Evernote, Google Keep ar iCloud paskyros."
+    ],
+    [
+      "h",
+      "5. Kitos išorinės paslaugos"
+    ],
+    [
+      "p",
+      "Programėlė talpinama GitHub Pages (GitHub Inc.), kuri, kaip ir bet kuri svetainė, gauna techninius užklausos duomenis (IP adresą, naršyklę, datą ir laiką). Jei sutinki su statistika, programėlė GoatCounter siunčia tik anoniminių įvykių pavadinimus (pvz., „open“), be slapukų, be identifikatorių ir niekada neperduoda tavo užrašų turinio."
+    ],
+    [
+      "h",
+      "6. Tavo teisės"
+    ],
+    [
+      "p",
+      "Nustatymuose bet kada gali atšaukti sutikimą dėl statistikos ir atjungti debesijos paslaugas. Išorinių paslaugų tvarkomiems duomenims taikomi jų pačių privatumo pranešimai ir jų suteikiamos teisės."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Programėlės naudojimas"
+    ],
+    [
+      "p",
+      "Sumi Note gali laisvai naudotis asmeniniais tikslais. Kodas prieinamas pagal MIT licenciją."
+    ],
+    [
+      "h",
+      "2. Tavo užrašai ir prijungtos paslaugos"
+    ],
+    [
+      "p",
+      "Esi atsakingas už užrašus, kuriuos rašai ar importuoji, ir už prijungtų debesijos paslaugų naudojimą pagal jų sąlygas. Jei tas pats užrašas pasikeičia dviejuose įrenginiuose, programėlė palieka naujausią versiją, o kitą išsaugo kaip konflikto kopiją: patikrink tas kopijas ir saugok svarbių užrašų eksportą."
+    ],
+    [
+      "h",
+      "3. Jokių garantijų"
+    ],
+    [
+      "p",
+      "Programėlė teikiama „tokia, kokia yra“. Kūrėjas negarantuoja, kad ji be klaidų, visada prieinama, suderinama su debesijos paslaugomis ar importo formatais arba tinka konkrečiam tikslui."
+    ],
+    [
+      "h",
+      "4. Atsakomybės apribojimas"
+    ],
+    [
+      "p",
+      "Kiek leidžia įstatymai, kūrėjas neatsako už žalą, atsiradusią naudojant programėlę arba negalint jos naudoti tavo įrenginyje, įskaitant užrašų praradimą."
+    ],
+    [
+      "h",
+      "5. Pakeitimai"
+    ],
+    [
+      "p",
+      "Šios sąlygos gali keistis išleidus naujas programėlės versijas: tokiu atveju vėl paprašysime su jomis sutikti."
+    ]
+  ]
+}

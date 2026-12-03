@@ -1,0 +1,105 @@
+{
+  "title": "Notă de confidențialitate și condiții de utilizare Sumi Note",
+  "updated": "Versiunea {v}",
+  "summary": [
+    "Notițele tale rămân pe acest dispozitiv. Dacă conectezi Dropbox, Google Drive sau OneDrive, sunt copiate doar în contul tău: dezvoltatorul nu le primește și nu le vede niciodată.",
+    "Nu este nevoie de un cont Sumi Note și nu există reclame.",
+    "Statisticile anonime de utilizare sunt opționale și le poți opri oricând din Setări.",
+    "Folosești aplicația pe propria răspundere: citește declinarea de responsabilitate de mai jos."
+  ],
+  "disclaimerTitle": "Declinarea responsabilității",
+  "disclaimer": "Aplicația este oferită gratuit „ca atare”, fără garanții de niciun fel. Prin instalarea și utilizarea ei pe dispozitivul tău accepți că dezvoltatorul nu răspunde pentru daune directe sau indirecte, pierderea sau alterarea notițelor (inclusiv erori de sincronizare sau de import) ori pentru defecțiuni ale dispozitivului tău sau ale serviciilor cloud conectate. Fă periodic copii de siguranță ale notițelor importante cu funcția de export.",
+  "approve": "Aprob în mod expres declinarea responsabilității (articolele 1341 și 1342 din Codul civil italian).",
+  "privacy": [
+    [
+      "h",
+      "1. Cine este responsabil"
+    ],
+    [
+      "p",
+      "Sumi Note este o aplicație gratuită, open-source, dezvoltată de Marketto în mod neprofesional. Dezvoltatorul nu primește și nu stochează notițele tale: prelucrarea are loc pe dispozitivul tău și în cloudul pe care îl alegi, în scopuri personale sau domestice (art. 2 alin. 2 lit. c din Regulamentul UE 2016/679). Întrebări: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Ce date și unde"
+    ],
+    [
+      "p",
+      "Notițele (titluri, text, liste, imagini atașate), caietele, etichetele și setările (limbă, temă, consimțăminte) sunt păstrate doar în spațiul de stocare al browserului de pe acest dispozitiv. Le ștergi ștergând notițele, golind coșul, curățând datele site-ului din browser sau dezinstalând aplicația."
+    ],
+    [
+      "h",
+      "3. Sincronizarea cu cloudul tău"
+    ],
+    [
+      "p",
+      "Sincronizarea este opțională. Dacă conectezi Dropbox (Dropbox Inc.), Google Drive (Google LLC) sau OneDrive (Microsoft Corporation), aplicația comunică direct cu acel serviciu din browserul tău, fără server intermediar, și salvează notițele ca fișiere în folderul „Sumi Note” din contul tău, cerând doar permisiunile necesare pentru acel folder. Codul de acces emis de serviciu rămâne doar pe acest dispozitiv. Te poți deconecta oricând din Setări și poți revoca accesul și din setările contului tău. Fișierele din cloud sunt prelucrate de furnizor conform propriei note de confidențialitate, posibil în afara Uniunii Europene."
+    ],
+    [
+      "h",
+      "4. Import din Evernote, Google Keep și Apple Notes"
+    ],
+    [
+      "p",
+      "Poți importa notițe din fișiere: fișiere .enex exportate din Evernote, arhiva Google Takeout pentru Google Keep și fișiere .txt, .md sau .html exportate din Apple Notes. Fișierele sunt citite doar pe acest dispozitiv. Aplicația nu accesează contul tău Evernote, Google Keep sau iCloud."
+    ],
+    [
+      "h",
+      "5. Alte servicii externe"
+    ],
+    [
+      "p",
+      "Aplicația este găzduită pe GitHub Pages (GitHub Inc.), care, ca orice site web, primește date tehnice despre cereri (adresă IP, browser, data și ora). Dacă accepți statisticile, aplicația trimite către GoatCounter doar numele evenimentelor anonime (de ex. „open”), fără cookie-uri, fără identificatori și niciodată conținutul notițelor tale."
+    ],
+    [
+      "h",
+      "6. Drepturile tale"
+    ],
+    [
+      "p",
+      "Poți retrage consimțământul pentru statistici și deconecta serviciile cloud oricând din Setări. Datele prelucrate de serviciile externe sunt reglementate de notele lor de confidențialitate și de drepturile pe care ți le acordă."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Utilizarea aplicației"
+    ],
+    [
+      "p",
+      "Poți folosi Sumi Note liber în scopuri personale. Codul este disponibil sub licența MIT."
+    ],
+    [
+      "h",
+      "2. Notițele tale și serviciile conectate"
+    ],
+    [
+      "p",
+      "Ești responsabil pentru notițele pe care le scrii sau le imporți și pentru utilizarea serviciilor cloud pe care le conectezi, conform condițiilor lor. Dacă aceeași notiță se modifică pe două dispozitive, aplicația păstrează versiunea cea mai recentă și o salvează pe cealaltă ca copie în conflict: verifică acele copii și păstrează un export al notițelor importante."
+    ],
+    [
+      "h",
+      "3. Fără garanție"
+    ],
+    [
+      "p",
+      "Aplicația este oferită „ca atare”. Dezvoltatorul nu garantează că este fără erori, mereu disponibilă, compatibilă cu serviciile cloud sau cu formatele de import ori potrivită pentru un anumit scop."
+    ],
+    [
+      "h",
+      "4. Limitarea răspunderii"
+    ],
+    [
+      "p",
+      "În măsura permisă de lege, dezvoltatorul nu răspunde pentru daunele rezultate din utilizarea aplicației sau din imposibilitatea de a o utiliza pe dispozitivul tău, inclusiv pierderea notițelor."
+    ],
+    [
+      "h",
+      "5. Modificări"
+    ],
+    [
+      "p",
+      "Aceste condiții se pot schimba odată cu versiunile noi ale aplicației: în acest caz, ți se va cere să le accepți din nou."
+    ]
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "title": "A Sumi Note adatvédelmi tájékoztatója és felhasználási feltételei",
+  "updated": "{v} verzió",
+  "summary": [
+    "A jegyzeteid ezen az eszközön maradnak. Ha összekapcsolod a Dropboxot, a Google Drive-ot vagy a OneDrive-ot, csak a saját fiókodba másolódnak: a fejlesztő soha nem kapja meg vagy látja őket.",
+    "Nincs szükség Sumi Note fiókra, és nincsenek hirdetések.",
+    "A névtelen használati statisztika nem kötelező, és a Beállításokban bármikor kikapcsolhatod.",
+    "Az alkalmazást saját felelősségedre használod: olvasd el az alábbi felelősségkizárást."
+  ],
+  "disclaimerTitle": "Felelősségkizárás",
+  "disclaimer": "Az alkalmazás ingyenesen, „adott állapotban” érhető el, bármilyen jótállás nélkül. Azzal, hogy telepíted és használod az eszközödön, elfogadod, hogy a fejlesztő nem felel a közvetlen vagy közvetett károkért, a jegyzetek elvesztéséért vagy megváltozásáért (beleértve a szinkronizálási vagy importálási hibákat), illetve az eszközöd vagy a csatlakoztatott felhőszolgáltatások meghibásodásáért. A fontos jegyzetekről rendszeresen készíts biztonsági mentést az exportálás funkcióval.",
+  "approve": "Kifejezetten jóváhagyom a felelősségkizárást (az olasz Polgári Törvénykönyv 1341. és 1342. cikke).",
+  "privacy": [
+    [
+      "h",
+      "1. Ki a felelős"
+    ],
+    [
+      "p",
+      "A Sumi Note ingyenes, nyílt forráskódú alkalmazás, amelyet a Marketto nem hivatásszerűen fejleszt. A fejlesztő nem kapja meg és nem tárolja a jegyzeteidet: a feldolgozás az eszközödön és az általad választott felhőben történik, személyes vagy háztartási célból (a 2016/679 EU rendelet 2. cikk (2) bekezdés c) pontja). Kérdések: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Milyen adatok és hol"
+    ],
+    [
+      "p",
+      "A jegyzetek (címek, szöveg, listák, csatolt képek), a jegyzetfüzetek, a címkék és a beállítások (nyelv, téma, hozzájárulások) csak a böngésző tárhelyén tárolódnak ezen az eszközön. Törölheted őket a jegyzetek törlésével, a kuka kiürítésével, a webhely adatainak törlésével a böngészőben vagy az alkalmazás eltávolításával."
+    ],
+    [
+      "h",
+      "3. Szinkronizálás a felhőddel"
+    ],
+    [
+      "p",
+      "A szinkronizálás nem kötelező. Ha összekapcsolod a Dropboxot (Dropbox Inc.), a Google Drive-ot (Google LLC) vagy a OneDrive-ot (Microsoft Corporation), az alkalmazás közvetlenül a böngésződből kommunikál a szolgáltatással, közbeiktatott szerver nélkül, és a jegyzeteket fájlokként menti a fiókod „Sumi Note” mappájába, csak az ehhez a mappához szükséges engedélyeket kérve. A szolgáltatás által kiadott hozzáférési kód csak ezen az eszközön marad. A Beállításokban bármikor leválaszthatod, és a fiókod beállításaiban is visszavonhatod a hozzáférést. A felhőben lévő fájlokat a szolgáltató a saját adatvédelmi tájékoztatója szerint kezeli, esetleg az Európai Unión kívül."
+    ],
+    [
+      "h",
+      "4. Importálás az Evernote-ból, a Google Keepből és az Apple Jegyzetekből"
+    ],
+    [
+      "p",
+      "Jegyzeteket fájlokból importálhatsz: az Evernote-ból exportált .enex fájlokból, a Google Keephez tartozó Google Takeout archívumból, valamint az Apple Jegyzetekből exportált .txt, .md vagy .html fájlokból. A fájlokat csak ezen az eszközön olvassa be az alkalmazás. Az alkalmazás nem fér hozzá az Evernote-, a Google Keep- vagy az iCloud-fiókodhoz."
+    ],
+    [
+      "h",
+      "5. Egyéb külső szolgáltatások"
+    ],
+    [
+      "p",
+      "Az alkalmazást a GitHub Pages (GitHub Inc.) szolgáltatja, amely – mint bármely weboldal – technikai kérésadatokat kap (IP-cím, böngésző, dátum és idő). Ha hozzájárulsz a statisztikához, az alkalmazás a GoatCounternek csak névtelen események nevét küldi (pl. „megnyitás”), sütik és azonosítók nélkül, és soha nem a jegyzeteid tartalmát."
+    ],
+    [
+      "h",
+      "6. A jogaid"
+    ],
+    [
+      "p",
+      "A statisztikához adott hozzájárulásodat bármikor visszavonhatod, a felhőszolgáltatásokat pedig bármikor leválaszthatod a Beállításokban. A külső szolgáltatások által kezelt adatokra azok saját adatvédelmi tájékoztatói és az általuk biztosított jogok vonatkoznak."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Az alkalmazás használata"
+    ],
+    [
+      "p",
+      "A Sumi Note-ot szabadon használhatod személyes célokra. A kód az MIT licenc alatt érhető el."
+    ],
+    [
+      "h",
+      "2. A jegyzeteid és a csatlakoztatott szolgáltatások"
+    ],
+    [
+      "p",
+      "Te felelsz az általad írt vagy importált jegyzetekért és az általad csatlakoztatott felhőszolgáltatások használatáért, azok feltételeinek megfelelően. Ha ugyanaz a jegyzet két eszközön megváltozik, az alkalmazás a legfrissebb verziót tartja meg, a másikat pedig ütköző másolatként menti: ellenőrizd ezeket a másolatokat, és őrizz meg egy exportot a fontos jegyzetekről."
+    ],
+    [
+      "h",
+      "3. Jótállás kizárása"
+    ],
+    [
+      "p",
+      "Az alkalmazás „adott állapotban” érhető el. A fejlesztő nem garantálja, hogy hibamentes, mindig elérhető, kompatibilis a felhőszolgáltatásokkal vagy az importformátumokkal, illetve alkalmas egy adott célra."
+    ],
+    [
+      "h",
+      "4. A felelősség korlátozása"
+    ],
+    [
+      "p",
+      "A jogszabály által megengedett mértékben a fejlesztő nem felel az alkalmazás eszközödön való használatából vagy használhatatlanságából eredő károkért, beleértve a jegyzetek elvesztését."
+    ],
+    [
+      "h",
+      "5. Módosítások"
+    ],
+    [
+      "p",
+      "Ezek a feltételek az alkalmazás új verzióival változhatnak: ilyenkor kérni fogjuk, hogy fogadd el őket újra."
+    ]
+  ]
+}

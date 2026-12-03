@@ -1,0 +1,105 @@
+{
+  "title": "Sumi Note aplikazioaren pribatutasun-oharra eta erabilera-baldintzak",
+  "updated": "{v} bertsioa",
+  "summary": [
+    "Zure oharrak gailu honetan geratzen dira. Dropbox, Google Drive edo OneDrive konektatzen baduzu, zure kontura soilik kopiatzen dira: garatzaileak ez ditu inoiz jasotzen ez ikusten.",
+    "Ez da Sumi Note konturik behar eta ez dago iragarkirik.",
+    "Erabilera-estatistika anonimoak aukerakoak dira eta edonoiz desaktiba ditzakezu Ezarpenetan.",
+    "Aplikazioa zure ardurapean erabiltzen duzu: irakurri beheko ardura-salbuespena."
+  ],
+  "disclaimerTitle": "Ardura-salbuespena",
+  "disclaimer": "Aplikazioa doan eskaintzen da “dagoen bezala”, inolako bermerik gabe. Zure gailuan instalatuz eta erabiliz onartzen duzu garatzailea ez dela erantzule kalte zuzen edo zeharkakoengatik, oharren galeragatik edo aldaketagatik (sinkronizazio- edo inportazio-erroreak barne), ez zure gailuaren edo konektatutako hodei-zerbitzuen funtzionamendu-akatsengatik. Egin ezazu behar bezala garrantzitsuak diren oharren babeskopia esportatzeko funtzioarekin.",
+  "approve": "Ardura-salbuespena berariaz onartzen dut (Italiako Kode Zibilaren 1341. eta 1342. artikuluak).",
+  "privacy": [
+    [
+      "h",
+      "1. Nor da arduraduna"
+    ],
+    [
+      "p",
+      "Sumi Note doako kode irekiko aplikazioa da, Markettok ez-profesionalki garatua. Garatzaileak ez ditu zure oharrak jasotzen ez gordetzen: tratamendua zure gailuan eta zuk aukeratutako hodeian gertatzen da, helburu pertsonal edo etxekoetarako (2016/679 Erregelamenduaren (EB) 2. artikuluko 2. paragrafoko c letra). Galderak: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Zer datu eta non"
+    ],
+    [
+      "p",
+      "Oharrak (izenburuak, testua, zerrendak, erantsitako irudiak), koadernoak, etiketak eta ezarpenak (hizkuntza, gaia, baimenak) gailu honetako nabigatzailearen biltegian soilik gordetzen dira. Ezabatzeko, ezabatu oharrak, hustu zakarrontzia, garbitu webguneko datuak nabigatzailean edo desinstalatu aplikazioa."
+    ],
+    [
+      "h",
+      "3. Zure hodeiarekin sinkronizatzea"
+    ],
+    [
+      "p",
+      "Sinkronizazioa aukerakoa da. Dropbox (Dropbox Inc.), Google Drive (Google LLC) edo OneDrive (Microsoft Corporation) konektatzen badituzu, aplikazioak zerbitzuarekin zuzenean hitz egiten du zure nabigatzailetik, tarteko zerbitzaririk gabe, eta oharrak fitxategi gisa gordetzen ditu zure kontuko “Sumi Note” karpetan, karpeta horretarako beharrezko baimenak soilik eskatuta. Zerbitzuak emandako sarbide-kodea gailu honetan soilik geratzen da. Edonoiz deskonekta zaitezke Ezarpenetan eta sarbidea ere ezeztatu dezakezu zure kontuaren ezarpenetatik. Hodeiko fitxategiak hornitzaileak tratatzen ditu bere pribatutasun-oharraren arabera, agian Europar Batasunetik kanpo."
+    ],
+    [
+      "h",
+      "4. Evernote, Google Keep eta Appleren Oharretatik inportatzea"
+    ],
+    [
+      "p",
+      "Oharrak fitxategietatik inporta ditzakezu: Evernote-tik esportatutako .enex fitxategiak, Google Keep-eko Google Takeout artxiboa eta Appleren Oharretatik esportatutako .txt, .md edo .html fitxategiak. Fitxategiak gailu honetan soilik irakurtzen dira. Aplikazioak ez du zure Evernote, Google Keep edo iCloud konturik atzitzen."
+    ],
+    [
+      "h",
+      "5. Kanpoko beste zerbitzu batzuk"
+    ],
+    [
+      "p",
+      "Aplikazioa GitHub Pages-en (GitHub Inc.) ostatatuta dago; edozein webgunek bezala, eskaeraren datu teknikoak jasotzen ditu (IP helbidea, nabigatzailea, data eta ordua). Estatistikak onartzen badituzu, aplikazioak GoatCounter-i gertaera anonimoen izenak soilik bidaltzen dizkio (adib. “open”), cookierik gabe, identifikatzailerik gabe eta zure oharren edukia inoiz ez."
+    ],
+    [
+      "h",
+      "6. Zure eskubideak"
+    ],
+    [
+      "p",
+      "Edonoiz kendu dezakezu estatistikei buruzko baimena eta hodei-zerbitzuak deskonektatu Ezarpenetan. Kanpoko zerbitzuek tratatutako datuei beren pribatutasun-oharrak eta haiek emandako eskubideak aplikatzen zaizkie."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Aplikazioaren erabilera"
+    ],
+    [
+      "p",
+      "Sumi Note libreki erabil dezakezu helburu pertsonaletarako. Kodea MIT lizentziapean dago eskuragarri."
+    ],
+    [
+      "h",
+      "2. Zure oharrak eta konektatutako zerbitzuak"
+    ],
+    [
+      "p",
+      "Zu zara arduraduna idazten edo inportatzen dituzun oharrez eta konektatzen dituzun hodei-zerbitzuen erabileraz, haien baldintzen arabera. Ohar bera bi gailutan aldatzen bada, aplikazioak azkena mantentzen du eta bestea gatazkako kopia gisa gordetzen du: egiaztatu kopia horiek eta gorde garrantzitsuak diren oharren esportazio bat."
+    ],
+    [
+      "h",
+      "3. Bermerik eza"
+    ],
+    [
+      "p",
+      "Aplikazioa “dagoen bezala” eskaintzen da. Garatzaileak ez du bermatzen akatsik gabekoa denik, beti eskuragarri dagoenik, hodei-zerbitzuekin edo inportazio-formatuekin bateragarria denik, ez helburu jakin baterako egokia denik."
+    ],
+    [
+      "h",
+      "4. Erantzukizunaren mugaketa"
+    ],
+    [
+      "p",
+      "Legeak onartzen duen neurrian, garatzailea ez da erantzule aplikazioa zure gailuan erabiltzetik edo erabili ezintasunetik eratorritako kalteengatik, oharren galera barne."
+    ],
+    [
+      "h",
+      "5. Aldaketak"
+    ],
+    [
+      "p",
+      "Baldintza hauek alda daitezke aplikazioaren bertsio berriekin: hala bada, berriro onartzeko eskatuko dizugu."
+    ]
+  ]
+}

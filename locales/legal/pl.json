@@ -1,0 +1,105 @@
+{
+  "title": "Informacja o prywatności i warunki korzystania z Sumi Note",
+  "updated": "Wersja {v}",
+  "summary": [
+    "Twoje notatki zostają na tym urządzeniu. Jeśli połączysz Dropbox, Google Drive lub OneDrive, są kopiowane tylko na Twoje własne konto: twórca nigdy ich nie otrzymuje ani nie widzi.",
+    "Nie potrzeba konta Sumi Note i nie ma reklam.",
+    "Anonimowe statystyki użycia są opcjonalne i możesz je wyłączyć w dowolnej chwili w Ustawieniach.",
+    "Korzystasz z aplikacji na własne ryzyko: przeczytaj zastrzeżenie poniżej."
+  ],
+  "disclaimerTitle": "Zastrzeżenie",
+  "disclaimer": "Aplikacja jest udostępniana bezpłatnie „taka, jaka jest”, bez jakichkolwiek gwarancji. Instalując ją i korzystając z niej na swoim urządzeniu, akceptujesz, że twórca nie ponosi odpowiedzialności za szkody bezpośrednie ani pośrednie, utratę lub zmianę notatek (w tym błędy synchronizacji lub importu) ani za nieprawidłowe działanie Twojego urządzenia lub połączonych usług chmurowych. Regularnie twórz kopie zapasowe ważnych notatek za pomocą funkcji eksportu.",
+  "approve": "Wyraźnie zatwierdzam zastrzeżenie (art. 1341 i 1342 włoskiego Kodeksu cywilnego).",
+  "privacy": [
+    [
+      "h",
+      "1. Kto odpowiada"
+    ],
+    [
+      "p",
+      "Sumi Note to bezpłatna aplikacja open source, rozwijana przez Marketto w sposób nieprofesjonalny. Twórca nie otrzymuje ani nie przechowuje Twoich notatek: przetwarzanie odbywa się na Twoim urządzeniu i w wybranej przez Ciebie chmurze, do celów osobistych lub domowych (art. 2 ust. 2 lit. c rozporządzenia (UE) 2016/679). Pytania: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Jakie dane i gdzie"
+    ],
+    [
+      "p",
+      "Notatki (tytuły, tekst, listy, załączone obrazy), notatniki, tagi i ustawienia (język, motyw, zgody) są przechowywane wyłącznie w pamięci przeglądarki na tym urządzeniu. Usuniesz je, kasując notatki, opróżniając kosz, czyszcząc dane witryny w przeglądarce lub odinstalowując aplikację."
+    ],
+    [
+      "h",
+      "3. Synchronizacja z Twoją chmurą"
+    ],
+    [
+      "p",
+      "Synchronizacja jest opcjonalna. Jeśli połączysz Dropbox (Dropbox Inc.), Google Drive (Google LLC) lub OneDrive (Microsoft Corporation), aplikacja komunikuje się z tą usługą bezpośrednio z Twojej przeglądarki, bez serwera pośredniczącego, i zapisuje notatki jako pliki w folderze „Sumi Note” na Twoim koncie, prosząc tylko o uprawnienia potrzebne dla tego folderu. Kod dostępu wydany przez usługę zostaje tylko na tym urządzeniu. W każdej chwili możesz się rozłączyć w Ustawieniach, a także cofnąć dostęp w ustawieniach swojego konta. Pliki w chmurze są przetwarzane przez dostawcę zgodnie z jego własną informacją o prywatności, być może poza Unią Europejską."
+    ],
+    [
+      "h",
+      "4. Import z Evernote, Google Keep i Apple Notes"
+    ],
+    [
+      "p",
+      "Możesz importować notatki z plików: plików .enex wyeksportowanych z Evernote, archiwum Google Takeout dla Google Keep oraz plików .txt, .md lub .html wyeksportowanych z Apple Notes. Pliki są odczytywane wyłącznie na tym urządzeniu. Aplikacja nie ma dostępu do Twojego konta Evernote, Google Keep ani iCloud."
+    ],
+    [
+      "h",
+      "5. Inne usługi zewnętrzne"
+    ],
+    [
+      "p",
+      "Aplikacja jest hostowana na GitHub Pages (GitHub Inc.), które, jak każda strona internetowa, otrzymuje techniczne dane żądania (adres IP, przeglądarka, data i godzina). Jeśli wyrazisz zgodę na statystyki, aplikacja wysyła do GoatCounter wyłącznie nazwy anonimowych zdarzeń (np. „open”), bez plików cookie, bez identyfikatorów i nigdy treści Twoich notatek."
+    ],
+    [
+      "h",
+      "6. Twoje prawa"
+    ],
+    [
+      "p",
+      "W każdej chwili możesz wycofać zgodę na statystyki i rozłączyć usługi chmurowe w Ustawieniach. Dane przetwarzane przez usługi zewnętrzne podlegają ich własnym informacjom o prywatności i prawom, które Ci przyznają."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Korzystanie z aplikacji"
+    ],
+    [
+      "p",
+      "Możesz swobodnie korzystać z Sumi Note do celów osobistych. Kod jest dostępny na licencji MIT."
+    ],
+    [
+      "h",
+      "2. Twoje notatki i połączone usługi"
+    ],
+    [
+      "p",
+      "Odpowiadasz za notatki, które piszesz lub importujesz, oraz za korzystanie z połączonych usług chmurowych, zgodnie z ich warunkami. Jeśli ta sama notatka zmieni się na dwóch urządzeniach, aplikacja zachowa najnowszą wersję, a drugą zapisze jako kopię konfliktową: sprawdź te kopie i przechowuj eksport ważnych notatek."
+    ],
+    [
+      "h",
+      "3. Brak gwarancji"
+    ],
+    [
+      "p",
+      "Aplikacja jest udostępniana „taka, jaka jest”. Twórca nie gwarantuje, że jest wolna od błędów, zawsze dostępna, zgodna z usługami chmurowymi lub formatami importu ani że nadaje się do określonego celu."
+    ],
+    [
+      "h",
+      "4. Ograniczenie odpowiedzialności"
+    ],
+    [
+      "p",
+      "W zakresie dozwolonym przez prawo twórca nie ponosi odpowiedzialności za szkody wynikające z korzystania z aplikacji na Twoim urządzeniu lub niemożności korzystania z niej, w tym utratę notatek."
+    ],
+    [
+      "h",
+      "5. Zmiany"
+    ],
+    [
+      "p",
+      "Warunki te mogą się zmieniać wraz z nowymi wersjami aplikacji: w takim przypadku poprosimy Cię o ich ponowną akceptację."
+    ]
+  ]
+}

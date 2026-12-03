@@ -1,0 +1,105 @@
+{
+  "title": "Fógra príobháideachta agus coinníollacha úsáide Sumi Note",
+  "updated": "Leagan {v}",
+  "summary": [
+    "Fanann do nótaí ar an ngléas seo. Má cheanglaíonn tú Dropbox, Google Drive nó OneDrive, cóipeáiltear iad chuig do chuntas féin amháin: ní fhaigheann ná ní fheiceann an forbróir iad choíche.",
+    "Níl cuntas Sumi Note ag teastáil agus níl fógraí ann.",
+    "Tá staitisticí úsáide gan ainm roghnach agus is féidir leat iad a chur as am ar bith i Socruithe.",
+    "Úsáideann tú an aip ar do phriacal féin: léigh an séanadh thíos."
+  ],
+  "disclaimerTitle": "Séanadh",
+  "disclaimer": "Soláthraítear an aip saor in aisce “mar atá”, gan barántais de chineál ar bith. Trí í a shuiteáil agus a úsáid ar do ghléas glacann tú leis nach bhfuil an forbróir faoi dhliteanas as damáiste díreach nó indíreach, as nótaí a chailleadh nó a athrú (lena n-áirítear earráidí sioncronaithe nó iompórtála), ná as mífheidhmiú do ghléis nó na seirbhísí scamall ceangailte. Déan cúltaca de nótaí tábhachtacha go rialta leis an ngné easpórtála.",
+  "approve": "Formheasaim go sainráite an séanadh (airteagail 1341 agus 1342 den Chód Sibhialta Iodálach).",
+  "privacy": [
+    [
+      "h",
+      "1. Cé atá freagrach"
+    ],
+    [
+      "p",
+      "Is aip saor in aisce foinse oscailte í Sumi Note, a d’fhorbair Marketto ar bhonn neamhghairmiúil. Ní fhaigheann ná ní stórálann an forbróir do nótaí: tarlaíonn an phróiseáil ar do ghléas agus sa scamall a roghnaíonn tú, chun críocha pearsanta nó tí (Airteagal 2(2)(c) de Rialachán (AE) 2016/679). Ceisteanna: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Cad iad na sonraí agus cá"
+    ],
+    [
+      "p",
+      "Stóráiltear nótaí (teidil, téacs, liostaí, íomhánna ceangailte), leabhair nótaí, clibeanna agus socruithe (teanga, téama, toilithe) i stóras brabhsálaí an ghléis seo amháin. Scriosann tú iad trí nótaí a scriosadh, an bruscar a fholmhú, sonraí an tsuímh a ghlanadh i do bhrabhsálaí nó an aip a dhíshuiteáil."
+    ],
+    [
+      "h",
+      "3. Sioncronú le do scamall"
+    ],
+    [
+      "p",
+      "Tá sioncronú roghnach. Má cheanglaíonn tú Dropbox (Dropbox Inc.), Google Drive (Google LLC) nó OneDrive (Microsoft Corporation), labhraíonn an aip leis an tseirbhís go díreach ó do bhrabhsálaí, gan freastalaí idir eatarthu, agus sábhálann sí nótaí mar chomhaid i bhfillteán “Sumi Note” do chuntais, gan ach na ceadanna atá ag teastáil don fhillteán sin a iarraidh. Fanann an cód rochtana a eisíonn an tseirbhís ar an ngléas seo amháin. Is féidir leat dícheangal am ar bith i Socruithe agus rochtain a chúlghairm freisin ó shocruithe do chuntais. Próiseálann an soláthraí na comhaid sa scamall faoina fhógra príobháideachta féin, b’fhéidir lasmuigh den Aontas Eorpach."
+    ],
+    [
+      "h",
+      "4. Iompórtáil ó Evernote, Google Keep agus Nótaí Apple"
+    ],
+    [
+      "p",
+      "Is féidir leat nótaí a iompórtáil ó chomhaid: comhaid .enex a easpórtáladh ó Evernote, cartlann Google Takeout do Google Keep agus comhaid .txt, .md nó .html a easpórtáladh ó Nótaí Apple. Léitear comhaid ar an ngléas seo amháin. Ní dhéanann an aip rochtain ar do chuntas Evernote, Google Keep ná iCloud."
+    ],
+    [
+      "h",
+      "5. Seirbhísí seachtracha eile"
+    ],
+    [
+      "p",
+      "Tá an aip á óstáil ar GitHub Pages (GitHub Inc.), a fhaigheann, cosúil le suíomh gréasáin ar bith, sonraí teicniúla iarratais (seoladh IP, brabhsálaí, dáta agus am). Má thoilíonn tú le staitisticí, ní sheolann an aip chuig GoatCounter ach ainmneacha imeachtaí gan ainm (m.sh. “open”), gan fianáin, gan aitheantóirí agus gan ábhar do nótaí choíche."
+    ],
+    [
+      "h",
+      "6. Do chearta"
+    ],
+    [
+      "p",
+      "Is féidir leat toiliú le staitisticí a tharraingt siar agus seirbhísí scamall a dhícheangal am ar bith i Socruithe. Tá sonraí a phróiseálann seirbhísí seachtracha faoi réir a bhfógraí príobháideachta féin agus na gceart a thugann siad duit."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. An aip a úsáid"
+    ],
+    [
+      "p",
+      "Is féidir leat Sumi Note a úsáid go saor chun críocha pearsanta. Tá an cód ar fáil faoi cheadúnas MIT."
+    ],
+    [
+      "h",
+      "2. Do nótaí agus seirbhísí ceangailte"
+    ],
+    [
+      "p",
+      "Tá tú freagrach as na nótaí a scríobhann nó a iompórtálann tú agus as na seirbhísí scamall a cheanglaíonn tú a úsáid, de réir a gcoinníollacha. Má athraíonn an nóta céanna ar dhá ghléas, coinníonn an aip an leagan is déanaí agus sábhálann sí an ceann eile mar chóip choimhlinte: seiceáil na cóipeanna sin agus coinnigh easpórtáil de nótaí tábhachtacha."
+    ],
+    [
+      "h",
+      "3. Gan barántas"
+    ],
+    [
+      "p",
+      "Soláthraítear an aip “mar atá”. Ní ráthaíonn an forbróir go bhfuil sí saor ó earráidí, ar fáil i gcónaí, comhoiriúnach le seirbhísí scamall nó le formáidí iompórtála, ná oiriúnach chun críche áirithe."
+    ],
+    [
+      "h",
+      "4. Teorainn dliteanais"
+    ],
+    [
+      "p",
+      "A mhéid a cheadaíonn an dlí, níl an forbróir faoi dhliteanas as damáiste a eascraíonn as an aip a úsáid, nó as gan a bheith in ann í a úsáid, ar do ghléas, lena n-áirítear nótaí a chailleadh."
+    ],
+    [
+      "h",
+      "5. Athruithe"
+    ],
+    [
+      "p",
+      "D’fhéadfadh na coinníollacha seo athrú le leaganacha nua den aip: más amhlaidh, iarrfaimid ort glacadh leo arís."
+    ]
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "title": "Obvestilo o zasebnosti in pogoji uporabe aplikacije Sumi Note",
+  "updated": "Različica {v}",
+  "summary": [
+    "Tvoji zapiski ostanejo na tej napravi. Če povežeš Dropbox, Google Drive ali OneDrive, se kopirajo samo v tvoj lastni račun: razvijalec jih nikoli ne prejme ali vidi.",
+    "Račun Sumi Note ni potreben in oglasov ni.",
+    "Anonimna statistika uporabe je neobvezna in jo lahko kadar koli izklopiš v Nastavitvah.",
+    "Aplikacijo uporabljaš na lastno odgovornost: preberi izjavo o omejitvi odgovornosti spodaj."
+  ],
+  "disclaimerTitle": "Omejitev odgovornosti",
+  "disclaimer": "Aplikacija je na voljo brezplačno »takšna, kot je«, brez kakršnih koli jamstev. Z namestitvijo in uporabo na svoji napravi sprejemaš, da razvijalec ne odgovarja za neposredno ali posredno škodo, izgubo ali spremembo zapiskov (vključno z napakami pri sinhronizaciji ali uvozu) ali za nepravilno delovanje tvoje naprave ali povezanih storitev v oblaku. Pomembne zapiske redno varnostno kopiraj s funkcijo izvoza.",
+  "approve": "Izrecno odobravam omejitev odgovornosti (člena 1341 in 1342 italijanskega civilnega zakonika).",
+  "privacy": [
+    [
+      "h",
+      "1. Kdo je odgovoren"
+    ],
+    [
+      "p",
+      "Sumi Note je brezplačna aplikacija z odprto kodo, ki jo Marketto razvija neprofesionalno. Razvijalec ne prejema in ne hrani tvojih zapiskov: obdelava poteka na tvoji napravi in v oblaku, ki ga izbereš, za osebne ali gospodinjske namene (člen 2(2)(c) Uredbe EU 2016/679). Vprašanja: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Kateri podatki in kje"
+    ],
+    [
+      "p",
+      "Zapiski (naslovi, besedilo, seznami, priložene slike), zvezki, oznake in nastavitve (jezik, tema, soglasja) se shranjujejo samo v shrambi brskalnika na tej napravi. Izbrišeš jih z brisanjem zapiskov, praznjenjem koša, brisanjem podatkov spletnega mesta v brskalniku ali odstranitvijo aplikacije."
+    ],
+    [
+      "h",
+      "3. Sinhronizacija z oblakom"
+    ],
+    [
+      "p",
+      "Sinhronizacija je neobvezna. Če povežeš Dropbox (Dropbox Inc.), Google Drive (Google LLC) ali OneDrive (Microsoft Corporation), aplikacija komunicira s to storitvijo neposredno iz tvojega brskalnika, brez vmesnega strežnika, in shranjuje zapiske kot datoteke v mapo »Sumi Note« v tvojem računu, pri čemer zahteva samo dovoljenja, potrebna za to mapo. Dostopna koda, ki jo izda storitev, ostane samo na tej napravi. Povezavo lahko kadar koli prekineš v Nastavitvah, dostop pa lahko prekličeš tudi v nastavitvah svojega računa. Datoteke v oblaku obdeluje ponudnik v skladu z lastnim obvestilom o zasebnosti, po možnosti zunaj Evropske unije."
+    ],
+    [
+      "h",
+      "4. Uvoz iz Evernote, Google Keep in Apple Notes"
+    ],
+    [
+      "p",
+      "Zapiske lahko uvoziš iz datotek: datotek .enex, izvoženih iz Evernote, arhiva Google Takeout za Google Keep ter datotek .txt, .md ali .html, izvoženih iz Apple Notes. Datoteke se berejo samo na tej napravi. Aplikacija ne dostopa do tvojega računa Evernote, Google Keep ali iCloud."
+    ],
+    [
+      "h",
+      "5. Druge zunanje storitve"
+    ],
+    [
+      "p",
+      "Aplikacija gostuje na GitHub Pages (GitHub Inc.), ki kot vsako spletno mesto prejme tehnične podatke o zahtevah (naslov IP, brskalnik, datum in uro). Če soglašaš s statistiko, aplikacija pošlje GoatCounter samo imena anonimnih dogodkov (npr. »open«), brez piškotkov, brez identifikatorjev in nikoli vsebine tvojih zapiskov."
+    ],
+    [
+      "h",
+      "6. Tvoje pravice"
+    ],
+    [
+      "p",
+      "Soglasje za statistiko lahko kadar koli prekličeš in storitve v oblaku odklopiš v Nastavitvah. Podatki, ki jih obdelujejo zunanje storitve, so urejeni z njihovimi lastnimi obvestili o zasebnosti in pravicami, ki ti jih dajejo."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Uporaba aplikacije"
+    ],
+    [
+      "p",
+      "Sumi Note lahko prosto uporabljaš za osebne namene. Koda je na voljo pod licenco MIT."
+    ],
+    [
+      "h",
+      "2. Tvoji zapiski in povezane storitve"
+    ],
+    [
+      "p",
+      "Odgovoren/odgovorna si za zapiske, ki jih napišeš ali uvoziš, in za uporabo storitev v oblaku, ki jih povežeš, v skladu z njihovimi pogoji. Če se isti zapisek spremeni na dveh napravah, aplikacija obdrži najnovejšo različico, drugo pa shrani kot kopijo s konfliktom: preglej te kopije in hrani izvoz pomembnih zapiskov."
+    ],
+    [
+      "h",
+      "3. Brez jamstva"
+    ],
+    [
+      "p",
+      "Aplikacija je na voljo »takšna, kot je«. Razvijalec ne jamči, da je brez napak, vedno na voljo, združljiva s storitvami v oblaku ali formati uvoza ali primerna za določen namen."
+    ],
+    [
+      "h",
+      "4. Omejitev odgovornosti"
+    ],
+    [
+      "p",
+      "V obsegu, ki ga dovoljuje zakon, razvijalec ne odgovarja za škodo, ki izhaja iz uporabe aplikacije ali nezmožnosti njene uporabe na tvoji napravi, vključno z izgubo zapiskov."
+    ],
+    [
+      "h",
+      "5. Spremembe"
+    ],
+    [
+      "p",
+      "Ti pogoji se lahko spremenijo z novimi različicami aplikacije: v tem primeru te bomo prosili, da jih znova sprejmeš."
+    ]
+  ]
+}

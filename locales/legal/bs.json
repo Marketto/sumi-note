@@ -1,0 +1,105 @@
+{
+  "title": "Obavijest o privatnosti i uvjeti korištenja aplikacije Sumi Note",
+  "updated": "Verzija {v}",
+  "summary": [
+    "Tvoje bilješke ostaju na ovom uređaju. Ako povežeš Dropbox, Google Drive ili OneDrive, kopiraju se samo na tvoj vlastiti račun: programer ih nikada ne prima niti vidi.",
+    "Nije potreban račun za Sumi Note i nema reklama.",
+    "Anonimna statistika korištenja je opcionalna i možeš je isključiti u bilo kojem trenutku u Postavkama.",
+    "Aplikaciju koristiš na vlastitu odgovornost: pročitaj odricanje od odgovornosti u nastavku."
+  ],
+  "disclaimerTitle": "Odricanje od odgovornosti",
+  "disclaimer": "Aplikacija se pruža besplatno „takva kakva jest“, bez ikakvih garancija. Instaliranjem i korištenjem na svom uređaju prihvataš da programer nije odgovoran za direktnu ili indirektnu štetu, gubitak ili izmjenu bilješki (uključujući greške pri sinhronizaciji ili uvozu), niti za kvarove tvog uređaja ili povezanih usluga u oblaku. Redovno pravi sigurnosne kopije važnih bilješki funkcijom izvoza.",
+  "approve": "Izričito odobravam odricanje od odgovornosti (čl. 1341 i 1342 italijanskog Građanskog zakonika).",
+  "privacy": [
+    [
+      "h",
+      "1. Ko je odgovoran"
+    ],
+    [
+      "p",
+      "Sumi Note je besplatna aplikacija otvorenog koda koju Marketto razvija na neprofesionalnoj osnovi. Programer ne prima niti pohranjuje tvoje bilješke: obrada se odvija na tvom uređaju i u oblaku koji odabereš, u lične ili kućne svrhe (čl. 2 st. 2 tač. c Uredbe EU 2016/679). Pitanja: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Koji podaci i gdje"
+    ],
+    [
+      "p",
+      "Bilješke (naslovi, tekst, liste, priložene slike), bilježnice, oznake i postavke (jezik, tema, saglasnosti) pohranjuju se samo u pohrani preglednika na ovom uređaju. Briše ih brisanjem bilješki, pražnjenjem smeća, brisanjem podataka stranice u pregledniku ili deinstaliranjem aplikacije."
+    ],
+    [
+      "h",
+      "3. Sinhronizacija s tvojim oblakom"
+    ],
+    [
+      "p",
+      "Sinhronizacija je opcionalna. Ako povežeš Dropbox (Dropbox Inc.), Google Drive (Google LLC) ili OneDrive (Microsoft Corporation), aplikacija komunicira direktno s tom uslugom iz tvog preglednika, bez posrednog servera, i sprema bilješke kao datoteke u folder „Sumi Note“ tvog računa, tražeći samo dozvole potrebne za taj folder. Pristupni kod koji izda usluga ostaje samo na ovom uređaju. Vezu možeš prekinuti u bilo kojem trenutku u Postavkama, a pristup možeš opozvati i u postavkama svog računa. Datoteke u oblaku obrađuje pružalac usluge prema vlastitoj obavijesti o privatnosti, moguće izvan Evropske unije."
+    ],
+    [
+      "h",
+      "4. Uvoz iz Evernotea, Google Keepa i Apple Notes"
+    ],
+    [
+      "p",
+      "Bilješke možeš uvesti iz datoteka: .enex datoteka izvezenih iz Evernotea, arhive Google Takeout za Google Keep te .txt, .md ili .html datoteka izvezenih iz Apple Notes. Datoteke se čitaju samo na ovom uređaju. Aplikacija ne pristupa tvom računu na Evernoteu, Google Keepu ili iCloudu."
+    ],
+    [
+      "h",
+      "5. Ostale vanjske usluge"
+    ],
+    [
+      "p",
+      "Aplikacija je hostirana na GitHub Pages (GitHub Inc.), koji, kao i svaka web stranica, prima tehničke podatke o zahtjevu (IP adresa, preglednik, datum i vrijeme). Ako pristaneš na statistiku, aplikacija šalje GoatCounteru samo nazive anonimnih događaja (npr. „otvaranje“), bez kolačića, bez identifikatora i nikada sadržaj tvojih bilješki."
+    ],
+    [
+      "h",
+      "6. Tvoja prava"
+    ],
+    [
+      "p",
+      "U bilo kojem trenutku u Postavkama možeš povući saglasnost za statistiku i prekinuti veze s uslugama u oblaku. Podaci koje obrađuju vanjske usluge podliježu njihovim vlastitim obavijestima o privatnosti i pravima koja ti one daju."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Korištenje aplikacije"
+    ],
+    [
+      "p",
+      "Sumi Note možeš slobodno koristiti u lične svrhe. Kod je dostupan pod licencom MIT."
+    ],
+    [
+      "h",
+      "2. Tvoje bilješke i povezane usluge"
+    ],
+    [
+      "p",
+      "Odgovoran/na si za bilješke koje pišeš ili uvoziš i za korištenje usluga u oblaku koje povežeš, u skladu s njihovim uvjetima. Ako se ista bilješka promijeni na dva uređaja, aplikacija zadržava najnoviju verziju, a drugu sprema kao kopiju sa sukobom: provjeri te kopije i čuvaj izvoz važnih bilješki."
+    ],
+    [
+      "h",
+      "3. Bez garancije"
+    ],
+    [
+      "p",
+      "Aplikacija se pruža „takva kakva jest“. Programer ne garantuje da je bez grešaka, uvijek dostupna, kompatibilna s uslugama u oblaku ili formatima uvoza, niti pogodna za određenu svrhu."
+    ],
+    [
+      "h",
+      "4. Ograničenje odgovornosti"
+    ],
+    [
+      "p",
+      "U mjeri dozvoljenoj zakonom, programer nije odgovoran za štetu nastalu korištenjem ili nemogućnošću korištenja aplikacije na tvom uređaju, uključujući gubitak bilješki."
+    ],
+    [
+      "h",
+      "5. Izmjene"
+    ],
+    [
+      "p",
+      "Ovi uvjeti se mogu mijenjati s novim verzijama aplikacije: u tom slučaju tražit ćemo da ih ponovo prihvatiš."
+    ]
+  ]
+}

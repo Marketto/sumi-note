@@ -1,0 +1,105 @@
+{
+  "title": "Privacyverklaring en gebruiksvoorwaarden van Sumi Note",
+  "updated": "Versie {v}",
+  "summary": [
+    "Je notities blijven op dit apparaat. Als je Dropbox, Google Drive of OneDrive koppelt, worden ze alleen naar je eigen account gekopieerd: de ontwikkelaar ontvangt of ziet ze nooit.",
+    "Er is geen Sumi Note-account nodig en er is geen reclame.",
+    "Anonieme gebruiksstatistieken zijn optioneel en je kunt ze op elk moment uitzetten in Instellingen.",
+    "Je gebruikt de app op eigen risico: lees de disclaimer hieronder."
+  ],
+  "disclaimerTitle": "Disclaimer",
+  "disclaimer": "De app wordt gratis aangeboden “in de huidige staat”, zonder enige vorm van garantie. Door de app te installeren en op je apparaat te gebruiken, accepteer je dat de ontwikkelaar niet aansprakelijk is voor directe of indirecte schade, verlies of wijziging van notities (waaronder fouten bij synchronisatie of import), of storingen van je apparaat of van gekoppelde cloudservices. Maak regelmatig een back-up van belangrijke notities met de exportfunctie.",
+  "approve": "Ik keur de disclaimer uitdrukkelijk goed (artikelen 1341 en 1342 van het Italiaanse Burgerlijk Wetboek).",
+  "privacy": [
+    [
+      "h",
+      "1. Wie is verantwoordelijk"
+    ],
+    [
+      "p",
+      "Sumi Note is een gratis, open-sourceapp die door Marketto niet-professioneel is ontwikkeld. De ontwikkelaar ontvangt of bewaart je notities niet: de verwerking vindt plaats op je apparaat en in de cloud die je kiest, voor persoonlijke of huishoudelijke doeleinden (art. 2, lid 2, onder c, van Verordening (EU) 2016/679). Vragen: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Welke gegevens en waar"
+    ],
+    [
+      "p",
+      "Notities (titels, tekst, lijsten, bijgevoegde afbeeldingen), notitieboeken, labels en instellingen (taal, thema, toestemmingen) worden alleen opgeslagen in de browseropslag op dit apparaat. Je verwijdert ze door notities te verwijderen, de prullenbak te legen, de sitegegevens in je browser te wissen of de app te verwijderen."
+    ],
+    [
+      "h",
+      "3. Synchronisatie met je cloud"
+    ],
+    [
+      "p",
+      "Synchronisatie is optioneel. Als je Dropbox (Dropbox Inc.), Google Drive (Google LLC) of OneDrive (Microsoft Corporation) koppelt, communiceert de app rechtstreeks vanuit je browser met die dienst, zonder tussenliggende server, en slaat hij notities op als bestanden in de map “Sumi Note” van je account, waarbij alleen de voor die map benodigde rechten worden gevraagd. De toegangscode die de dienst uitgeeft, blijft alleen op dit apparaat. Je kunt op elk moment ontkoppelen in Instellingen en de toegang ook intrekken via de instellingen van je account. Bestanden in de cloud worden door de aanbieder verwerkt volgens diens eigen privacyverklaring, mogelijk buiten de Europese Unie."
+    ],
+    [
+      "h",
+      "4. Importeren uit Evernote, Google Keep en Apple Notes"
+    ],
+    [
+      "p",
+      "Je kunt notities uit bestanden importeren: .enex-bestanden die uit Evernote zijn geëxporteerd, het Google Takeout-archief voor Google Keep en .txt-, .md- of .html-bestanden die uit Apple Notes zijn geëxporteerd. Bestanden worden alleen op dit apparaat gelezen. De app krijgt geen toegang tot je Evernote-, Google Keep- of iCloud-account."
+    ],
+    [
+      "h",
+      "5. Andere externe diensten"
+    ],
+    [
+      "p",
+      "De app wordt gehost op GitHub Pages (GitHub Inc.), die, net als elke website, technische verzoekgegevens ontvangt (IP-adres, browser, datum en tijd). Als je toestemming geeft voor statistieken, stuurt de app alleen de namen van anonieme gebeurtenissen (bijv. “open”) naar GoatCounter, zonder cookies, zonder identificatiemiddelen en nooit de inhoud van je notities."
+    ],
+    [
+      "h",
+      "6. Je rechten"
+    ],
+    [
+      "p",
+      "Je kunt je toestemming voor statistieken op elk moment intrekken en cloudservices ontkoppelen in Instellingen. Gegevens die door externe diensten worden verwerkt, vallen onder hun eigen privacyverklaringen en de rechten die zij je geven."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. De app gebruiken"
+    ],
+    [
+      "p",
+      "Je mag Sumi Note vrij gebruiken voor persoonlijke doeleinden. De code is beschikbaar onder de MIT-licentie."
+    ],
+    [
+      "h",
+      "2. Je notities en gekoppelde diensten"
+    ],
+    [
+      "p",
+      "Je bent verantwoordelijk voor de notities die je schrijft of importeert en voor je gebruik van de cloudservices die je koppelt, conform hun voorwaarden. Als dezelfde notitie op twee apparaten wordt gewijzigd, bewaart de app de nieuwste versie en slaat hij de andere op als conflictkopie: controleer die kopieën en bewaar een export van belangrijke notities."
+    ],
+    [
+      "h",
+      "3. Geen garantie"
+    ],
+    [
+      "p",
+      "De app wordt aangeboden “in de huidige staat”. De ontwikkelaar garandeert niet dat de app foutloos is, altijd beschikbaar is, compatibel is met cloudservices of importformaten, of geschikt is voor een bepaald doel."
+    ],
+    [
+      "h",
+      "4. Beperking van aansprakelijkheid"
+    ],
+    [
+      "p",
+      "Voor zover wettelijk toegestaan is de ontwikkelaar niet aansprakelijk voor schade die voortvloeit uit het gebruik van de app op je apparaat of de onmogelijkheid daartoe, waaronder verlies van notities."
+    ],
+    [
+      "h",
+      "5. Wijzigingen"
+    ],
+    [
+      "p",
+      "Deze voorwaarden kunnen met nieuwe versies van de app veranderen: in dat geval vragen we je ze opnieuw te accepteren."
+    ]
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "title": "Sumi Noten tietosuojaseloste ja käyttöehdot",
+  "updated": "Versio {v}",
+  "summary": [
+    "Muistiinpanosi pysyvät tällä laitteella. Jos yhdistät Dropboxin, Google Driven tai OneDriven, ne kopioidaan vain omalle tilillesi: kehittäjä ei koskaan vastaanota tai näe niitä.",
+    "Sumi Note -tiliä ei tarvita, eikä mainoksia ole.",
+    "Anonyymit käyttötilastot ovat valinnaisia, ja voit poistaa ne käytöstä milloin tahansa Asetuksissa.",
+    "Käytät sovellusta omalla vastuullasi: lue alla oleva vastuuvapauslauseke."
+  ],
+  "disclaimerTitle": "Vastuuvapauslauseke",
+  "disclaimer": "Sovellus tarjotaan maksutta ”sellaisenaan” ilman minkäänlaista takuuta. Asentamalla ja käyttämällä sitä laitteellasi hyväksyt, ettei kehittäjä vastaa suorista tai välillisistä vahingoista, muistiinpanojen katoamisesta tai muuttumisesta (mukaan lukien synkronointi- tai tuontivirheet) eikä laitteesi tai yhdistettyjen pilvipalvelujen toimintahäiriöistä. Varmuuskopioi tärkeät muistiinpanot säännöllisesti vientitoiminnolla.",
+  "approve": "Hyväksyn nimenomaisesti vastuuvapauslausekkeen (Italian siviililain 1341 ja 1342 §).",
+  "privacy": [
+    [
+      "h",
+      "1. Kuka vastaa"
+    ],
+    [
+      "p",
+      "Sumi Note on ilmainen avoimen lähdekoodin sovellus, jonka Marketto on kehittänyt ei-ammattimaisesti. Kehittäjä ei vastaanota eikä tallenna muistiinpanojasi: käsittely tapahtuu laitteellasi ja valitsemassasi pilvessä henkilökohtaisiin tai kotitalouden tarkoituksiin (asetuksen (EU) 2016/679 2 artiklan 2 kohdan c alakohta). Kysymykset: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Mitä tietoja ja missä"
+    ],
+    [
+      "p",
+      "Muistiinpanot (otsikot, teksti, luettelot, liitetyt kuvat), muistikirjat, tunnisteet ja asetukset (kieli, teema, suostumukset) tallennetaan vain tämän laitteen selaimen tallennustilaan. Poistat ne poistamalla muistiinpanoja, tyhjentämällä roskakorin, tyhjentämällä sivuston tiedot selaimestasi tai poistamalla sovelluksen."
+    ],
+    [
+      "h",
+      "3. Synkronointi pilveesi"
+    ],
+    [
+      "p",
+      "Synkronointi on valinnaista. Jos yhdistät Dropboxin (Dropbox Inc.), Google Driven (Google LLC) tai OneDriven (Microsoft Corporation), sovellus keskustelee palvelun kanssa suoraan selaimestasi ilman välipalvelinta ja tallentaa muistiinpanot tiedostoina tilisi ”Sumi Note” -kansioon pyytäen vain tämän kansion edellyttämiä oikeuksia. Palvelun antama käyttöoikeustunnus pysyy vain tällä laitteella. Voit katkaista yhteyden milloin tahansa Asetuksissa ja myös peruuttaa käyttöoikeuden tilisi asetuksista. Pilvessä olevia tiedostoja käsittelee palveluntarjoaja omien tietosuojaehtojensa mukaisesti, mahdollisesti Euroopan unionin ulkopuolella."
+    ],
+    [
+      "h",
+      "4. Tuonti Evernotesta, Google Keepistä ja Applen Muistiinpanoista"
+    ],
+    [
+      "p",
+      "Voit tuoda muistiinpanoja tiedostoista: Evernotesta viedyt .enex-tiedostot, Google Keepin Google Takeout -arkisto sekä Applen Muistiinpanoista viedyt .txt-, .md- tai .html-tiedostot. Tiedostot luetaan vain tällä laitteella. Sovellus ei käytä Evernote-, Google Keep- tai iCloud-tiliäsi."
+    ],
+    [
+      "h",
+      "5. Muut ulkoiset palvelut"
+    ],
+    [
+      "p",
+      "Sovellusta isännöi GitHub Pages (GitHub Inc.), joka kuten mikä tahansa verkkosivusto vastaanottaa teknisiä pyyntötietoja (IP-osoite, selain, päivämäärä ja kellonaika). Jos suostut tilastoihin, sovellus lähettää GoatCounterille vain anonyymien tapahtumien nimiä (esim. ”open”) ilman evästeitä, ilman tunnisteita eikä koskaan muistiinpanojesi sisältöä."
+    ],
+    [
+      "h",
+      "6. Oikeutesi"
+    ],
+    [
+      "p",
+      "Voit peruuttaa suostumuksen tilastoihin ja katkaista pilvipalvelujen yhteyden milloin tahansa Asetuksissa. Ulkoisten palvelujen käsittelemiin tietoihin sovelletaan niiden omia tietosuojaehtoja ja niiden sinulle antamia oikeuksia."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Sovelluksen käyttö"
+    ],
+    [
+      "p",
+      "Voit käyttää Sumi Notea vapaasti henkilökohtaisiin tarkoituksiin. Koodi on saatavilla MIT-lisenssillä."
+    ],
+    [
+      "h",
+      "2. Muistiinpanosi ja yhdistetyt palvelut"
+    ],
+    [
+      "p",
+      "Olet vastuussa kirjoittamistasi tai tuomistasi muistiinpanoista ja yhdistämiesi pilvipalvelujen käytöstä niiden ehtojen mukaisesti. Jos sama muistiinpano muuttuu kahdella laitteella, sovellus säilyttää uusimman version ja tallentaa toisen ristiriitakopiona: tarkista nämä kopiot ja säilytä tärkeistä muistiinpanoista vienti."
+    ],
+    [
+      "h",
+      "3. Ei takuuta"
+    ],
+    [
+      "p",
+      "Sovellus tarjotaan ”sellaisenaan”. Kehittäjä ei takaa, että se on virheetön, aina saatavilla, yhteensopiva pilvipalvelujen tai tuontimuotojen kanssa tai sopiva tiettyyn tarkoitukseen."
+    ],
+    [
+      "h",
+      "4. Vastuun rajoitus"
+    ],
+    [
+      "p",
+      "Lain sallimissa rajoissa kehittäjä ei vastaa vahingoista, jotka aiheutuvat sovelluksen käytöstä tai käyttökyvyttömyydestä laitteellasi, mukaan lukien muistiinpanojen menetys."
+    ],
+    [
+      "h",
+      "5. Muutokset"
+    ],
+    [
+      "p",
+      "Nämä ehdot voivat muuttua sovelluksen uusien versioiden myötä: siinä tapauksessa pyydämme sinua hyväksymään ne uudelleen."
+    ]
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "title": "Dateschutzerklärung a Notzungskonditioune vu Sumi Note",
+  "updated": "Versioun {v}",
+  "summary": [
+    "Deng Notizen bleiwen op dësem Apparat. Wann s du Dropbox, Google Drive oder OneDrive verbënns, ginn si nëmmen op däin eegene Kont kopéiert: den Entwéckler kritt si ni a gesäit si ni.",
+    "Et brauch kee Sumi-Note-Kont a Reklamme gëtt et keng.",
+    "Anonym Notzungsstatistike sinn fakultativ an du kanns se ëmmer an den Astellungen ausmaachen.",
+    "Du benotz d'App op eegene Risiko: liest d'Haftungsausschlëss hei ënnendrënner."
+  ],
+  "disclaimerTitle": "Haftungsausschloss",
+  "disclaimer": "D'App gëtt gratis „wéi se ass“ zur Verfügung gestallt, ouni Garantie vun iergendenger Zort. Duerch d'Installéieren an d'Benotze vun der App op dengem Apparat akzeptéiers du, datt den Entwéckler net haftbar ass fir direkten oder indirekte Schued, de Verloscht oder d'Verännere vun Notizen (och duerch Sync- oder Importfeeler) oder Feelfunktioune vun dengem Apparat oder vu verbonnene Cloud-Servicer. Maach regelméisseg eng Sécherung vu wichtegen Notizen mat der Exportfunktioun.",
+  "approve": "Ech stëmmen dem Haftungsausschloss ausdrécklech zou (Artikele 1341 an 1342 vum italienesche Zivilgesetzbuch).",
+  "privacy": [
+    [
+      "h",
+      "1. Wien ass verantwortlech"
+    ],
+    [
+      "p",
+      "Sumi Note ass eng gratis Open-Source-App, déi de Marketto net berufflech entwéckelt huet. Den Entwéckler kritt oder späichert deng Notizen net: d'Veraarbechtung geschitt op dengem Apparat an an der Cloud, déi s du wiels, fir perséinlech oder familiär Zwecker (Art. 2 Abs. 2 Buschtaf c vun der EU-Verordnung 2016/679). Froen: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Wéi eng Daten a wou"
+    ],
+    [
+      "p",
+      "Notizen (Titelen, Text, Lëschten, ugehäng Biller), Notizbicher, Tags an Astellungen (Sprooch, Theme, Zoustëmmungen) ginn nëmmen am Browser-Späicher op dësem Apparat gespäichert. Du läschs se, wann s du Notizen läschs, de Pabeierkuerf eidel maachs, d'Siten-Daten an dengem Browser läschs oder d'App deinstalléiers."
+    ],
+    [
+      "h",
+      "3. Sync mat denger Cloud"
+    ],
+    [
+      "p",
+      "De Sync ass fakultativ. Wann s du Dropbox (Dropbox Inc.), Google Drive (Google LLC) oder OneDrive (Microsoft Corporation) verbënns, schwätzt d'App direkt vun dengem Browser aus mat deem Service, ouni Server dertëschent, a späichert d'Notizen als Dateien am Dossier „Sumi Note“ vun dengem Kont, woubäi nëmmen d'Rechter ugefrot ginn, déi fir dësen Dossier néideg sinn. De Zougangscode, deen de Service ausstellt, bleift nëmmen op dësem Apparat. Du kanns ëmmer an den Astellungen d'Verbindung trennen an de Zougrëff och an denge Kontoastellungen zrécknehmen. D'Dateien an der Cloud gi vum Ubidder no senger eegener Dateschutzerklärung veraarbecht, eventuell ausserhalb vun der Europäescher Unioun."
+    ],
+    [
+      "h",
+      "4. Import aus Evernote, Google Keep an Apple Notizen"
+    ],
+    [
+      "p",
+      "Du kanns Notizen aus Dateien importéieren: .enex-Dateien, déi aus Evernote exportéiert goufen, d'Google-Takeout-Archiv fir Google Keep an .txt-, .md- oder .html-Dateien, déi aus Apple Notizen exportéiert goufen. D'Dateie ginn nëmmen op dësem Apparat gelies. D'App hëlt keen Zougrëff op däi Evernote-, Google-Keep- oder iCloud-Kont."
+    ],
+    [
+      "h",
+      "5. Aner extern Servicer"
+    ],
+    [
+      "p",
+      "D'App ass op GitHub Pages (GitHub Inc.) gehost, wat, wéi all Websäit, technesch Ufrodaten kritt (IP-Adress, Browser, Datum an Auer). Wann s du de Statistike zoustëmms, schéckt d'App GoatCounter nëmmen d'Nimm vun anonyme Geschéiesser (z. B. „open“), ouni Cookien, ouni Identifikatoren an ni den Inhalt vun denge Notizen."
+    ],
+    [
+      "h",
+      "6. Deng Rechter"
+    ],
+    [
+      "p",
+      "Du kanns d'Zoustëmmung zu de Statistiken an den Astellungen ëmmer zrécknehmen an d'Cloud-Servicer trennen. Daten, déi extern Servicer veraarbechten, ënnerleien hiren eegene Dateschutzerklärungen an de Rechter, déi si dir ginn."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. D'App benotzen"
+    ],
+    [
+      "p",
+      "Du kanns Sumi Note fräi fir perséinlech Zwecker benotzen. De Code ass ënner der MIT-Lizenz verfügbar."
+    ],
+    [
+      "h",
+      "2. Deng Notizen a verbonnene Servicer"
+    ],
+    [
+      "p",
+      "Du bass verantwortlech fir d'Notizen, déi s du schreifs oder importéiers, an dofir, wéi s du d'Cloud-Servicer benotz, déi s du verbënns, am Aklang mat hire Konditiounen. Wann déi selwecht Notiz sech op zwee Apparater ännert, behält d'App déi rezentst Versioun an späichert déi aner als Konfliktkopie: kontrolléier dës Kopien a bewahr en Export vu wichtegen Notizen op."
+    ],
+    [
+      "h",
+      "3. Keng Garantie"
+    ],
+    [
+      "p",
+      "D'App gëtt „wéi se ass“ zur Verfügung gestallt. Den Entwéckler garantéiert net, datt se feelerfräi ass, ëmmer verfügbar ass, mat Cloud-Servicer oder Importformater kompatibel ass oder fir e bestëmmten Zweck gëeegent ass."
+    ],
+    [
+      "h",
+      "4. Haftungsbeschränkung"
+    ],
+    [
+      "p",
+      "Am Rahmen vum gesetzlech Erlaabten haftet den Entwéckler net fir Schued, deen duerch d'Benotze vun der App oder doduerch entsteet, datt se sech op dengem Apparat net benotze léisst, och fir de Verloscht vun Notizen."
+    ],
+    [
+      "h",
+      "5. Ännerungen"
+    ],
+    [
+      "p",
+      "Dës Konditioune kënnen sech mat neie Versioune vun der App änneren: dann froe mir dech, se nach eng Kéier ze akzeptéieren."
+    ]
+  ]
+}

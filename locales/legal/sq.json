@@ -1,0 +1,105 @@
+{
+  "title": "Njoftimi i privatësisë dhe kushtet e përdorimit të Sumi Note",
+  "updated": "Versioni {v}",
+  "summary": [
+    "Shënimet e tua qëndrojnë në këtë pajisje. Nëse lidh Dropbox, Google Drive ose OneDrive, ato kopjohen vetëm në llogarinë tënde: zhvilluesi nuk i merr dhe nuk i sheh kurrë.",
+    "Nuk nevojitet llogari Sumi Note dhe nuk ka reklama.",
+    "Statistikat anonime të përdorimit janë opsionale dhe mund t'i çaktivizosh në çdo kohë te Cilësimet.",
+    "Aplikacionin e përdor me përgjegjësinë tënde: lexo shfajësimin e përgjegjësisë më poshtë."
+  ],
+  "disclaimerTitle": "Shfajësim përgjegjësie",
+  "disclaimer": "Aplikacioni ofrohet falas «siç është», pa asnjë garanci. Duke e instaluar dhe përdorur në pajisjen tënde, pranon se zhvilluesi nuk mban përgjegjësi për dëme të drejtpërdrejta ose të tërthorta, humbje ose ndryshim të shënimeve (përfshirë gabime sinkronizimi ose importimi), ose për mosfunksionime të pajisjes sate apo të shërbimeve të lidhura në re. Bëj rregullisht kopje rezervë të shënimeve të rëndësishme me funksionin e eksportit.",
+  "approve": "E miratoj shprehimisht shfajësimin e përgjegjësisë (nenet 1341 dhe 1342 të Kodit civil italian).",
+  "privacy": [
+    [
+      "h",
+      "1. Kush është përgjegjës"
+    ],
+    [
+      "p",
+      "Sumi Note është një aplikacion falas, me kod të hapur, i zhvilluar nga Marketto në baza jo profesionale. Zhvilluesi nuk i merr dhe nuk i ruan shënimet e tua: përpunimi ndodh në pajisjen tënde dhe në resë që zgjedh, për qëllime personale ose shtëpiake (neni 2, par. 2, shkronja c e Rregullores së BE 2016/679). Pyetje: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Cilat të dhëna dhe ku"
+    ],
+    [
+      "p",
+      "Shënimet (titujt, teksti, listat, imazhet e bashkëngjitura), blloqet e shënimeve, etiketat dhe cilësimet (gjuha, tema, pëlqimet) ruhen vetëm në hapësirën e shfletuesit në këtë pajisje. Ti i fshin duke fshirë shënimet, duke boshatisur koshin, duke pastruar të dhënat e sajtit në shfletues ose duke çinstaluar aplikacionin."
+    ],
+    [
+      "h",
+      "3. Sinkronizimi me resë tënde"
+    ],
+    [
+      "p",
+      "Sinkronizimi është opsional. Nëse lidh Dropbox (Dropbox Inc.), Google Drive (Google LLC) ose OneDrive (Microsoft Corporation), aplikacioni komunikon drejtpërdrejt me atë shërbim nga shfletuesi yt, pa server ndërmjet, dhe i ruan shënimet si skedarë në dosjen «Sumi Note» të llogarisë sate, duke kërkuar vetëm lejet e nevojshme për atë dosje. Kodi i qasjes i lëshuar nga shërbimi qëndron vetëm në këtë pajisje. Mund të shkëputesh në çdo kohë te Cilësimet dhe mund ta revokosh qasjen edhe nga cilësimet e llogarisë sate. Skedarët në re përpunohen nga ofruesi sipas njoftimit të tij të privatësisë, ndoshta jashtë Bashkimit Evropian."
+    ],
+    [
+      "h",
+      "4. Importimi nga Evernote, Google Keep dhe Apple Notes"
+    ],
+    [
+      "p",
+      "Mund të importosh shënime nga skedarë: skedarë .enex të eksportuar nga Evernote, arkivi Google Takeout për Google Keep dhe skedarë .txt, .md ose .html të eksportuar nga Apple Notes. Skedarët lexohen vetëm në këtë pajisje. Aplikacioni nuk hyn në llogarinë tënde Evernote, Google Keep ose iCloud."
+    ],
+    [
+      "h",
+      "5. Shërbime të tjera të jashtme"
+    ],
+    [
+      "p",
+      "Aplikacioni strehohet në GitHub Pages (GitHub Inc.), i cili, si çdo sajt, merr të dhëna teknike të kërkesave (adresa IP, shfletuesi, data dhe ora). Nëse pranon statistikat, aplikacioni i dërgon GoatCounter vetëm emrat e ngjarjeve anonime (p.sh. «open»), pa cookie, pa identifikues dhe kurrë përmbajtjen e shënimeve të tua."
+    ],
+    [
+      "h",
+      "6. Të drejtat e tua"
+    ],
+    [
+      "p",
+      "Mund ta tërheqësh pëlqimin për statistikat dhe të shkëputësh shërbimet në re në çdo kohë te Cilësimet. Të dhënat e përpunuara nga shërbimet e jashtme rregullohen nga njoftimet e tyre të privatësisë dhe nga të drejtat që të ofrojnë ato."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Përdorimi i aplikacionit"
+    ],
+    [
+      "p",
+      "Mund ta përdorësh lirisht Sumi Note për qëllime personale. Kodi është i disponueshëm nën licencën MIT."
+    ],
+    [
+      "h",
+      "2. Shënimet e tua dhe shërbimet e lidhura"
+    ],
+    [
+      "p",
+      "Je përgjegjës për shënimet që shkruan ose importon dhe për përdorimin e shërbimeve në re që lidh, sipas kushteve të tyre. Nëse i njëjti shënim ndryshon në dy pajisje, aplikacioni mban versionin më të fundit dhe e ruan tjetrin si kopje me konflikt: kontrollo ato kopje dhe mbaj një eksport të shënimeve të rëndësishme."
+    ],
+    [
+      "h",
+      "3. Pa garanci"
+    ],
+    [
+      "p",
+      "Aplikacioni ofrohet «siç është». Zhvilluesi nuk garanton që është pa gabime, gjithmonë i disponueshëm, i pajtueshëm me shërbimet në re ose formatet e importimit, apo i përshtatshëm për një qëllim të caktuar."
+    ],
+    [
+      "h",
+      "4. Kufizimi i përgjegjësisë"
+    ],
+    [
+      "p",
+      "Në masën që lejon ligji, zhvilluesi nuk mban përgjegjësi për dëmet që vijnë nga përdorimi ose pamundësia e përdorimit të aplikacionit në pajisjen tënde, përfshirë humbjen e shënimeve."
+    ],
+    [
+      "h",
+      "5. Ndryshime"
+    ],
+    [
+      "p",
+      "Këto kushte mund të ndryshojnë me versione të reja të aplikacionit: në atë rast, do të të kërkojmë t'i pranosh përsëri."
+    ]
+  ]
+}

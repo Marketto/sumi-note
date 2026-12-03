@@ -1,0 +1,105 @@
+{
+  "title": "Avviż tal-privatezza u kundizzjonijiet tal-użu ta' Sumi Note",
+  "updated": "Verżjoni {v}",
+  "summary": [
+    "In-noti tiegħek jibqgħu fuq dan l-apparat. Jekk tqabbad Dropbox, Google Drive jew OneDrive, jiġu kkupjati biss fil-kont tiegħek stess: l-iżviluppatur qatt ma jirċevihom u lanqas jarahom.",
+    "Mhu meħtieġ l-ebda kont ta' Sumi Note u m'hemm l-ebda reklami.",
+    "L-istatistiċi anonimi tal-użu huma fakultattivi u tista' titfihom meta trid fis-Settings.",
+    "Tuża l-app bir-riskju tiegħek: aqra d-dikjarazzjoni ta' tneħħija ta' responsabbiltà hawn taħt."
+  ],
+  "disclaimerTitle": "Tneħħija ta' responsabbiltà",
+  "disclaimer": "L-app hija pprovduta b'xejn “kif inhi”, mingħajr garanziji ta' xi tip. Billi tinstallaha u tużaha fuq l-apparat tiegħek taċċetta li l-iżviluppatur mhuwiex responsabbli għal danni diretti jew indiretti, telf jew alterazzjoni ta' noti (inklużi żbalji ta' sinkronizzazzjoni jew importazzjoni), jew funzjonament ħażin tal-apparat tiegħek jew tas-servizzi cloud imqabbdin. Agħmel backup regolari tan-noti importanti bil-funzjoni tal-esportazzjoni.",
+  "approve": "Napprova speċifikament it-tneħħija ta' responsabbiltà (artikoli 1341 u 1342 tal-Kodiċi ċivili Taljan).",
+  "privacy": [
+    [
+      "h",
+      "1. Min huwa responsabbli"
+    ],
+    [
+      "p",
+      "Sumi Note hija app b'xejn u open-source żviluppata minn Marketto fuq bażi mhux professjonali. L-iżviluppatur la jirċievi u lanqas jaħżen in-noti tiegħek: l-ipproċessar isir fuq l-apparat tiegħek u fil-cloud li tagħżel, għal finijiet personali jew domestiċi (Artikolu 2(2)(c) tar-Regolament tal-UE 2016/679). Mistoqsijiet: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Liema data u fejn"
+    ],
+    [
+      "p",
+      "In-noti (titli, test, listi, immaġini mehmuża), in-notebooks, it-tags u s-settings (lingwa, tema, kunsensi) jinħażnu biss fl-ibbaċkjar tal-browser fuq dan l-apparat. Tħassarhom billi tħassar in-noti, tfarrak l-iskart, tnaddaf id-data tas-sit fil-browser jew tneħħi l-app."
+    ],
+    [
+      "h",
+      "3. Sinkronizzazzjoni mal-cloud tiegħek"
+    ],
+    [
+      "p",
+      "Is-sinkronizzazzjoni hija fakultattiva. Jekk tqabbad Dropbox (Dropbox Inc.), Google Drive (Google LLC) jew OneDrive (Microsoft Corporation), l-app titkellem direttament ma' dak is-servizz mill-browser tiegħek, mingħajr server fnofs, u ssalva n-noti bħala fajls fil-folder “Sumi Note” tal-kont tiegħek, billi titlob biss il-permessi meħtieġa għal dak il-folder. Il-kodiċi ta' aċċess maħruġ mis-servizz jibqa' biss fuq dan l-apparat. Tista' tiskonnettja meta trid fis-Settings u tirrevoka l-aċċess ukoll mis-settings tal-kont tiegħek. Il-fajls fil-cloud jiġu pproċessati mill-fornitur skont l-avviż tal-privatezza tiegħu, possibbilment barra mill-Unjoni Ewropea."
+    ],
+    [
+      "h",
+      "4. Importazzjoni minn Evernote, Google Keep u Apple Notes"
+    ],
+    [
+      "p",
+      "Tista' timporta noti minn fajls: fajls .enex esportati minn Evernote, l-arkivju Google Takeout għal Google Keep u fajls .txt, .md jew .html esportati minn Apple Notes. Il-fajls jinqraw biss fuq dan l-apparat. L-app ma taċċedix il-kont Evernote, Google Keep jew iCloud tiegħek."
+    ],
+    [
+      "h",
+      "5. Servizzi esterni oħra"
+    ],
+    [
+      "p",
+      "L-app hija hosted fuq GitHub Pages (GitHub Inc.), li, bħal kull websajt, jirċievi data teknika tat-talba (indirizz IP, browser, data u ħin). Jekk tagħti l-kunsens għall-istatistiċi, l-app tibgħat lil GoatCounter biss l-ismijiet ta' avvenimenti anonimi (eż. “open”), mingħajr cookies, mingħajr identifikaturi u qatt il-kontenut tan-noti tiegħek."
+    ],
+    [
+      "h",
+      "6. Id-drittijiet tiegħek"
+    ],
+    [
+      "p",
+      "Tista' tirtira l-kunsens għall-istatistiċi u tiskonnettja s-servizzi cloud meta trid fis-Settings. Id-data pproċessata minn servizzi esterni hija koperta mill-avviżi tal-privatezza tagħhom u mid-drittijiet li jagħtuk."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Użu tal-app"
+    ],
+    [
+      "p",
+      "Tista' tuża Sumi Note liberament għal finijiet personali. Il-kodiċi huwa disponibbli taħt il-liċenzja MIT."
+    ],
+    [
+      "h",
+      "2. In-noti tiegħek u s-servizzi mqabbdin"
+    ],
+    [
+      "p",
+      "Int responsabbli min-noti li tikteb jew timporta u mill-użu tiegħek tas-servizzi cloud li tqabbad, skont il-kundizzjonijiet tagħhom. Jekk l-istess nota tinbidel fuq żewġ apparati, l-app iżżomm l-aktar verżjoni reċenti u ssalva l-oħra bħala kopja bi kunflitt: iċċekkja dawk il-kopji u żomm esportazzjoni tan-noti importanti."
+    ],
+    [
+      "h",
+      "3. Ebda garanzija"
+    ],
+    [
+      "p",
+      "L-app hija pprovduta “kif inhi”. L-iżviluppatur ma jiggarantixxix li hija ħielsa mill-iżbalji, dejjem disponibbli, kompatibbli mas-servizzi cloud jew mal-formati ta' importazzjoni, jew tajba għal skop partikolari."
+    ],
+    [
+      "h",
+      "4. Limitazzjoni ta' responsabbiltà"
+    ],
+    [
+      "p",
+      "Safejn permess mil-liġi, l-iżviluppatur mhuwiex responsabbli għal danni li jirriżultaw mill-użu jew mill-impossibbiltà li tuża l-app fuq l-apparat tiegħek, inkluż telf ta' noti."
+    ],
+    [
+      "h",
+      "5. Bidliet"
+    ],
+    [
+      "p",
+      "Dawn il-kundizzjonijiet jistgħu jinbidlu b'verżjonijiet ġodda tal-app: jekk dan jiġri, nitolbuk taċċettahom mill-ġdid."
+    ]
+  ]
+}

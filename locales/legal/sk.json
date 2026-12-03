@@ -1,0 +1,105 @@
+{
+  "title": "Zásady ochrany súkromia a podmienky používania Sumi Note",
+  "updated": "Verzia {v}",
+  "summary": [
+    "Tvoje poznámky ostávajú na tomto zariadení. Ak pripojíš Dropbox, Google Drive alebo OneDrive, kopírujú sa iba do tvojho vlastného účtu: vývojár ich nikdy nedostane ani nevidí.",
+    "Účet Sumi Note nie je potrebný a nie sú tu žiadne reklamy.",
+    "Anonymné štatistiky používania sú voliteľné a môžeš ich kedykoľvek vypnúť v Nastaveniach.",
+    "Aplikáciu používaš na vlastné riziko: prečítaj si vylúčenie zodpovednosti nižšie."
+  ],
+  "disclaimerTitle": "Vylúčenie zodpovednosti",
+  "disclaimer": "Aplikácia sa poskytuje bezplatne „tak, ako je“, bez akýchkoľvek záruk. Inštaláciou a používaním na svojom zariadení súhlasíš s tým, že vývojár nezodpovedá za priame ani nepriame škody, stratu alebo zmenu poznámok (vrátane chýb synchronizácie alebo importu) ani za poruchy tvojho zariadenia či pripojených cloudových služieb. Dôležité poznámky pravidelne zálohuj pomocou funkcie exportu.",
+  "approve": "Výslovne schvaľujem vylúčenie zodpovednosti (články 1341 a 1342 talianskeho Občianskeho zákonníka).",
+  "privacy": [
+    [
+      "h",
+      "1. Kto zodpovedá"
+    ],
+    [
+      "p",
+      "Sumi Note je bezplatná aplikácia s otvoreným zdrojovým kódom, ktorú vyvíja Marketto neprofesionálne. Vývojár tvoje poznámky neprijíma ani neukladá: spracúvanie prebieha na tvojom zariadení a v cloude, ktorý si vyberieš, na osobné alebo domáce účely (čl. 2 ods. 2 písm. c nariadenia EÚ 2016/679). Otázky: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Aké údaje a kde"
+    ],
+    [
+      "p",
+      "Poznámky (názvy, text, zoznamy, pripojené obrázky), zošity, štítky a nastavenia (jazyk, téma, súhlasy) sa ukladajú iba v úložisku prehliadača na tomto zariadení. Vymažeš ich odstránením poznámok, vyprázdnením koša, vymazaním údajov stránky v prehliadači alebo odinštalovaním aplikácie."
+    ],
+    [
+      "h",
+      "3. Synchronizácia s tvojím cloudom"
+    ],
+    [
+      "p",
+      "Synchronizácia je voliteľná. Ak pripojíš Dropbox (Dropbox Inc.), Google Drive (Google LLC) alebo OneDrive (Microsoft Corporation), aplikácia komunikuje s touto službou priamo z tvojho prehliadača, bez sprostredkujúceho servera, a ukladá poznámky ako súbory do priečinka „Sumi Note“ vo tvojom účte, pričom žiada iba oprávnenia potrebné pre tento priečinok. Prístupový kód vydaný službou ostáva iba na tomto zariadení. Môžeš sa kedykoľvek odpojiť v Nastaveniach a prístup môžeš odvolať aj v nastaveniach svojho účtu. Súbory v cloude spracúva poskytovateľ podľa vlastných zásad ochrany súkromia, prípadne mimo Európskej únie."
+    ],
+    [
+      "h",
+      "4. Import z Evernote, Google Keep a Apple Notes"
+    ],
+    [
+      "p",
+      "Poznámky môžeš importovať zo súborov: súborov .enex exportovaných z Evernote, archívu Google Takeout pre Google Keep a súborov .txt, .md alebo .html exportovaných z Apple Notes. Súbory sa čítajú iba na tomto zariadení. Aplikácia nepristupuje k tvojmu účtu Evernote, Google Keep ani iCloud."
+    ],
+    [
+      "h",
+      "5. Ďalšie externé služby"
+    ],
+    [
+      "p",
+      "Aplikácia je hostovaná na GitHub Pages (GitHub Inc.), ktorý, ako každý web, prijíma technické údaje o požiadavkách (IP adresa, prehliadač, dátum a čas). Ak súhlasíš so štatistikami, aplikácia odosiela do GoatCounter iba názvy anonymných udalostí (napr. „open“), bez cookies, bez identifikátorov a nikdy nie obsah tvojich poznámok."
+    ],
+    [
+      "h",
+      "6. Tvoje práva"
+    ],
+    [
+      "p",
+      "Súhlas so štatistikami môžeš kedykoľvek odvolať a cloudové služby odpojiť v Nastaveniach. Údaje spracúvané externými službami sa riadia ich vlastnými zásadami ochrany súkromia a právami, ktoré ti priznávajú."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Používanie aplikácie"
+    ],
+    [
+      "p",
+      "Sumi Note môžeš slobodne používať na osobné účely. Kód je dostupný pod licenciou MIT."
+    ],
+    [
+      "h",
+      "2. Tvoje poznámky a pripojené služby"
+    ],
+    [
+      "p",
+      "Zodpovedáš za poznámky, ktoré píšeš alebo importuješ, a za používanie cloudových služieb, ktoré pripojíš, v súlade s ich podmienkami. Ak sa tá istá poznámka zmení na dvoch zariadeniach, aplikácia ponechá najnovšiu verziu a druhú uloží ako konfliktnú kópiu: skontroluj tieto kópie a dôležité poznámky si exportuj."
+    ],
+    [
+      "h",
+      "3. Bez záruky"
+    ],
+    [
+      "p",
+      "Aplikácia sa poskytuje „tak, ako je“. Vývojár nezaručuje, že je bez chýb, vždy dostupná, kompatibilná s cloudovými službami alebo formátmi importu či vhodná na konkrétny účel."
+    ],
+    [
+      "h",
+      "4. Obmedzenie zodpovednosti"
+    ],
+    [
+      "p",
+      "V rozsahu povolenom zákonom vývojár nezodpovedá za škody vzniknuté používaním aplikácie alebo nemožnosťou ju používať na tvojom zariadení vrátane straty poznámok."
+    ],
+    [
+      "h",
+      "5. Zmeny"
+    ],
+    [
+      "p",
+      "Tieto podmienky sa môžu meniť s novými verziami aplikácie: v takom prípade ťa požiadame, aby si ich znova prijal(a)."
+    ]
+  ]
+}

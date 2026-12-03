@@ -1,0 +1,105 @@
+{
+  "title": "Sumi Note gizlilik bildirimi ve kullanım koşulları",
+  "updated": "Sürüm {v}",
+  "summary": [
+    "Notların bu cihazda kalır. Dropbox, Google Drive veya OneDrive'ı bağlarsan yalnızca kendi hesabına kopyalanır: geliştirici onları asla almaz ve görmez.",
+    "Sumi Note hesabı gerekmez ve reklam yoktur.",
+    "Anonim kullanım istatistikleri isteğe bağlıdır ve Ayarlar'dan istediğin zaman kapatabilirsin.",
+    "Uygulamayı kendi sorumluluğunda kullanırsın: aşağıdaki sorumluluk reddini oku."
+  ],
+  "disclaimerTitle": "Sorumluluk reddi",
+  "disclaimer": "Uygulama ücretsiz olarak, “olduğu gibi”, hiçbir türde garanti verilmeksizin sunulur. Uygulamayı cihazına yükleyip kullanarak, geliştiricinin doğrudan veya dolaylı zararlardan, notların kaybından veya değişmesinden (senkronizasyon veya içe aktarma hataları dahil) ya da cihazının veya bağlı bulut hizmetlerinin arızalarından sorumlu olmadığını kabul edersin. Önemli notlarını dışa aktarma özelliğiyle düzenli olarak yedekle.",
+  "approve": "Sorumluluk reddini özellikle onaylıyorum (İtalyan Medeni Kanunu'nun 1341 ve 1342. maddeleri).",
+  "privacy": [
+    [
+      "h",
+      "1. Sorumlu kim"
+    ],
+    [
+      "p",
+      "Sumi Note, Marketto tarafından profesyonel olmayan bir temelde geliştirilen ücretsiz, açık kaynaklı bir uygulamadır. Geliştirici notlarını almaz ve saklamaz: işleme, kişisel veya ev içi amaçlarla senin cihazında ve seçtiğin bulutta gerçekleşir (AB 2016/679 sayılı Tüzük md. 2(2)(c)). Sorular: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Hangi veriler ve nerede"
+    ],
+    [
+      "p",
+      "Notlar (başlıklar, metin, listeler, eklenen görseller), defterler, etiketler ve ayarlar (dil, tema, onaylar) yalnızca bu cihazdaki tarayıcı depolamasında tutulur. Notları silerek, çöp kutusunu boşaltarak, tarayıcında site verilerini temizleyerek veya uygulamayı kaldırarak silebilirsin."
+    ],
+    [
+      "h",
+      "3. Bulutunla senkronizasyon"
+    ],
+    [
+      "p",
+      "Senkronizasyon isteğe bağlıdır. Dropbox'ı (Dropbox Inc.), Google Drive'ı (Google LLC) veya OneDrive'ı (Microsoft Corporation) bağlarsan uygulama, araya hiçbir sunucu girmeden doğrudan tarayıcından o hizmetle iletişim kurar ve notları hesabındaki “Sumi Note” klasörüne dosya olarak kaydeder; yalnızca o klasör için gereken izinleri ister. Hizmetin verdiği erişim kodu yalnızca bu cihazda kalır. İstediğin zaman Ayarlar'dan bağlantıyı kesebilir ve erişimi hesap ayarlarından da iptal edebilirsin. Buluttaki dosyalar, sağlayıcı tarafından kendi gizlilik bildirimine göre, muhtemelen Avrupa Birliği dışında işlenir."
+    ],
+    [
+      "h",
+      "4. Evernote, Google Keep ve Apple Notlar'dan içe aktarma"
+    ],
+    [
+      "p",
+      "Notları dosyalardan içe aktarabilirsin: Evernote'tan dışa aktarılan .enex dosyaları, Google Keep için Google Takeout arşivi ve Apple Notlar'dan dışa aktarılan .txt, .md veya .html dosyaları. Dosyalar yalnızca bu cihazda okunur. Uygulama Evernote, Google Keep veya iCloud hesabına erişmez."
+    ],
+    [
+      "h",
+      "5. Diğer harici hizmetler"
+    ],
+    [
+      "p",
+      "Uygulama, her web sitesi gibi teknik istek verilerini (IP adresi, tarayıcı, tarih ve saat) alan GitHub Pages (GitHub Inc.) üzerinde barındırılır. İstatistiklere onay verirsen uygulama GoatCounter'a yalnızca anonim olayların adlarını (ör. “open”) gönderir; çerez, tanımlayıcı yoktur ve notlarının içeriği asla gönderilmez."
+    ],
+    [
+      "h",
+      "6. Haklarınız"
+    ],
+    [
+      "p",
+      "İstatistik onayını geri çekebilir ve bulut hizmetlerinin bağlantısını istediğin zaman Ayarlar'dan kesebilirsin. Harici hizmetlerin işlediği veriler, kendi gizlilik bildirimleri ve sana tanıdıkları haklar kapsamındadır."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Uygulamayı kullanma"
+    ],
+    [
+      "p",
+      "Sumi Note'u kişisel amaçlarla özgürce kullanabilirsin. Kod, MIT lisansı altında mevcuttur."
+    ],
+    [
+      "h",
+      "2. Notların ve bağlı hizmetler"
+    ],
+    [
+      "p",
+      "Yazdığın veya içe aktardığın notlardan ve bağladığın bulut hizmetlerini, onların koşullarına uygun olarak kullanmandan sen sorumlusun. Aynı not iki cihazda değişirse uygulama en yeni sürümü tutar ve diğerini çakışan kopya olarak kaydeder: bu kopyaları kontrol et ve önemli notların dışa aktarılmış bir kopyasını sakla."
+    ],
+    [
+      "h",
+      "3. Garanti yok"
+    ],
+    [
+      "p",
+      "Uygulama “olduğu gibi” sunulur. Geliştirici, uygulamanın hatasız, her zaman erişilebilir, bulut hizmetleri veya içe aktarma biçimleriyle uyumlu ya da belirli bir amaca uygun olduğunu garanti etmez."
+    ],
+    [
+      "h",
+      "4. Sorumluluğun sınırlandırılması"
+    ],
+    [
+      "p",
+      "Yasaların izin verdiği ölçüde geliştirici, uygulamanın cihazında kullanılmasından veya kullanılamamasından doğan zararlardan, notların kaybı dahil, sorumlu değildir."
+    ],
+    [
+      "h",
+      "5. Değişiklikler"
+    ],
+    [
+      "p",
+      "Bu koşullar uygulamanın yeni sürümleriyle değişebilir: böyle olursa onları yeniden kabul etmeni isteriz."
+    ]
+  ]
+}

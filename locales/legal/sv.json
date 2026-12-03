@@ -1,0 +1,105 @@
+{
+  "title": "Sumi Note: integritetspolicy och användarvillkor",
+  "updated": "Version {v}",
+  "summary": [
+    "Dina anteckningar stannar på den här enheten. Om du kopplar Dropbox, Google Drive eller OneDrive kopieras de bara till ditt eget konto: utvecklaren tar aldrig emot eller ser dem.",
+    "Inget Sumi Note-konto behövs och det finns inga annonser.",
+    "Anonym användningsstatistik är valfri och du kan stänga av den när som helst i Inställningar.",
+    "Du använder appen på egen risk: läs ansvarsfriskrivningen nedan."
+  ],
+  "disclaimerTitle": "Ansvarsfriskrivning",
+  "disclaimer": "Appen tillhandahålls kostnadsfritt ”i befintligt skick”, utan garantier av något slag. Genom att installera och använda den på din enhet godkänner du att utvecklaren inte ansvarar för direkta eller indirekta skador, förlust eller ändring av anteckningar (inklusive fel vid synk eller import), eller för funktionsfel på din enhet eller i anslutna molntjänster. Säkerhetskopiera viktiga anteckningar regelbundet med exportfunktionen.",
+  "approve": "Jag godkänner särskilt ansvarsfriskrivningen (artiklarna 1341 och 1342 i den italienska civillagen).",
+  "privacy": [
+    [
+      "h",
+      "1. Vem som ansvarar"
+    ],
+    [
+      "p",
+      "Sumi Note är en gratis app med öppen källkod som utvecklas av Marketto på icke-yrkesmässig basis. Utvecklaren tar inte emot och lagrar inte dina anteckningar: behandlingen sker på din enhet och i det moln du väljer, för personligt bruk eller hushållsbruk (artikel 2.2 c i EU-förordning 2016/679). Frågor: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Vilka uppgifter och var"
+    ],
+    [
+      "p",
+      "Anteckningar (rubriker, text, listor, bifogade bilder), anteckningsböcker, taggar och inställningar (språk, tema, samtycken) lagras bara i webbläsarens lagring på den här enheten. Du raderar dem genom att radera anteckningar, tömma papperskorgen, rensa webbplatsdata i webbläsaren eller avinstallera appen."
+    ],
+    [
+      "h",
+      "3. Synk med ditt moln"
+    ],
+    [
+      "p",
+      "Synk är valfri. Om du kopplar Dropbox (Dropbox Inc.), Google Drive (Google LLC) eller OneDrive (Microsoft Corporation) kommunicerar appen direkt med tjänsten från din webbläsare, utan någon server emellan, och sparar anteckningar som filer i mappen ”Sumi Note” på ditt konto, och ber bara om de behörigheter som behövs för den mappen. Åtkomstnyckeln som tjänsten utfärdar stannar bara på den här enheten. Du kan koppla från när som helst i Inställningar och även återkalla åtkomsten i kontoinställningarna. Filer i molnet behandlas av leverantören enligt dess egen integritetspolicy, möjligen utanför Europeiska unionen."
+    ],
+    [
+      "h",
+      "4. Import från Evernote, Google Keep och Apple Anteckningar"
+    ],
+    [
+      "p",
+      "Du kan importera anteckningar från filer: .enex-filer exporterade från Evernote, Google Takeout-arkivet för Google Keep och .txt-, .md- eller .html-filer exporterade från Apple Anteckningar. Filerna läses bara på den här enheten. Appen kommer inte åt ditt Evernote-, Google Keep- eller iCloud-konto."
+    ],
+    [
+      "h",
+      "5. Andra externa tjänster"
+    ],
+    [
+      "p",
+      "Appen ligger på GitHub Pages (GitHub Inc.), som precis som alla webbplatser tar emot tekniska uppgifter om begäran (IP-adress, webbläsare, datum och tid). Om du samtycker till statistik skickar appen till GoatCounter bara namnen på anonyma händelser (t.ex. ”open”), utan cookies, utan identifierare och aldrig innehållet i dina anteckningar."
+    ],
+    [
+      "h",
+      "6. Dina rättigheter"
+    ],
+    [
+      "p",
+      "Du kan när som helst återkalla samtycket till statistik och koppla från molntjänster i Inställningar. Uppgifter som behandlas av externa tjänster omfattas av deras egna integritetspolicyer och de rättigheter de ger dig."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Använda appen"
+    ],
+    [
+      "p",
+      "Du får använda Sumi Note fritt för personligt bruk. Koden finns tillgänglig under MIT-licensen."
+    ],
+    [
+      "h",
+      "2. Dina anteckningar och anslutna tjänster"
+    ],
+    [
+      "p",
+      "Du ansvarar för de anteckningar du skriver eller importerar och för hur du använder de molntjänster du kopplar, i enlighet med deras villkor. Om samma anteckning ändras på två enheter behåller appen den senaste versionen och sparar den andra som en konfliktkopia: kontrollera de kopiorna och spara en export av viktiga anteckningar."
+    ],
+    [
+      "h",
+      "3. Ingen garanti"
+    ],
+    [
+      "p",
+      "Appen tillhandahålls ”i befintligt skick”. Utvecklaren garanterar inte att den är felfri, alltid tillgänglig, kompatibel med molntjänster eller importformat, eller lämplig för ett särskilt ändamål."
+    ],
+    [
+      "h",
+      "4. Ansvarsbegränsning"
+    ],
+    [
+      "p",
+      "I den utsträckning lagen tillåter ansvarar utvecklaren inte för skador som uppstår av att använda, eller inte kunna använda, appen på din enhet, inklusive förlust av anteckningar."
+    ],
+    [
+      "h",
+      "5. Ändringar"
+    ],
+    [
+      "p",
+      "Villkoren kan ändras med nya versioner av appen: i så fall ber vi dig godkänna dem igen."
+    ]
+  ]
+}

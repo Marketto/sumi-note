@@ -1,0 +1,105 @@
+{
+  "title": "Sumi Note'i privaatsusteave ja kasutustingimused",
+  "updated": "Versioon {v}",
+  "summary": [
+    "Sinu märkmed jäävad sellesse seadmesse. Kui ühendad Dropboxi, Google Drive'i või OneDrive'i, kopeeritakse need ainult sinu enda kontole: arendaja ei saa neid kunagi kätte ega näe neid.",
+    "Sumi Note'i kontot pole vaja ja reklaame ei ole.",
+    "Anonüümne kasutusstatistika on valikuline ja saad selle igal ajal Seadetes välja lülitada.",
+    "Kasutad rakendust omal vastutusel: loe allolevat vastutusest loobumist."
+  ],
+  "disclaimerTitle": "Vastutusest loobumine",
+  "disclaimer": "Rakendust pakutakse tasuta sellisena, nagu see on, ilma mis tahes garantiita. Paigaldades ja kasutades seda oma seadmes nõustud, et arendaja ei vastuta otseste ega kaudsete kahjude, märkmete kadumise ega muutumise (sh sünkroonimis- või importvead) ega sinu seadme või ühendatud pilveteenuste tõrgete eest. Varunda olulised märkmed regulaarselt ekspordifunktsiooniga.",
+  "approve": "Kinnitan sõnaselgelt vastutusest loobumise (Itaalia tsiviilkoodeksi artiklid 1341 ja 1342).",
+  "privacy": [
+    [
+      "h",
+      "1. Kes vastutab"
+    ],
+    [
+      "p",
+      "Sumi Note on tasuta avatud lähtekoodiga rakendus, mille Marketto on välja töötanud mitteprofessionaalselt. Arendaja ei võta vastu ega salvesta sinu märkmeid: töötlemine toimub sinu seadmes ja sinu valitud pilves isiklikel või majapidamisotstarvetel (määruse (EL) 2016/679 artikli 2 lõike 2 punkt c). Küsimused: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Millised andmed ja kus"
+    ],
+    [
+      "p",
+      "Märkmed (pealkirjad, tekst, loendid, lisatud pildid), märkmikud, sildid ja seaded (keel, teema, nõusolekud) salvestatakse ainult selle seadme brauseri salvestusruumi. Kustutad need märkmeid kustutades, prügikasti tühjendades, brauseris saidi andmeid kustutades või rakenduse eemaldades."
+    ],
+    [
+      "h",
+      "3. Sünkroonimine sinu pilvega"
+    ],
+    [
+      "p",
+      "Sünkroonimine on valikuline. Kui ühendad Dropboxi (Dropbox Inc.), Google Drive'i (Google LLC) või OneDrive'i (Microsoft Corporation), suhtleb rakendus teenusega otse sinu brauserist, ilma vahepealse serverita, ning salvestab märkmed failidena sinu konto kausta „Sumi Note“, küsides ainult selle kausta jaoks vajalikke õigusi. Teenuse väljastatud juurdepääsukood jääb ainult sellesse seadmesse. Saad igal ajal Seadetes ühenduse katkestada ja ka juurdepääsu oma konto seadetes tühistada. Pilves olevaid faile töötleb teenusepakkuja oma privaatsusteabe alusel, võimalik et väljaspool Euroopa Liitu."
+    ],
+    [
+      "h",
+      "4. Import Evernote'ist, Google Keepist ja Apple'i Märkmetest"
+    ],
+    [
+      "p",
+      "Märkmeid saad importida failidest: Evernote'ist eksporditud .enex-failid, Google Keepi Google Takeout arhiiv ning Apple'i Märkmetest eksporditud .txt-, .md- või .html-failid. Faile loetakse ainult selles seadmes. Rakendus ei pääse ligi sinu Evernote'i, Google Keepi ega iCloudi kontole."
+    ],
+    [
+      "h",
+      "5. Muud välisteenused"
+    ],
+    [
+      "p",
+      "Rakendust majutab GitHub Pages (GitHub Inc.), mis nagu iga veebisait saab tehnilisi päringuandmeid (IP-aadress, brauser, kuupäev ja kellaaeg). Kui nõustud statistikaga, saadab rakendus GoatCounterile ainult anonüümsete sündmuste nimed (nt „open“), ilma küpsiste ja identifikaatoriteta ning mitte kunagi sinu märkmete sisu."
+    ],
+    [
+      "h",
+      "6. Sinu õigused"
+    ],
+    [
+      "p",
+      "Saad igal ajal Seadetes statistikanõusoleku tagasi võtta ja pilveteenuste ühenduse katkestada. Välisteenuste töödeldud andmetele kohaldatakse nende enda privaatsusteavet ja nende antud õigusi."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Rakenduse kasutamine"
+    ],
+    [
+      "p",
+      "Sumi Note'i võid vabalt kasutada isiklikel eesmärkidel. Kood on saadaval MIT-litsentsi alusel."
+    ],
+    [
+      "h",
+      "2. Sinu märkmed ja ühendatud teenused"
+    ],
+    [
+      "p",
+      "Vastutad märkmete eest, mille kirjutad või imporditad, ning ühendatud pilveteenuste kasutamise eest nende tingimuste kohaselt. Kui sama märge muutub kahes seadmes, jätab rakendus alles uusima versiooni ja salvestab teise konfliktikoopiana: kontrolli neid koopiaid ja hoia olulistest märkmetest eksporti."
+    ],
+    [
+      "h",
+      "3. Garantii puudumine"
+    ],
+    [
+      "p",
+      "Rakendust pakutakse sellisena, nagu see on. Arendaja ei garanteeri, et see on veatu, alati kättesaadav, ühilduv pilveteenuste või importvormingutega ega sobiv kindlaks otstarbeks."
+    ],
+    [
+      "h",
+      "4. Vastutuse piiramine"
+    ],
+    [
+      "p",
+      "Seadusega lubatud ulatuses ei vastuta arendaja kahjude eest, mis tulenevad rakenduse kasutamisest või kasutamise võimatusest sinu seadmes, sh märkmete kadumise eest."
+    ],
+    [
+      "h",
+      "5. Muudatused"
+    ],
+    [
+      "p",
+      "Need tingimused võivad rakenduse uute versioonidega muutuda: sel juhul palume sul need uuesti heaks kiita."
+    ]
+  ]
+}

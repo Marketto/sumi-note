@@ -1,0 +1,105 @@
+{
+  "title": "Persónuverndartilkynning og notkunarskilmálar Sumi Note",
+  "updated": "Útgáfa {v}",
+  "summary": [
+    "Minnismiðarnir þínir haldast í þessu tæki. Ef þú tengir Dropbox, Google Drive eða OneDrive eru þeir afritaðir aðeins á þinn eigin reikning: þróunaraðilinn fær þá aldrei og sér þá aldrei.",
+    "Enginn Sumi Note-reikningur er nauðsynlegur og engar auglýsingar eru í appinu.",
+    "Nafnlaus notkunartölfræði er valfrjáls og þú getur slökkt á henni hvenær sem er í Stillingum.",
+    "Þú notar appið á eigin ábyrgð: lestu fyrirvarann hér að neðan."
+  ],
+  "disclaimerTitle": "Fyrirvari",
+  "disclaimer": "Appið er veitt án endurgjalds „eins og það er“, án nokkurrar ábyrgðar. Með því að setja það upp og nota það í tækinu þínu samþykkir þú að þróunaraðilinn beri ekki ábyrgð á beinu eða óbeinu tjóni, tapi eða breytingum á minnismiðum (þar á meðal villum í samstillingu eða innflutningi) né bilunum í tækinu þínu eða tengdum skýjaþjónustum. Taktu reglulega öryggisafrit af mikilvægum minnismiðum með útflutningsaðgerðinni.",
+  "approve": "Ég samþykki fyrirvarann sérstaklega (greinar 1341 og 1342 í ítalska borgaralega lagabálkinum).",
+  "privacy": [
+    [
+      "h",
+      "1. Hver ber ábyrgð"
+    ],
+    [
+      "p",
+      "Sumi Note er ókeypis app með opnum frumkóða sem Marketto þróar án atvinnuhagsmuna. Þróunaraðilinn fær ekki og geymir ekki minnismiðana þína: vinnslan fer fram í tækinu þínu og í skýinu sem þú velur, í persónulegum tilgangi eða á heimilinu (2. gr. 2. mgr. c-liður reglugerðar ESB 2016/679). Spurningar: github.com/Marketto/sumi-note/issues."
+    ],
+    [
+      "h",
+      "2. Hvaða gögn og hvar"
+    ],
+    [
+      "p",
+      "Minnismiðar (titlar, texti, listar, viðhengdar myndir), minnisbækur, merki og stillingar (tungumál, þema, samþykki) eru aðeins vistuð í geymslu vafrans í þessu tæki. Þú eyðir þeim með því að eyða minnismiðum, tæma ruslið, hreinsa vefsvæðisgögn í vafranum eða fjarlægja appið."
+    ],
+    [
+      "h",
+      "3. Samstilling við skýið þitt"
+    ],
+    [
+      "p",
+      "Samstilling er valfrjáls. Ef þú tengir Dropbox (Dropbox Inc.), Google Drive (Google LLC) eða OneDrive (Microsoft Corporation) á appið samskipti við þjónustuna beint úr vafranum þínum, án milliliðs netþjóns, og vistar minnismiða sem skrár í möppunni „Sumi Note“ á reikningnum þínum og biður aðeins um þær heimildir sem þarf fyrir þá möppu. Aðgangskóðinn sem þjónustan gefur út helst aðeins í þessu tæki. Þú getur aftengt hvenær sem er í Stillingum og einnig afturkallað aðgang í stillingum reikningsins þíns. Skrár í skýinu eru meðhöndlaðar af þjónustuveitandanum samkvæmt hans eigin persónuverndartilkynningu, hugsanlega utan Evrópusambandsins."
+    ],
+    [
+      "h",
+      "4. Innflutningur úr Evernote, Google Keep og Apple-minnismiðum"
+    ],
+    [
+      "p",
+      "Þú getur flutt inn minnismiða úr skrám: .enex-skrám sem fluttar eru út úr Evernote, Google Takeout-safni fyrir Google Keep og .txt-, .md- eða .html-skrám sem fluttar eru út úr Apple-minnismiðum. Skrár eru aðeins lesnar í þessu tæki. Appið fær ekki aðgang að Evernote-, Google Keep- eða iCloud-reikningnum þínum."
+    ],
+    [
+      "h",
+      "5. Aðrar utanaðkomandi þjónustur"
+    ],
+    [
+      "p",
+      "Appið er hýst á GitHub Pages (GitHub Inc.) sem, eins og hver annar vefur, fær tæknileg beiðnigögn (IP-tölu, vafra, dagsetningu og tíma). Ef þú samþykkir tölfræði sendir appið GoatCounter aðeins heiti nafnlausra atburða (t.d. „opna“), án vafrakaka, án auðkenna og aldrei innihald minnismiðanna þinna."
+    ],
+    [
+      "h",
+      "6. Réttindi þín"
+    ],
+    [
+      "p",
+      "Þú getur afturkallað samþykki fyrir tölfræði og aftengt skýjaþjónustur hvenær sem er í Stillingum. Um gögn sem utanaðkomandi þjónustur vinna með gilda þeirra eigin persónuverndartilkynningar og réttindin sem þær veita þér."
+    ]
+  ],
+  "terms": [
+    [
+      "h",
+      "1. Notkun appsins"
+    ],
+    [
+      "p",
+      "Þér er frjálst að nota Sumi Note í persónulegum tilgangi. Kóðinn er aðgengilegur með MIT-leyfi."
+    ],
+    [
+      "h",
+      "2. Minnismiðarnir þínir og tengdar þjónustur"
+    ],
+    [
+      "p",
+      "Þú berð ábyrgð á minnismiðunum sem þú skrifar eða flytur inn og á notkun þinni á skýjaþjónustum sem þú tengir, í samræmi við skilmála þeirra. Ef sami minnismiði breytist í tveimur tækjum heldur appið nýjustu útgáfunni og vistar hina sem árekstrarafrit: skoðaðu þessi afrit og geymdu útflutning af mikilvægum minnismiðum."
+    ],
+    [
+      "h",
+      "3. Engin ábyrgð"
+    ],
+    [
+      "p",
+      "Appið er veitt „eins og það er“. Þróunaraðilinn ábyrgist ekki að það sé villulaust, alltaf aðgengilegt, samhæft við skýjaþjónustur eða innflutningssnið, né hæft til tiltekins tilgangs."
+    ],
+    [
+      "h",
+      "4. Takmörkun á ábyrgð"
+    ],
+    [
+      "p",
+      "Að því marki sem lög leyfa ber þróunaraðilinn ekki ábyrgð á tjóni sem hlýst af notkun appsins í tækinu þínu eða því að geta ekki notað það, þar á meðal tapi á minnismiðum."
+    ],
+    [
+      "h",
+      "5. Breytingar"
+    ],
+    [
+      "p",
+      "Þessir skilmálar kunna að breytast með nýjum útgáfum appsins: ef svo er munum við biðja þig um að samþykkja þá aftur."
+    ]
+  ]
+}
