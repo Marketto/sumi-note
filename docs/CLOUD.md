@@ -28,7 +28,7 @@ node ../app-forge/tools/icona-cloud.mjs --scatola "#a9cdf5" --sfondo "#2f3b86" -
 4. *Client* → **Applicazione web**, origine `https://marketto.github.io`, nessun URI di reindirizzamento → ID client nella variabile `GOOGLE_CLIENT_ID`. ✅
 5. *Pubblico* → **Pubblica app** (in produzione; `drive.file` non è sensibile, nessuna verifica). ✅
 
-### Selettore di Drive per il Takeout di Keep → variabile `GOOGLE_API_KEY`
+### Selettore di Drive per il Takeout di Keep → variabile `GOOGLE_API_KEY` ✅ (2026-12-03)
 Serve a «Prendi da Google Drive» (guida di Google Keep): Sumi apre il selettore di Google che mostra solo gli zip di Takeout.
 1. Stesso progetto «Sumi Note»: *API e servizi › Libreria* → abilita **Google Picker API**.
 2. *Credenziali › Crea credenziali › Chiave API*. Limitazioni: *Siti web* `https://marketto.github.io/*`; *Limita chiave* → solo **Google Picker API**.
