@@ -2,6 +2,9 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.2.5
+- Note: tocca una nota per aprirla e modificarla; falla scorrere verso sinistra (o «Elimina» nella nota) per eliminarla, con «Annulla».
+
 ## 0.2.4
 - Google Takeout: si possono scegliere più parti insieme (da Drive e dal telefono) e Sumi prende solo le note di Keep, non i file di Drive o di altri servizi.
 - Importa note › «Togli note importate»: scegli i gruppi da togliere (es. un import sbagliato), con conferma.

@@ -15,7 +15,8 @@ import * as usage from "./usage.js";
 import * as bg from "./background.js";
 import { setMusic, wanted, playing } from "./music.js";
 import { allNotes, putNotes, deleteNotes, replaceAll } from "./notes-db.js";
-import { makeNote } from "./logic/note.js";
+import { makeNote, editNote } from "./logic/note.js";
+import { attachNoteList } from "./notes-list.js";
 import { makeBackup, readBackup } from "./logic/backup.js";
 import { setupImport } from "./import-ui.js";
 import { setupSync } from "./sync-ui.js";
@@ -35,10 +36,14 @@ function render() {
   const sorted = [...notes].sort((a, b) => (b.pinned - a.pinned) || (b.updated - a.updated));
   $("#notes").replaceChildren(...sorted.slice(0, 200).map(n => {
     const li = document.createElement("li");
+    li.dataset.del = t("note.delete");
+    const open = Object.assign(document.createElement("button"), { type: "button", className: "note-open" });
+    open.dataset.id = n.id;
     const title = Object.assign(document.createElement("b"), { textContent: n.title || t("note.untitled") });
     if (n.pinned) title.prepend(Object.assign(document.createElement("span"), { className: "pin", textContent: "● " }));
     const meta = Object.assign(document.createElement("span"), { className: "meta", textContent: [n.notebook, preview(n.body)].filter(Boolean).join(" · ") });
-    li.append(title, meta);
+    open.append(title, meta);
+    li.append(open);
     return li;
   }));
   $("#count").textContent = t("notes.count", { n: notes.length });
@@ -48,11 +53,34 @@ const reload = async () => { notes = await allNotes(); render(); };
 
 function setupNotes() {
   const dlg = $("#noteDlg");
-  const open = () => { $("#noteTitle").value = ""; $("#noteBody").value = ""; dlg.returnValue = ""; dlg.showModal(); };
-  $("#newNote").onclick = open; $("#firstNote").onclick = open;
+  let editing = null; // nota aperta, oppure null per una nota nuova
+  const open = n => {
+    editing = n || null;
+    $("#noteDlgT").textContent = t(n ? "note.edit" : "note.new");
+    $("#noteTitle").value = n?.title || ""; $("#noteBody").value = n?.body || "";
+    $("#noteDel").hidden = !n;
+    dlg.returnValue = ""; dlg.showModal();
+  };
+  $("#newNote").onclick = () => open(); $("#firstNote").onclick = () => open();
+  // Elimina subito, con «Annulla» nell'avviso (niente domande di conferma).
+  const remove = async id => {
+    const n = notes.find(x => x.id === id); if (!n) return;
+    await deleteNotes([id]); await reload(); sync.changed(); usage.track("delete");
+    toast(t("note.deleted"), { label: t("backup.undo"), run: async () => { await putNotes([n]); await reload(); sync.changed(); } });
+  };
+  attachNoteList($("#notes"), { onOpen: id => open(notes.find(x => x.id === id)), onDelete: remove });
   dlg.onclose = async () => {
+    const n = editing; editing = null;
+    if (dlg.returnValue === "delete" && n) return remove(n.id);
     if (dlg.returnValue !== "save") return;
     const title = $("#noteTitle").value.trim(), body = $("#noteBody").value;
+    if (n) {
+      const e = editNote(n, { title, body });
+      if (!e) return remove(n.id);
+      if (e === n) return;
+      await putNotes([e]); await reload(); sync.changed(); usage.track("edit");
+      return;
+    }
     if (!title && !body.trim()) { mascot.say("empty", "think"); return; }
     await putNotes([makeNote({ title, body, source: "sumi" })]); await reload(); sync.changed();
     mascot.say("added"); usage.track("add");

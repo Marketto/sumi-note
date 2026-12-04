@@ -117,7 +117,14 @@ main:focus { outline: none; }
 .src small:empty { display: none; }
 /* Elenco delle note */
 .notes { list-style: none; padding: 0; margin: var(--s3) 0 0; display: grid; gap: var(--s2); }
-.notes li { display: grid; gap: 2px; padding: var(--s3) var(--s4); border-radius: var(--radius-s); background: var(--bg); border: 1px solid var(--line); overflow-wrap: anywhere; }
+.notes li { position: relative; border-radius: var(--radius-s); overflow: hidden; }
+.notes li.swiping { background: var(--danger); }
+.notes li.swiping::after { content: attr(data-del); position: absolute; inset: 0 var(--s4) 0 auto; display: flex; align-items: center; color: var(--bg); font-weight: 700; z-index: 0; }
+.note-open { position: relative; z-index: 1; display: grid; gap: 2px; width: 100%; min-height: var(--tap); padding: var(--s3) var(--s4); text-align: start; font: inherit; color: inherit; cursor: pointer;
+  border-radius: var(--radius-s); background: var(--bg); border: 1px solid var(--line); overflow-wrap: anywhere; touch-action: pan-y; transition: transform .2s ease; }
+.note-open:hover { border-color: var(--accent); }
+.note-open:focus-visible { outline-offset: -3px; }
+@media (prefers-reduced-motion: reduce) { .note-open { transition: none; } }
 .notes .meta { font-size: .875rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .notes .pin { color: var(--accent); }
 /* Anteprima dell'importazione (P4) */

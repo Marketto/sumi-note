@@ -47,3 +47,11 @@ export const attLink = a => (/^image\//.test(a.mime) ? `![${a.name}](att:${encod
 const EXT = { png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", gif: "image/gif", webp: "image/webp", heic: "image/heic", svg: "image/svg+xml",
   pdf: "application/pdf", m4a: "audio/mp4", mp3: "audio/mpeg", wav: "audio/wav", mp4: "video/mp4", txt: "text/plain" };
 export const mimeOf = name => EXT[String(name).split(".").pop().toLowerCase()] || "application/octet-stream";
+
+/** Nota modificata dall'utente: stesso id e stessi dati, nuovo titolo e testo, data di modifica aggiornata. null se è diventata vuota. */
+export function editNote(n, { title, body }, now = Date.now()) {
+  const t = String(title ?? "").trim(), b = String(body ?? "").replace(/\r\n?/g, "\n").trim();
+  if (!t && !b) return null;
+  if (t === n.title && b === n.body) return n;
+  return { ...n, title: t, body: b, updated: now };
+}
