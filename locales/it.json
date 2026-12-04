@@ -192,5 +192,20 @@
   "ed.check": "Caselle da spuntare",
   "ed.photo": "Aggiungi foto",
   "ed.ph": "Scrivi qui…",
-  "imp.drive.switch": "Usa un altro account Google"
+  "imp.drive.switch": "Usa un altro account Google",
+  "ed.color": "Colore e sfondo",
+  "ed.colorT": "Colore della nota",
+  "ed.bgT": "Foto di sfondo",
+  "ed.bgPick": "Scegli una foto",
+  "ed.bgDel": "Togli la foto",
+  "ed.ok": "Fatto",
+  "col.none": "Nessun colore",
+  "col.lemon": "Limone",
+  "col.peach": "Pesca",
+  "col.pink": "Rosa",
+  "col.lavender": "Lavanda",
+  "col.sky": "Cielo",
+  "col.mint": "Menta",
+  "col.sand": "Sabbia",
+  "col.gray": "Grigio"
 }

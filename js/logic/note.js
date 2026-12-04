@@ -1,5 +1,5 @@
 // Modello della nota e doppioni (R-NOTE-01, R-IMP-03). Logica pura.
-// Nota: { id, title, body (Markdown), notebook, tags[], pinned, archived, color, created, updated (ms), attachments[], source }
+// Nota: { id, title, body (Markdown), notebook, tags[], pinned, archived, color, bg (allegato usato come sfondo), created, updated (ms), attachments[], source }
 // Allegato: { name, mime, bytes (Uint8Array) }. Nel testo: ![nome](att:nome) per le immagini, [📎 nome](att:nome) per il resto.
 
 export function makeNote(f = {}, now = Date.now()) {
@@ -12,6 +12,7 @@ export function makeNote(f = {}, now = Date.now()) {
     tags: [...new Set((f.tags || []).map(t => String(t).trim()).filter(Boolean))],
     pinned: !!f.pinned, archived: !!f.archived,
     color: f.color || "",
+    bg: f.bg || "",
     created, updated: Number.isFinite(f.updated) ? f.updated : created,
     attachments: f.attachments || [],
     source: f.source || "",
@@ -50,11 +51,12 @@ export const mimeOf = name => EXT[String(name).split(".").pop().toLowerCase()] |
 
 /** Nota modificata dall'utente: stesso id e stessi dati, nuovo titolo, testo (e allegati se dati), data aggiornata.
  *  null se è diventata vuota; la stessa nota se non è cambiato niente. */
-export function editNote(n, { title, body, attachments }, now = Date.now()) {
+export function editNote(n, { title, body, attachments, color, bg }, now = Date.now()) {
   const t = String(title ?? "").trim(), b = String(body ?? "").replace(/\r\n?/g, "\n").trim();
   const atts = attachments || n.attachments || [];
-  if (!t && !b) return null;
+  const c = color ?? n.color ?? "", g = bg ?? n.bg ?? "";
+  if (!t && !b && !g) return null;
   const sameAtts = atts.length === (n.attachments || []).length && atts.every((a, i) => a.name === n.attachments[i].name);
-  if (t === n.title && b === n.body && sameAtts) return n;
-  return { ...n, title: t, body: b, attachments: atts, updated: now };
+  if (t === n.title && b === n.body && sameAtts && c === (n.color || "") && g === (n.bg || "")) return n;
+  return { ...n, title: t, body: b, attachments: atts, color: c, bg: g, updated: now };
 }

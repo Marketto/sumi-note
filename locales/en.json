@@ -192,5 +192,20 @@
   "ed.check": "Checkboxes",
   "ed.photo": "Add photo",
   "ed.ph": "Write here…",
-  "imp.drive.switch": "Use another Google account"
+  "imp.drive.switch": "Use another Google account",
+  "ed.color": "Colour and background",
+  "ed.colorT": "Note colour",
+  "ed.bgT": "Background photo",
+  "ed.bgPick": "Choose a photo",
+  "ed.bgDel": "Remove the photo",
+  "ed.ok": "Done",
+  "col.none": "No colour",
+  "col.lemon": "Lemon",
+  "col.peach": "Peach",
+  "col.pink": "Pink",
+  "col.lavender": "Lavender",
+  "col.sky": "Sky",
+  "col.mint": "Mint",
+  "col.sand": "Sand",
+  "col.gray": "Grey"
 }

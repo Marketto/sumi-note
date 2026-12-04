@@ -192,5 +192,20 @@
   "ed.check": "Onay kutuları",
   "ed.photo": "Fotoğraf ekle",
   "ed.ph": "Buraya yaz…",
-  "imp.drive.switch": "Başka bir Google hesabı kullan"
+  "imp.drive.switch": "Başka bir Google hesabı kullan",
+  "ed.color": "Renk ve arka plan",
+  "ed.colorT": "Not rengi",
+  "ed.bgT": "Arka plan fotoğrafı",
+  "ed.bgPick": "Fotoğraf seç",
+  "ed.bgDel": "Fotoğrafı kaldır",
+  "ed.ok": "Tamam",
+  "col.none": "Renk yok",
+  "col.lemon": "Limon",
+  "col.peach": "Şeftali",
+  "col.pink": "Pembe",
+  "col.lavender": "Lavanta",
+  "col.sky": "Gökyüzü",
+  "col.mint": "Nane",
+  "col.sand": "Kum",
+  "col.gray": "Gri"
 }

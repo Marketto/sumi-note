@@ -192,5 +192,20 @@
   "ed.check": "خانات اختيار",
   "ed.photo": "إضافة صورة",
   "ed.ph": "اكتب هنا…",
-  "imp.drive.switch": "استخدم حساب Google آخر"
+  "imp.drive.switch": "استخدم حساب Google آخر",
+  "ed.color": "اللون والخلفية",
+  "ed.colorT": "لون الملاحظة",
+  "ed.bgT": "صورة الخلفية",
+  "ed.bgPick": "اختر صورة",
+  "ed.bgDel": "أزل الصورة",
+  "ed.ok": "تم",
+  "col.none": "بلا لون",
+  "col.lemon": "ليموني",
+  "col.peach": "خوخي",
+  "col.pink": "وردي",
+  "col.lavender": "لافندر",
+  "col.sky": "سماوي",
+  "col.mint": "نعناعي",
+  "col.sand": "رملي",
+  "col.gray": "رمادي"
 }

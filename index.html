@@ -160,9 +160,21 @@
       <button type="button" class="tool" data-tool="list" data-i18n-aria="ed.list"><i class="ic ic-list" aria-hidden="true"></i></button>
       <button type="button" class="tool" data-tool="check" data-i18n-aria="ed.check"><i class="ic ic-checklist" aria-hidden="true"></i></button>
       <button type="button" class="tool" data-tool="photo" data-i18n-aria="ed.photo"><i class="ic ic-image" aria-hidden="true"></i></button>
+      <button type="button" class="tool" data-tool="color" data-i18n-aria="ed.color" aria-haspopup="dialog"><i class="ic ic-palette" aria-hidden="true"></i></button>
     </div>
     <input type="file" id="edFile" accept="image/*" multiple hidden>
+    <input type="file" id="edBgFile" accept="image/*" hidden>
   </div>
+  <dialog id="edSheet" class="ed-sheet" aria-labelledby="edSheetT">
+    <h3 id="edSheetT" data-i18n="ed.colorT"></h3>
+    <div class="swatches" role="radiogroup" data-i18n-aria="ed.colorT" id="edSwatches"></div>
+    <h3 data-i18n="ed.bgT"></h3>
+    <div class="btns">
+      <button type="button" class="btn ghost" id="edBgPick" data-i18n="ed.bgPick"></button>
+      <button type="button" class="btn ghost" id="edBgDel" data-i18n="ed.bgDel" hidden></button>
+      <button type="button" class="btn" id="edSheetOk" data-i18n="ed.ok"></button>
+    </div>
+  </dialog>
 </dialog>
 
 <dialog id="conflict" aria-labelledby="conflictT">

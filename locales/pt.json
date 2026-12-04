@@ -192,5 +192,20 @@
   "ed.check": "Caixas para marcar",
   "ed.photo": "Adicionar foto",
   "ed.ph": "Escreve aqui…",
-  "imp.drive.switch": "Usar outra conta Google"
+  "imp.drive.switch": "Usar outra conta Google",
+  "ed.color": "Cor e fundo",
+  "ed.colorT": "Cor da nota",
+  "ed.bgT": "Foto de fundo",
+  "ed.bgPick": "Escolher uma foto",
+  "ed.bgDel": "Remover a foto",
+  "ed.ok": "Concluído",
+  "col.none": "Sem cor",
+  "col.lemon": "Limão",
+  "col.peach": "Pêssego",
+  "col.pink": "Rosa",
+  "col.lavender": "Lavanda",
+  "col.sky": "Céu",
+  "col.mint": "Menta",
+  "col.sand": "Areia",
+  "col.gray": "Cinzento"
 }

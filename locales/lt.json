@@ -192,5 +192,20 @@
   "ed.check": "Žymimieji langeliai",
   "ed.photo": "Pridėti nuotrauką",
   "ed.ph": "Rašyk čia…",
-  "imp.drive.switch": "Naudoti kitą „Google“ paskyrą"
+  "imp.drive.switch": "Naudoti kitą „Google“ paskyrą",
+  "ed.color": "Spalva ir fonas",
+  "ed.colorT": "Užrašo spalva",
+  "ed.bgT": "Fono nuotrauka",
+  "ed.bgPick": "Pasirinkti nuotrauką",
+  "ed.bgDel": "Pašalinti nuotrauką",
+  "ed.ok": "Atlikta",
+  "col.none": "Be spalvos",
+  "col.lemon": "Citrina",
+  "col.peach": "Persikas",
+  "col.pink": "Rožinė",
+  "col.lavender": "Levanda",
+  "col.sky": "Dangus",
+  "col.mint": "Mėta",
+  "col.sand": "Smėlis",
+  "col.gray": "Pilka"
 }

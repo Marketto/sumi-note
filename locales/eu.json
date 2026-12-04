@@ -192,5 +192,20 @@
   "ed.check": "Markatzeko laukiak",
   "ed.photo": "Gehitu argazkia",
   "ed.ph": "Idatzi hemen…",
-  "imp.drive.switch": "Erabili beste Google kontu bat"
+  "imp.drive.switch": "Erabili beste Google kontu bat",
+  "ed.color": "Kolorea eta atzeko planoa",
+  "ed.colorT": "Oharraren kolorea",
+  "ed.bgT": "Atzeko argazkia",
+  "ed.bgPick": "Aukeratu argazki bat",
+  "ed.bgDel": "Kendu argazkia",
+  "ed.ok": "Eginda",
+  "col.none": "Kolorerik ez",
+  "col.lemon": "Limoia",
+  "col.peach": "Mertxika",
+  "col.pink": "Arrosa",
+  "col.lavender": "Izpiliku",
+  "col.sky": "Zerua",
+  "col.mint": "Menta",
+  "col.sand": "Harea",
+  "col.gray": "Grisa"
 }

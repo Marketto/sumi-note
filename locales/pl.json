@@ -192,5 +192,20 @@
   "ed.check": "Pola wyboru",
   "ed.photo": "Dodaj zdjęcie",
   "ed.ph": "Pisz tutaj…",
-  "imp.drive.switch": "Użyj innego konta Google"
+  "imp.drive.switch": "Użyj innego konta Google",
+  "ed.color": "Kolor i tło",
+  "ed.colorT": "Kolor notatki",
+  "ed.bgT": "Zdjęcie w tle",
+  "ed.bgPick": "Wybierz zdjęcie",
+  "ed.bgDel": "Usuń zdjęcie",
+  "ed.ok": "Gotowe",
+  "col.none": "Bez koloru",
+  "col.lemon": "Cytryna",
+  "col.peach": "Brzoskwinia",
+  "col.pink": "Róż",
+  "col.lavender": "Lawenda",
+  "col.sky": "Niebo",
+  "col.mint": "Mięta",
+  "col.sand": "Piasek",
+  "col.gray": "Szary"
 }

@@ -21,7 +21,8 @@
 .ic-info::before { content: "\e012"; }
 .ic-upload::before { content: "\e013"; }
 .ic-cloud::before { content: "\e014"; }
-.ic-back::before { content: "\e015"; }
-.ic-list::before { content: "\e016"; }
-.ic-checklist::before { content: "\e017"; }
-.ic-image::before { content: "\e018"; }
+.ic-palette::before { content: "\e015"; }
+.ic-back::before { content: "\e016"; }
+.ic-list::before { content: "\e017"; }
+.ic-checklist::before { content: "\e018"; }
+.ic-image::before { content: "\e019"; }

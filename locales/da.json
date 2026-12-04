@@ -192,5 +192,20 @@
   "ed.check": "Afkrydsningsfelter",
   "ed.photo": "Tilføj foto",
   "ed.ph": "Skriv her…",
-  "imp.drive.switch": "Brug en anden Google-konto"
+  "imp.drive.switch": "Brug en anden Google-konto",
+  "ed.color": "Farve og baggrund",
+  "ed.colorT": "Notens farve",
+  "ed.bgT": "Baggrundsfoto",
+  "ed.bgPick": "Vælg et foto",
+  "ed.bgDel": "Fjern fotoet",
+  "ed.ok": "Færdig",
+  "col.none": "Ingen farve",
+  "col.lemon": "Citron",
+  "col.peach": "Fersken",
+  "col.pink": "Rosa",
+  "col.lavender": "Lavendel",
+  "col.sky": "Himmel",
+  "col.mint": "Mynte",
+  "col.sand": "Sand",
+  "col.gray": "Grå"
 }

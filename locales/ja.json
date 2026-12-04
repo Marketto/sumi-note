@@ -192,5 +192,20 @@
   "ed.check": "チェックボックス",
   "ed.photo": "写真を追加",
   "ed.ph": "ここに書く…",
-  "imp.drive.switch": "別の Google アカウントを使う"
+  "imp.drive.switch": "別の Google アカウントを使う",
+  "ed.color": "色と背景",
+  "ed.colorT": "メモの色",
+  "ed.bgT": "背景の写真",
+  "ed.bgPick": "写真を選ぶ",
+  "ed.bgDel": "写真を外す",
+  "ed.ok": "完了",
+  "col.none": "色なし",
+  "col.lemon": "レモン",
+  "col.peach": "ピーチ",
+  "col.pink": "ピンク",
+  "col.lavender": "ラベンダー",
+  "col.sky": "そら",
+  "col.mint": "ミント",
+  "col.sand": "すな",
+  "col.gray": "グレー"
 }

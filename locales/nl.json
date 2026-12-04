@@ -192,5 +192,20 @@
   "ed.check": "Aanvinkvakjes",
   "ed.photo": "Foto toevoegen",
   "ed.ph": "Schrijf hier…",
-  "imp.drive.switch": "Een ander Google-account gebruiken"
+  "imp.drive.switch": "Een ander Google-account gebruiken",
+  "ed.color": "Kleur en achtergrond",
+  "ed.colorT": "Kleur van de notitie",
+  "ed.bgT": "Achtergrondfoto",
+  "ed.bgPick": "Kies een foto",
+  "ed.bgDel": "Foto verwijderen",
+  "ed.ok": "Klaar",
+  "col.none": "Geen kleur",
+  "col.lemon": "Citroen",
+  "col.peach": "Perzik",
+  "col.pink": "Roze",
+  "col.lavender": "Lavendel",
+  "col.sky": "Lucht",
+  "col.mint": "Munt",
+  "col.sand": "Zand",
+  "col.gray": "Grijs"
 }

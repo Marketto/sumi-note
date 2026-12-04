@@ -192,5 +192,20 @@
   "ed.check": "Polia na zaškrtnutie",
   "ed.photo": "Pridať fotku",
   "ed.ph": "Píš sem…",
-  "imp.drive.switch": "Použiť iný účet Google"
+  "imp.drive.switch": "Použiť iný účet Google",
+  "ed.color": "Farba a pozadie",
+  "ed.colorT": "Farba poznámky",
+  "ed.bgT": "Fotka na pozadí",
+  "ed.bgPick": "Vybrať fotku",
+  "ed.bgDel": "Odstrániť fotku",
+  "ed.ok": "Hotovo",
+  "col.none": "Bez farby",
+  "col.lemon": "Citrón",
+  "col.peach": "Broskyňa",
+  "col.pink": "Ružová",
+  "col.lavender": "Levanduľa",
+  "col.sky": "Obloha",
+  "col.mint": "Mäta",
+  "col.sand": "Piesok",
+  "col.gray": "Sivá"
 }

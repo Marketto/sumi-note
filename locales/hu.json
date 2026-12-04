@@ -192,5 +192,20 @@
   "ed.check": "Jelölőnégyzetek",
   "ed.photo": "Fotó hozzáadása",
   "ed.ph": "Írj ide…",
-  "imp.drive.switch": "Másik Google-fiók használata"
+  "imp.drive.switch": "Másik Google-fiók használata",
+  "ed.color": "Szín és háttér",
+  "ed.colorT": "A jegyzet színe",
+  "ed.bgT": "Háttérfotó",
+  "ed.bgPick": "Fotó kiválasztása",
+  "ed.bgDel": "Fotó eltávolítása",
+  "ed.ok": "Kész",
+  "col.none": "Nincs szín",
+  "col.lemon": "Citrom",
+  "col.peach": "Barack",
+  "col.pink": "Rózsaszín",
+  "col.lavender": "Levendula",
+  "col.sky": "Égkék",
+  "col.mint": "Menta",
+  "col.sand": "Homok",
+  "col.gray": "Szürke"
 }

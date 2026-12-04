@@ -192,5 +192,20 @@
   "ed.check": "Kuti për shënim",
   "ed.photo": "Shto foto",
   "ed.ph": "Shkruaj këtu…",
-  "imp.drive.switch": "Përdor një llogari tjetër Google"
+  "imp.drive.switch": "Përdor një llogari tjetër Google",
+  "ed.color": "Ngjyra dhe sfondi",
+  "ed.colorT": "Ngjyra e shënimit",
+  "ed.bgT": "Foto e sfondit",
+  "ed.bgPick": "Zgjidh një foto",
+  "ed.bgDel": "Hiqe foton",
+  "ed.ok": "U krye",
+  "col.none": "Pa ngjyrë",
+  "col.lemon": "Limon",
+  "col.peach": "Pjeshkë",
+  "col.pink": "Rozë",
+  "col.lavender": "Livando",
+  "col.sky": "Qielli",
+  "col.mint": "Nenexhik",
+  "col.sand": "Rëra",
+  "col.gray": "Gri"
 }

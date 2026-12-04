@@ -192,5 +192,20 @@
   "ed.check": "Gátreitir",
   "ed.photo": "Bæta við mynd",
   "ed.ph": "Skrifaðu hér…",
-  "imp.drive.switch": "Nota annan Google-reikning"
+  "imp.drive.switch": "Nota annan Google-reikning",
+  "ed.color": "Litur og bakgrunnur",
+  "ed.colorT": "Litur minnismiðans",
+  "ed.bgT": "Bakgrunnsmynd",
+  "ed.bgPick": "Velja mynd",
+  "ed.bgDel": "Fjarlægja myndina",
+  "ed.ok": "Lokið",
+  "col.none": "Enginn litur",
+  "col.lemon": "Sítróna",
+  "col.peach": "Ferskja",
+  "col.pink": "Bleikur",
+  "col.lavender": "Lavender",
+  "col.sky": "Himinn",
+  "col.mint": "Mynta",
+  "col.sand": "Sandur",
+  "col.gray": "Grár"
 }

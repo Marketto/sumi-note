@@ -192,5 +192,20 @@
   "ed.check": "Kaxxi li timmarka",
   "ed.photo": "Żid ritratt",
   "ed.ph": "Ikteb hawn…",
-  "imp.drive.switch": "Uża kont Google ieħor"
+  "imp.drive.switch": "Uża kont Google ieħor",
+  "ed.color": "Kulur u sfond",
+  "ed.colorT": "Kulur tan-nota",
+  "ed.bgT": "Ritratt tas-sfond",
+  "ed.bgPick": "Agħżel ritratt",
+  "ed.bgDel": "Neħħi r-ritratt",
+  "ed.ok": "Lest",
+  "col.none": "Ebda kulur",
+  "col.lemon": "Lumi",
+  "col.peach": "Ħawħ",
+  "col.pink": "Roża",
+  "col.lavender": "Lavanda",
+  "col.sky": "Sema",
+  "col.mint": "Nagħnagħ",
+  "col.sand": "Ramel",
+  "col.gray": "Griż"
 }

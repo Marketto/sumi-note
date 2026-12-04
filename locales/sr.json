@@ -192,5 +192,20 @@
   "ed.check": "Поља за штиклирање",
   "ed.photo": "Додај слику",
   "ed.ph": "Пиши овде…",
-  "imp.drive.switch": "Користи други Google налог"
+  "imp.drive.switch": "Користи други Google налог",
+  "ed.color": "Боја и позадина",
+  "ed.colorT": "Боја белешке",
+  "ed.bgT": "Фотографија за позадину",
+  "ed.bgPick": "Изабери фотографију",
+  "ed.bgDel": "Уклони фотографију",
+  "ed.ok": "Готово",
+  "col.none": "Без боје",
+  "col.lemon": "Лимун",
+  "col.peach": "Бресква",
+  "col.pink": "Розе",
+  "col.lavender": "Лаванда",
+  "col.sky": "Небо",
+  "col.mint": "Нана",
+  "col.sand": "Песак",
+  "col.gray": "Сива"
 }

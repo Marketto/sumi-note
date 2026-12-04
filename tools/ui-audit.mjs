@@ -38,7 +38,7 @@ const layout = () => {
   if (document.documentElement.scrollWidth > W + 1) out.push(`scorrimento orizzontale (${document.documentElement.scrollWidth}px > ${W}px)`);
   const ctl = [...document.querySelectorAll("button, a[href], input:not([type=hidden]), select, textarea, [role=button]")]
     .filter(el => { const r = el.getBoundingClientRect(), cs = getComputedStyle(el); return r.width && r.height && cs.visibility !== "hidden" && !el.closest(".skip,[hidden]"); });
-  const top = document.querySelector("dialog[open], .tour");
+  const top = [...document.querySelectorAll("dialog[open], .tour")].pop(); // la finestra aperta più in alto (anche annidata)
   const scope = top ? ctl.filter(el => top.contains(el)) : ctl;
   for (const el of scope) {
     const r = el.getBoundingClientRect();
@@ -96,6 +96,10 @@ for (const run of RUNS) {
   await page.click("#firstNote"); await page.waitForTimeout(200);
   await page.fill("#noteTitle", "Nota di prova con un titolo abbastanza lungo da andare a capo"); await page.click("#noteBody"); await page.keyboard.type("Prima riga"); await page.keyboard.press("Enter"); await page.click('[data-tool="check"]'); await page.keyboard.type("da fare");
   await audit(page, `nuova nota ${theme}@${w}`);
+  await page.click('[data-tool="color"]'); await page.waitForTimeout(150);
+  await audit(page, `colore ${theme}@${w}`);
+  await page.click('.swatch[data-color="lavender"]'); await page.click("#edSheetOk"); await page.waitForTimeout(150);
+  await audit(page, `nota colorata ${theme}@${w}`);
   await page.click("#edBack"); await page.waitForTimeout(300);
   await audit(page, `principale ${theme}@${w}`);
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/principale-${theme}-${w}.png`, fullPage: true });

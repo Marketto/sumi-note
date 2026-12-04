@@ -9,6 +9,9 @@
   --radius: 24px; --radius-s: 14px; --tap: 44px; --border: 2px;
   --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
   --max: 720px;
+  /* Colori delle note (P1 «Pastello Sumi», 2026-12-04) */
+  --n-lemon: #fff3a8; --n-peach: #ffd8c2; --n-pink: #ffd6e5; --n-lavender: #e6dcff; --n-sky: #d6ebff; --n-mint: #d4f3e3; --n-sand: #efe6d8; --n-gray: #e4e6ee;
+  --n-veil: rgb(255 253 240 / .82);
   color-scheme: light;
 }
 :root[data-theme="dark"] {
@@ -16,6 +19,8 @@
   --accent: #ffe36e; --accent-ink: #1f2547; --soft: #2c3570; --soft-ink: #dcebff;
   --ok: #7ad3a0; --warn: #f3c46b; --danger: #ff9b8f; --focus: #ffe36e;
   --shadow: 0 6px 18px rgb(0 0 0 / .35); --veil: rgb(0 0 0 / .65);
+  --n-lemon: #4f4719; --n-peach: #573626; --n-pink: #552e41; --n-lavender: #3f3766; --n-sky: #27405f; --n-mint: #244a39; --n-sand: #4a4031; --n-gray: #393d50;
+  --n-veil: rgb(22 26 51 / .84);
   color-scheme: dark;
 }
 :root[data-theme="contrast"] {
@@ -23,6 +28,9 @@
   --accent: #ffe500; --accent-ink: #000000; --soft: #000000; --soft-ink: #ffe500;
   --ok: #7dff9b; --warn: #ffe500; --danger: #ff8a80; --focus: #ffe500;
   --shadow: none; --veil: rgb(0 0 0 / .85); --border: 3px;
+  /* Contrasto alto: niente sfondi colorati, il colore resta come striscia a sinistra */
+  --n-lemon: #ffe500; --n-peach: #ffb37a; --n-pink: #ff8ac4; --n-lavender: #c7a8ff; --n-sky: #7cc4ff; --n-mint: #7dff9b; --n-sand: #e0c99a; --n-gray: #c0c0c0;
+  --n-veil: rgb(0 0 0 / .88);
   color-scheme: dark;
 }
 /* Daltonici: palette Okabe-Ito, distinguibile con deuteranopia, protanopia e tritanopia. */
@@ -116,16 +124,16 @@ main:focus { outline: none; }
 .guide-prog { margin: 0 0 var(--s3); font-weight: 600; }
 .src small:empty { display: none; }
 /* Elenco delle note */
-.notes { list-style: none; padding: 0; margin: var(--s3) 0 0; display: grid; gap: var(--s2); }
+.notes { list-style: none; padding: 0; margin: var(--s3) 0 0; display: grid; gap: var(--s2); grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); }
 .notes li { position: relative; border-radius: var(--radius-s); overflow: hidden; }
 .notes li.swiping { background: var(--danger); }
 .notes li.swiping::after { content: attr(data-del); position: absolute; inset: 0 var(--s4) 0 auto; display: flex; align-items: center; color: var(--bg); font-weight: 700; z-index: 0; }
-.note-open { position: relative; z-index: 1; display: grid; gap: 2px; width: 100%; min-height: var(--tap); padding: var(--s3) var(--s4); text-align: start; font: inherit; color: inherit; cursor: pointer;
+.note-open { position: relative; z-index: 1; display: grid; align-content: start; gap: 2px; width: 100%; height: 100%; min-height: 84px; padding: var(--s3) var(--s4); text-align: start; font: inherit; color: inherit; cursor: pointer;
   border-radius: var(--radius-s); background: var(--bg); border: 1px solid var(--line); overflow-wrap: anywhere; touch-action: pan-y; transition: transform .2s ease; }
 .note-open:hover { border-color: var(--accent); }
 .note-open:focus-visible { outline-offset: -3px; }
 @media (prefers-reduced-motion: reduce) { .note-open { transition: none; } }
-.notes .meta { font-size: .875rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.notes .meta { font-size: .875rem; color: var(--muted); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; }
 .notes .pin { color: var(--accent); }
 /* Anteprima dell'importazione (P4) */
 .groups { list-style: none; padding: 0; margin: 0; display: grid; }
@@ -252,6 +260,24 @@ dialog.full[open] { display: flex; }
 [dir="rtl"] .ed-body ul.checklist li { padding: 10px 36px 10px 0; }
 [dir="rtl"] .ed-body ul.checklist li::before { left: auto; right: 4px; }
 [dir="rtl"] .ed-body ul.checklist li[data-checked="true"]::after { left: auto; right: 13px; }
-.ed-tools { display: flex; gap: var(--s1); padding: var(--s2) var(--s3); border-top: 1px solid var(--line); background: var(--surface); overflow-x: auto; }
+.ed-tools { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s1); padding: var(--s2) var(--s2); border-top: 1px solid var(--line); background: var(--surface); }
 .tool { min-width: var(--tap); height: var(--tap); display: inline-grid; place-items: center; border: 0; border-radius: var(--radius-s); background: var(--soft); color: var(--soft-ink); font: inherit; font-size: 1.05rem; cursor: pointer; }
 .tool:hover { filter: brightness(.95); }
+
+/* Colore e foto di sfondo delle note (P1-A + P3) */
+[data-color] { --n: var(--bg); }
+[data-color="lemon"] { --n: var(--n-lemon); } [data-color="peach"] { --n: var(--n-peach); } [data-color="pink"] { --n: var(--n-pink); }
+[data-color="lavender"] { --n: var(--n-lavender); } [data-color="sky"] { --n: var(--n-sky); } [data-color="mint"] { --n: var(--n-mint); }
+[data-color="sand"] { --n: var(--n-sand); } [data-color="gray"] { --n: var(--n-gray); }
+.note-open[data-color], .ed[data-color] { background-color: var(--n); }
+.note-open[data-color=""] , .ed[data-color=""] { background-color: var(--bg); }
+.note-open.has-bg, .ed.has-bg { background-image: linear-gradient(var(--n-veil), var(--n-veil)), var(--bg-img); background-size: cover; background-position: center; }
+:root[data-theme="contrast"] .note-open[data-color], :root[data-theme="contrast"] .ed[data-color] { background-color: var(--bg); border-left: 8px solid var(--n); }
+.ed-sheet { position: fixed; inset: auto 0 0 0; margin: 0 auto; max-width: 560px; width: 100%; border-radius: var(--radius) var(--radius) 0 0; border: var(--border) solid var(--line); border-bottom: 0;
+  background: var(--surface); color: var(--ink); padding: var(--s4); box-shadow: var(--shadow); }
+.ed-sheet h3 { margin: 0 0 var(--s3); font-size: 1rem; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); gap: var(--s2); justify-items: center; margin-bottom: var(--s4); }
+.swatch { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--muted); background: var(--n, var(--bg)); cursor: pointer; display: grid; place-items: center; color: var(--ink); padding: 0; font: inherit; }
+.swatch[aria-checked="true"] { outline: 3px solid var(--focus); outline-offset: 2px; }
+.swatch[aria-checked="true"]::after { content: "✓"; font-weight: 700; }
+.ed-sheet .btns { display: flex; flex-wrap: wrap; gap: var(--s2); }

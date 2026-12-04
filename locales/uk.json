@@ -192,5 +192,20 @@
   "ed.check": "Прапорці",
   "ed.photo": "Додати фото",
   "ed.ph": "Пишіть тут…",
-  "imp.drive.switch": "Використати інший акаунт Google"
+  "imp.drive.switch": "Використати інший акаунт Google",
+  "ed.color": "Колір і тло",
+  "ed.colorT": "Колір нотатки",
+  "ed.bgT": "Фото на тлі",
+  "ed.bgPick": "Обрати фото",
+  "ed.bgDel": "Прибрати фото",
+  "ed.ok": "Готово",
+  "col.none": "Без кольору",
+  "col.lemon": "Лимон",
+  "col.peach": "Персик",
+  "col.pink": "Рожевий",
+  "col.lavender": "Лаванда",
+  "col.sky": "Небо",
+  "col.mint": "М’ята",
+  "col.sand": "Пісок",
+  "col.gray": "Сірий"
 }

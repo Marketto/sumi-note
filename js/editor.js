@@ -1,17 +1,19 @@
 // Editor delle note a tutto schermo (P4 «editor visuale» + P7 «spunta con un tocco», scelti il 2026-12-04).
 // Si scrive in modo visuale; sotto la nota resta Markdown: md-render.js per aprire, htmlToMarkdown per salvare.
-// Barra: grassetto, corsivo, titolo, elenco, caselle, foto. Le foto si riducono a 1600 px (image.js).
+// Barra: grassetto, corsivo, titolo, elenco, caselle, foto, colore e foto di sfondo (P1-A + P3). Le foto si riducono a 1600 px (image.js).
 // Si salva da solo quando si chiude (‹, Esc, tasto indietro). Nota vuota = non si salva (o si elimina se esisteva).
 import { markdownToHtml } from "./logic/md-render.js";
 import { htmlToMarkdown } from "./logic/import/html-md.js";
 import { uniqueName } from "./logic/note.js";
 import { shrinkImage } from "./image.js";
+import { COLORS, colorKey } from "./logic/colors.js";
 
 const $ = s => document.querySelector(s);
 
 export function setupEditor({ t, onClose }) {
   const dlg = $("#noteDlg"), body = $("#noteBody"), title = $("#noteTitle"), file = $("#edFile");
-  let note = null, atts = [], urls = [];
+  const ed = dlg.querySelector(".ed"), sheet = $("#edSheet"), bgFile = $("#edBgFile");
+  let note = null, atts = [], urls = [], color = "", bg = "";
 
   const urlOf = name => {
     const a = atts.find(x => x.name === name);
@@ -20,6 +22,38 @@ export function setupEditor({ t, onClose }) {
     urls.push(u);
     return u;
   };
+
+  /** Colore e foto di sfondo sull'editor (stessa resa della scheda nell'elenco). */
+  function paint() {
+    ed.dataset.color = color;
+    const u = bg && urlOf(bg);
+    ed.classList.toggle("has-bg", !!u);
+    if (u) ed.style.setProperty("--bg-img", `url("${u}")`); else ed.style.removeProperty("--bg-img");
+    $("#edBgDel").hidden = !bg;
+    for (const sw of sheet.querySelectorAll(".swatch")) sw.setAttribute("aria-checked", String(sw.dataset.color === color));
+  }
+  // Tavolozza: «nessuno» + 8 colori, come gruppo di scelte (frecce o tocco).
+  $("#edSwatches").replaceChildren(...["", ...COLORS].map(c => {
+    const b = Object.assign(document.createElement("button"), { type: "button", className: "swatch" });
+    b.dataset.color = c; b.setAttribute("role", "radio");
+    b.setAttribute("aria-label", t(`col.${c || "none"}`)); b.title = t(`col.${c || "none"}`);
+    if (!c) b.textContent = "⊘";
+    b.onclick = () => { color = c; paint(); };
+    return b;
+  }));
+  $("#edSheetOk").onclick = () => sheet.close();
+  $("#edBgPick").onclick = () => bgFile.click();
+  $("#edBgDel").onclick = () => { bg = ""; paint(); };
+  bgFile.addEventListener("change", async () => {
+    const f = bgFile.files[0]; bgFile.value = "";
+    if (!f) return;
+    try {
+      const img = await shrinkImage(f);
+      const name = uniqueName("sfondo-" + img.name, new Set(atts.map(a => a.name)));
+      atts.push({ name, mime: img.mime, bytes: img.bytes });
+      bg = name; paint();
+    } catch { /* immagine non leggibile */ }
+  });
 
   /** Le voci degli elenchi con caselle hanno data-checked (la casella è disegnata dal CSS); le altre no. */
   function normalize() {
@@ -50,6 +84,8 @@ export function setupEditor({ t, onClose }) {
     $("#noteDlgT").textContent = t(isNew ? "note.new" : "note.edit");
     title.value = n?.title || "";
     body.dataset.ph = t("ed.ph");
+    color = colorKey(n?.color); bg = n?.bg && atts.some(a => a.name === n.bg) ? n.bg : "";
+    paint();
     body.innerHTML = markdownToHtml(n?.body || "", { img: urlOf });
     normalize();
     $("#noteDel").hidden = isNew;
@@ -115,6 +151,7 @@ export function setupEditor({ t, onClose }) {
       normalize();
     },
     photo: () => file.click(),
+    color: () => sheet.showModal(),
   };
   for (const b of dlg.querySelectorAll("[data-tool]")) {
     b.addEventListener("mousedown", e => e.preventDefault()); // la selezione nel testo resta dov'era
@@ -146,8 +183,10 @@ export function setupEditor({ t, onClose }) {
     note = null;
     const md = how === "delete" ? "" : toMarkdown();
     // Allegati che non compaiono più nel testo: tolti (es. foto cancellata).
-    const used = atts.filter(a => md.includes(`att:${encodeURI(a.name)}`) || !/^image\//.test(a.mime));
-    const out = { note: n, how, title: title.value, body: md, attachments: used };
+    const used = atts.filter(a => a.name === bg || md.includes(`att:${encodeURI(a.name)}`) || !/^image\//.test(a.mime));
+    const out = { note: n, how, title: title.value, body: md, attachments: used, color, bg };
+    if (sheet.open) sheet.close();
+    ed.style.removeProperty("--bg-img"); ed.classList.remove("has-bg");
     body.innerHTML = "";
     urls.forEach(u => URL.revokeObjectURL(u)); urls = [];
     onClose(out);

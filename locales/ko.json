@@ -192,5 +192,20 @@
   "ed.check": "체크박스",
   "ed.photo": "사진 추가",
   "ed.ph": "여기에 쓰세요…",
-  "imp.drive.switch": "다른 Google 계정 사용"
+  "imp.drive.switch": "다른 Google 계정 사용",
+  "ed.color": "색상 및 배경",
+  "ed.colorT": "메모 색상",
+  "ed.bgT": "배경 사진",
+  "ed.bgPick": "사진 선택",
+  "ed.bgDel": "사진 제거",
+  "ed.ok": "완료",
+  "col.none": "색 없음",
+  "col.lemon": "레몬",
+  "col.peach": "복숭아",
+  "col.pink": "분홍",
+  "col.lavender": "라벤더",
+  "col.sky": "하늘",
+  "col.mint": "민트",
+  "col.sand": "모래",
+  "col.gray": "회색"
 }

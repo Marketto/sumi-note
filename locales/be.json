@@ -192,5 +192,20 @@
   "ed.check": "Поле для галачкі",
   "ed.photo": "Дадаць фота",
   "ed.ph": "Пішыце тут…",
-  "imp.drive.switch": "Выкарыстаць іншы акаўнт Google"
+  "imp.drive.switch": "Выкарыстаць іншы акаўнт Google",
+  "ed.color": "Колер і фон",
+  "ed.colorT": "Колер нататкі",
+  "ed.bgT": "Фонавае фота",
+  "ed.bgPick": "Выбраць фота",
+  "ed.bgDel": "Прыбраць фота",
+  "ed.ok": "Гатова",
+  "col.none": "Без колеру",
+  "col.lemon": "Лімонны",
+  "col.peach": "Персікавы",
+  "col.pink": "Ружовы",
+  "col.lavender": "Лавандавы",
+  "col.sky": "Блакітны",
+  "col.mint": "Мятны",
+  "col.sand": "Пясочны",
+  "col.gray": "Шэры"
 }

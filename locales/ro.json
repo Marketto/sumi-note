@@ -192,5 +192,20 @@
   "ed.check": "Căsuțe de bifat",
   "ed.photo": "Adaugă fotografie",
   "ed.ph": "Scrie aici…",
-  "imp.drive.switch": "Folosește alt cont Google"
+  "imp.drive.switch": "Folosește alt cont Google",
+  "ed.color": "Culoare și fundal",
+  "ed.colorT": "Culoarea notei",
+  "ed.bgT": "Fotografie de fundal",
+  "ed.bgPick": "Alege o fotografie",
+  "ed.bgDel": "Elimină fotografia",
+  "ed.ok": "Gata",
+  "col.none": "Fără culoare",
+  "col.lemon": "Lămâie",
+  "col.peach": "Piersică",
+  "col.pink": "Roz",
+  "col.lavender": "Lavandă",
+  "col.sky": "Cer",
+  "col.mint": "Mentă",
+  "col.sand": "Nisip",
+  "col.gray": "Gri"
 }

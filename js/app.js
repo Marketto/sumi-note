@@ -18,6 +18,8 @@ import { allNotes, putNotes, deleteNotes, replaceAll } from "./notes-db.js";
 import { makeNote, editNote } from "./logic/note.js";
 import { attachNoteList } from "./notes-list.js";
 import { setupEditor } from "./editor.js";
+import { colorKey } from "./logic/colors.js";
+const listUrls = []; // foto di sfondo mostrate nell'elenco (liberate a ogni ridisegno)
 import { makeBackup, readBackup } from "./logic/backup.js";
 import { setupImport } from "./import-ui.js";
 import { setupSync } from "./sync-ui.js";
@@ -35,11 +37,15 @@ function render() {
   $("#welcome").hidden = has;
   $("#notesCard").hidden = !has;
   const sorted = [...notes].sort((a, b) => (b.pinned - a.pinned) || (b.updated - a.updated));
+  listUrls.splice(0).forEach(u => URL.revokeObjectURL(u));
   $("#notes").replaceChildren(...sorted.slice(0, 200).map(n => {
     const li = document.createElement("li");
     li.dataset.del = t("note.delete");
     const open = Object.assign(document.createElement("button"), { type: "button", className: "note-open" });
     open.dataset.id = n.id;
+    open.dataset.color = colorKey(n.color);
+    const bgAtt = n.bg && n.attachments?.find(a => a.name === n.bg && a.bytes);
+    if (bgAtt) { const u = URL.createObjectURL(new Blob([bgAtt.bytes], { type: bgAtt.mime })); listUrls.push(u); open.classList.add("has-bg"); open.style.setProperty("--bg-img", `url("${u}")`); }
     const title = Object.assign(document.createElement("b"), { textContent: n.title || t("note.untitled") });
     if (n.pinned) title.prepend(Object.assign(document.createElement("span"), { className: "pin", textContent: "● " }));
     const meta = Object.assign(document.createElement("span"), { className: "meta", textContent: [n.notebook, preview(n.body)].filter(Boolean).join(" · ") });
@@ -59,17 +65,17 @@ function setupNotes() {
     await deleteNotes([id]); await reload(); sync.changed(); usage.track("delete");
     toast(t("note.deleted"), { label: t("backup.undo"), run: async () => { await putNotes([n]); await reload(); sync.changed(); } });
   };
-  const editor = setupEditor({ t, onClose: async ({ note: n, how, title, body, attachments }) => {
+  const editor = setupEditor({ t, onClose: async ({ note: n, how, title, body, attachments, color, bg }) => {
     if (how === "delete") return n && remove(n.id);
     if (n) {
-      const e = editNote(n, { title, body, attachments });
+      const e = editNote(n, { title, body, attachments, color, bg });
       if (!e) return remove(n.id);
       if (e === n) return;
       await putNotes([e]); await reload(); sync.changed(); usage.track("edit");
       return;
     }
-    if (!title.trim() && !body.trim()) return;
-    await putNotes([makeNote({ title, body, attachments, source: "sumi" })]); await reload(); sync.changed();
+    if (!title.trim() && !body.trim() && !bg) return;
+    await putNotes([makeNote({ title, body, attachments, color, bg, source: "sumi" })]); await reload(); sync.changed();
     mascot.say("added"); usage.track("add");
   } });
   $("#newNote").onclick = () => editor.open(); $("#firstNote").onclick = () => editor.open();

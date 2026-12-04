@@ -192,5 +192,20 @@
   "ed.check": "Polja za obkljukanje",
   "ed.photo": "Dodaj fotografijo",
   "ed.ph": "Piši tukaj…",
-  "imp.drive.switch": "Uporabi drug račun Google"
+  "imp.drive.switch": "Uporabi drug račun Google",
+  "ed.color": "Barva in ozadje",
+  "ed.colorT": "Barva zapiska",
+  "ed.bgT": "Fotografija za ozadje",
+  "ed.bgPick": "Izberi fotografijo",
+  "ed.bgDel": "Odstrani fotografijo",
+  "ed.ok": "Končano",
+  "col.none": "Brez barve",
+  "col.lemon": "Limona",
+  "col.peach": "Breskev",
+  "col.pink": "Roza",
+  "col.lavender": "Sivka",
+  "col.sky": "Nebo",
+  "col.mint": "Meta",
+  "col.sand": "Pesek",
+  "col.gray": "Siva"
 }

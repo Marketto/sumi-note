@@ -192,5 +192,20 @@
   "ed.check": "Caselles per marcar",
   "ed.photo": "Afegeix una foto",
   "ed.ph": "Escriu aquí…",
-  "imp.drive.switch": "Fes servir un altre compte de Google"
+  "imp.drive.switch": "Fes servir un altre compte de Google",
+  "ed.color": "Color i fons",
+  "ed.colorT": "Color de la nota",
+  "ed.bgT": "Foto de fons",
+  "ed.bgPick": "Tria una foto",
+  "ed.bgDel": "Treu la foto",
+  "ed.ok": "Fet",
+  "col.none": "Sense color",
+  "col.lemon": "Llimona",
+  "col.peach": "Préssec",
+  "col.pink": "Rosa",
+  "col.lavender": "Lavanda",
+  "col.sky": "Cel",
+  "col.mint": "Menta",
+  "col.sand": "Sorra",
+  "col.gray": "Gris"
 }

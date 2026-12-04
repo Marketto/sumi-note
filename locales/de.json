@@ -192,5 +192,20 @@
   "ed.check": "Kästchen zum Abhaken",
   "ed.photo": "Foto hinzufügen",
   "ed.ph": "Hier schreiben…",
-  "imp.drive.switch": "Anderes Google-Konto verwenden"
+  "imp.drive.switch": "Anderes Google-Konto verwenden",
+  "ed.color": "Farbe und Hintergrund",
+  "ed.colorT": "Farbe der Notiz",
+  "ed.bgT": "Hintergrundfoto",
+  "ed.bgPick": "Foto wählen",
+  "ed.bgDel": "Foto entfernen",
+  "ed.ok": "Fertig",
+  "col.none": "Keine Farbe",
+  "col.lemon": "Zitrone",
+  "col.peach": "Pfirsich",
+  "col.pink": "Rosa",
+  "col.lavender": "Lavendel",
+  "col.sky": "Himmel",
+  "col.mint": "Minze",
+  "col.sand": "Sand",
+  "col.gray": "Grau"
 }

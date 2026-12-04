@@ -192,5 +192,20 @@
   "ed.check": "Boscaí tic",
   "ed.photo": "Cuir grianghraf leis",
   "ed.ph": "Scríobh anseo…",
-  "imp.drive.switch": "Úsáid cuntas Google eile"
+  "imp.drive.switch": "Úsáid cuntas Google eile",
+  "ed.color": "Dath agus cúlra",
+  "ed.colorT": "Dath na nótaí",
+  "ed.bgT": "Grianghraf cúlra",
+  "ed.bgPick": "Roghnaigh grianghraf",
+  "ed.bgDel": "Bain an grianghraf",
+  "ed.ok": "Déanta",
+  "col.none": "Gan dath",
+  "col.lemon": "Líomóid",
+  "col.peach": "Piorra",
+  "col.pink": "Bándearg",
+  "col.lavender": "Labhandar",
+  "col.sky": "Spéir",
+  "col.mint": "Mionta",
+  "col.sand": "Gaineamh",
+  "col.gray": "Liath"
 }

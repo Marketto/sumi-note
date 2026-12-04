@@ -192,5 +192,20 @@
   "ed.check": "Atzīmējamas rūtiņas",
   "ed.photo": "Pievienot foto",
   "ed.ph": "Raksti šeit…",
-  "imp.drive.switch": "Izmantot citu Google kontu"
+  "imp.drive.switch": "Izmantot citu Google kontu",
+  "ed.color": "Krāsa un fons",
+  "ed.colorT": "Piezīmes krāsa",
+  "ed.bgT": "Fona foto",
+  "ed.bgPick": "Izvēlēties foto",
+  "ed.bgDel": "Noņemt foto",
+  "ed.ok": "Gatavs",
+  "col.none": "Bez krāsas",
+  "col.lemon": "Citrons",
+  "col.peach": "Persiks",
+  "col.pink": "Rozā",
+  "col.lavender": "Lavanda",
+  "col.sky": "Debesszils",
+  "col.mint": "Piparmētra",
+  "col.sand": "Smilšu",
+  "col.gray": "Pelēks"
 }

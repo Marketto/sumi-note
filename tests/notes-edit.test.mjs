@@ -21,3 +21,20 @@ test("scorrimento: orizzontale elimina oltre il 35%, verticale scorre la pagina"
   assert.equal(isDelete(-90, 300), false);
   assert.equal(isDelete(-110, 300), true);
 });
+
+import { colorKey, COLORS } from "../js/logic/colors.js";
+test("colori: tavolozza e colori di Keep", () => {
+  assert.equal(COLORS.length, 8);
+  assert.equal(colorKey("lemon"), "lemon");
+  assert.equal(colorKey("YELLOW"), "lemon");
+  assert.equal(colorKey("cerulean"), "sky");
+  assert.equal(colorKey("DEFAULT"), "");
+  assert.equal(colorKey("#ff0000"), "");
+});
+
+test("editNote: colore e sfondo contano come modifica", () => {
+  const n = makeNote({ title: "A", body: "x", updated: 1 });
+  assert.equal(editNote(n, { title: "A", body: "x", color: "sky" }, 5).color, "sky");
+  assert.equal(editNote(n, { title: "A", body: "x", bg: "mare.jpg" }, 5).bg, "mare.jpg");
+  assert.notEqual(editNote(n, { title: "", body: "", bg: "mare.jpg" }, 5), null, "solo foto di sfondo: la nota resta");
+});

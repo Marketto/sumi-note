@@ -192,5 +192,20 @@
   "ed.check": "Kontrollkäschten",
   "ed.photo": "Foto derbäisetzen",
   "ed.ph": "Schreif hei…",
-  "imp.drive.switch": "En anere Google-Kont benotzen"
+  "imp.drive.switch": "En anere Google-Kont benotzen",
+  "ed.color": "Faarf an Hannergrond",
+  "ed.colorT": "Faarf vun der Notiz",
+  "ed.bgT": "Hannergrondfoto",
+  "ed.bgPick": "Foto auswielen",
+  "ed.bgDel": "Foto ewechhuelen",
+  "ed.ok": "Fäerdeg",
+  "col.none": "Keng Faarf",
+  "col.lemon": "Zitroun",
+  "col.peach": "Piisch",
+  "col.pink": "Rosa",
+  "col.lavender": "Lavendel",
+  "col.sky": "Himmel",
+  "col.mint": "Minz",
+  "col.sand": "Sand",
+  "col.gray": "Gro"
 }

@@ -192,5 +192,20 @@
   "ed.check": "Квадратчета за отметка",
   "ed.photo": "Добави снимка",
   "ed.ph": "Пишете тук…",
-  "imp.drive.switch": "Използвай друг акаунт в Google"
+  "imp.drive.switch": "Използвай друг акаунт в Google",
+  "ed.color": "Цвят и фон",
+  "ed.colorT": "Цвят на бележката",
+  "ed.bgT": "Снимка за фон",
+  "ed.bgPick": "Избери снимка",
+  "ed.bgDel": "Махни снимката",
+  "ed.ok": "Готово",
+  "col.none": "Без цвят",
+  "col.lemon": "Лимонен",
+  "col.peach": "Праскова",
+  "col.pink": "Розов",
+  "col.lavender": "Лавандула",
+  "col.sky": "Небесен",
+  "col.mint": "Мента",
+  "col.sand": "Пясъчен",
+  "col.gray": "Сив"
 }

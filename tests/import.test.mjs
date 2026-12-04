@@ -88,7 +88,7 @@ test("Keep: lista, etichette, colore, fissata, allegato; cestino saltato", () =>
   assert.equal(n.title, "uova");
   assert.match(n.body, /^- \[x\] uova\n- \[ \] farina\n\n!\[foto\.jpg\]\(att:foto\.jpg\)$/);
   assert.deepEqual(n.tags, ["Casa"]);
-  assert.equal(n.color, "yellow"); assert.equal(n.pinned, true);
+  assert.equal(n.color, "lemon"); assert.equal(n.pinned, true);
   assert.equal(n.created, 1700000000000); assert.equal(n.notebook, "Google Keep");
   assert.equal(parseKeepNote({ textContent: "x", isTrashed: true }), null);
 });

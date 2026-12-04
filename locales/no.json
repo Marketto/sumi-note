@@ -192,5 +192,20 @@
   "ed.check": "Avkrysningsbokser",
   "ed.photo": "Legg til bilde",
   "ed.ph": "Skriv her…",
-  "imp.drive.switch": "Bruk en annen Google-konto"
+  "imp.drive.switch": "Bruk en annen Google-konto",
+  "ed.color": "Farge og bakgrunn",
+  "ed.colorT": "Notatfarge",
+  "ed.bgT": "Bakgrunnsbilde",
+  "ed.bgPick": "Velg et bilde",
+  "ed.bgDel": "Fjern bildet",
+  "ed.ok": "Ferdig",
+  "col.none": "Ingen farge",
+  "col.lemon": "Sitron",
+  "col.peach": "Fersken",
+  "col.pink": "Rosa",
+  "col.lavender": "Lavendel",
+  "col.sky": "Himmel",
+  "col.mint": "Mynte",
+  "col.sand": "Sand",
+  "col.gray": "Grå"
 }

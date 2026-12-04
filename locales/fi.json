@@ -192,5 +192,20 @@
   "ed.check": "Valintaruudut",
   "ed.photo": "Lisää kuva",
   "ed.ph": "Kirjoita tähän…",
-  "imp.drive.switch": "Käytä toista Google-tiliä"
+  "imp.drive.switch": "Käytä toista Google-tiliä",
+  "ed.color": "Väri ja tausta",
+  "ed.colorT": "Muistiinpanon väri",
+  "ed.bgT": "Taustakuva",
+  "ed.bgPick": "Valitse kuva",
+  "ed.bgDel": "Poista kuva",
+  "ed.ok": "Valmis",
+  "col.none": "Ei väriä",
+  "col.lemon": "Sitruuna",
+  "col.peach": "Persikka",
+  "col.pink": "Vaaleanpunainen",
+  "col.lavender": "Laventeli",
+  "col.sky": "Taivas",
+  "col.mint": "Minttu",
+  "col.sand": "Hiekka",
+  "col.gray": "Harmaa"
 }

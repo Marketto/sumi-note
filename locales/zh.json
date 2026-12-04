@@ -192,5 +192,20 @@
   "ed.check": "待办勾选框",
   "ed.photo": "添加照片",
   "ed.ph": "在这里写…",
-  "imp.drive.switch": "使用其他 Google 账号"
+  "imp.drive.switch": "使用其他 Google 账号",
+  "ed.color": "颜色和背景",
+  "ed.colorT": "便签颜色",
+  "ed.bgT": "背景照片",
+  "ed.bgPick": "选择照片",
+  "ed.bgDel": "移除照片",
+  "ed.ok": "完成",
+  "col.none": "无颜色",
+  "col.lemon": "柠檬",
+  "col.peach": "桃子",
+  "col.pink": "粉色",
+  "col.lavender": "薰衣草",
+  "col.sky": "天空",
+  "col.mint": "薄荷",
+  "col.sand": "沙色",
+  "col.gray": "灰色"
 }

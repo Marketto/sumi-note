@@ -192,5 +192,20 @@
   "ed.check": "Märkeruudud",
   "ed.photo": "Lisa foto",
   "ed.ph": "Kirjuta siia…",
-  "imp.drive.switch": "Kasuta teist Google’i kontot"
+  "imp.drive.switch": "Kasuta teist Google’i kontot",
+  "ed.color": "Värv ja taust",
+  "ed.colorT": "Märkme värv",
+  "ed.bgT": "Taustafoto",
+  "ed.bgPick": "Vali foto",
+  "ed.bgDel": "Eemalda foto",
+  "ed.ok": "Valmis",
+  "col.none": "Värvita",
+  "col.lemon": "Sidrun",
+  "col.peach": "Virsik",
+  "col.pink": "Roosa",
+  "col.lavender": "Lavendel",
+  "col.sky": "Taevas",
+  "col.mint": "Münt",
+  "col.sand": "Liiv",
+  "col.gray": "Hall"
 }

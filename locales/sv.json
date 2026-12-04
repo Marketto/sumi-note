@@ -192,5 +192,20 @@
   "ed.check": "Kryssrutor",
   "ed.photo": "Lägg till foto",
   "ed.ph": "Skriv här…",
-  "imp.drive.switch": "Använd ett annat Google-konto"
+  "imp.drive.switch": "Använd ett annat Google-konto",
+  "ed.color": "Färg och bakgrund",
+  "ed.colorT": "Anteckningens färg",
+  "ed.bgT": "Bakgrundsfoto",
+  "ed.bgPick": "Välj ett foto",
+  "ed.bgDel": "Ta bort fotot",
+  "ed.ok": "Klart",
+  "col.none": "Ingen färg",
+  "col.lemon": "Citron",
+  "col.peach": "Persika",
+  "col.pink": "Rosa",
+  "col.lavender": "Lavendel",
+  "col.sky": "Himmel",
+  "col.mint": "Mint",
+  "col.sand": "Sand",
+  "col.gray": "Grå"
 }

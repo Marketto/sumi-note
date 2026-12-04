@@ -1,5 +1,6 @@
 // Google Keep: archivio di Google Takeout (Takeout/Keep/*.json + allegati) o singoli .json.
 // Titolo, testo o lista con spunte, etichette, colore, fissata, archiviata, date, allegati. Le note nel cestino si saltano. Logica pura.
+import { colorKey } from "../colors.js";
 import { makeNote, uniqueName, attLink, mimeOf, titleFrom } from "../note.js";
 
 const base = p => String(p).split("/").pop();
@@ -20,7 +21,7 @@ export function parseKeepNote(j, files = new Map(), now = Date.now()) {
   }
   if (attachments.length) body += (body ? "\n\n" : "") + attachments.map(attLink).join("\n");
   for (const a of j.annotations || []) if (a.url) body += `\n\n[${a.title || a.url}](${a.url})`;
-  const color = j.color && j.color !== "DEFAULT" ? j.color.toLowerCase() : "";
+  const color = colorKey(j.color);
   return makeNote({
     title: String(j.title ?? "").trim() || titleFrom(body, "Nota"), body, notebook: "Google Keep",
     tags: (j.labels || []).map(l => l.name), color, pinned: j.isPinned, archived: j.isArchived,

@@ -15,7 +15,7 @@
 - [x] Editor visuale con caselle e foto (P4 + P7, 0.3.0).
 - [ ] Editor: menu «Modifica come Markdown / HTML» e diagrammi mermaid (P4, seconda parte).
 - [ ] Taccuini ed etichette (proposte P1–P3 in attesa di scelta), ricerca, cestino.
-- [ ] Colore e sfondo delle note (proposte 2026-12-04-colori in attesa di scelta).
+- [x] Colore e foto di sfondo delle note (P1-A + P3, 0.3.1).
 - [ ] Export in .md/.zip (R-DATI-05). Importazioni grandi in un Worker (R17).
 - [ ] OneDrive: registrazione rimandata (serve un account Azure gratuito, vedi docs/CLOUD.md). Nell'app resta spento finché manca `ONEDRIVE_CLIENT_ID`.
 - [x] Sincronizzazione con Dropbox e Google Drive (P1 + P5 + P8): `js/sync/`, logica in `js/logic/sync/`, test con cloud finto. Da provare sui servizi veri dopo la prima pubblicazione.

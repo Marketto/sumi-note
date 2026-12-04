@@ -192,5 +192,20 @@
   "ed.check": "Kvadratići za označavanje",
   "ed.photo": "Dodaj fotografiju",
   "ed.ph": "Piši ovdje…",
-  "imp.drive.switch": "Koristi drugi Google račun"
+  "imp.drive.switch": "Koristi drugi Google račun",
+  "ed.color": "Boja i pozadina",
+  "ed.colorT": "Boja bilješke",
+  "ed.bgT": "Pozadinska fotografija",
+  "ed.bgPick": "Odaberi fotografiju",
+  "ed.bgDel": "Ukloni fotografiju",
+  "ed.ok": "Gotovo",
+  "col.none": "Bez boje",
+  "col.lemon": "Limun",
+  "col.peach": "Breskva",
+  "col.pink": "Roza",
+  "col.lavender": "Lavanda",
+  "col.sky": "Nebo",
+  "col.mint": "Menta",
+  "col.sand": "Pijesak",
+  "col.gray": "Siva"
 }

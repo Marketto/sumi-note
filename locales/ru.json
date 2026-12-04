@@ -192,5 +192,20 @@
   "ed.check": "Флажки",
   "ed.photo": "Добавить фото",
   "ed.ph": "Пишите здесь…",
-  "imp.drive.switch": "Использовать другой аккаунт Google"
+  "imp.drive.switch": "Использовать другой аккаунт Google",
+  "ed.color": "Цвет и фон",
+  "ed.colorT": "Цвет заметки",
+  "ed.bgT": "Фото на фоне",
+  "ed.bgPick": "Выбрать фото",
+  "ed.bgDel": "Убрать фото",
+  "ed.ok": "Готово",
+  "col.none": "Без цвета",
+  "col.lemon": "Лимон",
+  "col.peach": "Персик",
+  "col.pink": "Розовый",
+  "col.lavender": "Лаванда",
+  "col.sky": "Небо",
+  "col.mint": "Мята",
+  "col.sand": "Песок",
+  "col.gray": "Серый"
 }

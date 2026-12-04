@@ -192,5 +192,20 @@
   "ed.check": "Caixas de verificación",
   "ed.photo": "Engadir foto",
   "ed.ph": "Escribe aquí…",
-  "imp.drive.switch": "Usar outra conta de Google"
+  "imp.drive.switch": "Usar outra conta de Google",
+  "ed.color": "Cor e fondo",
+  "ed.colorT": "Cor da nota",
+  "ed.bgT": "Foto de fondo",
+  "ed.bgPick": "Escoller unha foto",
+  "ed.bgDel": "Quitar a foto",
+  "ed.ok": "Feito",
+  "col.none": "Sen cor",
+  "col.lemon": "Limón",
+  "col.peach": "Pexego",
+  "col.pink": "Rosa",
+  "col.lavender": "Lavanda",
+  "col.sky": "Ceo",
+  "col.mint": "Menta",
+  "col.sand": "Area",
+  "col.gray": "Gris"
 }
