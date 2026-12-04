@@ -135,8 +135,9 @@
   "mascot.ev.syncOn": "Verbunden! Deine Notizen reisen jetzt mit dir.|Fertig! Ich halte deine Notizen überall gleich.|Hurra, eine sichere Kopie in deiner Cloud!",
   "imp.fromPhone": "Datei vom Handy auswählen",
   "imp.pickFile": "Datei auswählen",
-  "imp.en.step1": "Melde dich bei deinem Evernote-Konto an und erlaube Sumi, deine Notizen zu lesen: Ich hole sie mit Notizbüchern, Tags und Anhängen hierher. Das funktioniert mit Evernote-Tarifen, die den Zugriff für Apps (MCP) enthalten.",
   "imp.en.connect": "Evernote verbinden",
+  "imp.en.connectPaid": "Evernote verbinden (Bezahlpläne)",
+  "imp.en.planAuto": "Die direkte Verbindung mit Evernote funktioniert nur mit Bezahlplänen. Mit dem kostenlosen Plan nimm die .enex-Datei unten.",
   "imp.en.connected": "✓ verbunden",
   "imp.en.connectedLast": "✓ verbunden · letzter Import {date}",
   "imp.en.again": "Neues importieren",
@@ -169,7 +170,6 @@
   "imp.kd.note": "Schneller Weg: Titel, Texte und Listen kommen mit; Labels, Farben und Datumsangaben bleiben in Keep.",
   "imp.kd.share": "Auf Android kannst du auch eine Notiz aus Keep senden: Teilen → Sumi Note (mit installierter Sumi).",
   "imp.shared": "Notiz aus einer anderen App hinzugefügt.",
-  "imp.en.plan": "Dein Evernote-Tarif erlaubt keinen Zugriff für Apps: Exportiere eine .enex-Datei und wähle sie hier aus.",
   "imp.en.diag": "Technische Details kopieren (ohne den Text deiner Notizen)",
   "imp.en.copied": "Details kopiert."
 }

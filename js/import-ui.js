@@ -46,32 +46,29 @@ export function setupImport({ existing, save, say, track = () => {} }) {
         const last = evernote.lastImport();
         state = last ? t("imp.en.connectedLast", { date: day(last) }) : t("imp.en.connected");
         acts.push(btn(t("imp.en.again"), () => importEvernote()), btn(t("imp.en.disconnect"), () => { evernote.disconnect(); toast(t("imp.en.disconnected")); paintStates(); guide.close(); }, true));
-      } else if (evernote.available()) {
-        steps.push(t("imp.en.step1"));
-        acts.push(btn(t("imp.en.connect"), async () => { try { await evernote.connect(); } catch { toast(t("imp.en.fail")); showDiag(); } }));
       } else {
+        // Strada principale: il file .enex (Evernote gratuito). Il collegamento diretto (MCP) è solo per i piani a pagamento.
         steps.push(t("imp.enx.step1"), t("imp.enx.step2"));
         acts.push(btn(t("imp.pickFile"), () => { guide.close(); pickFiles("evernote"); }));
+        if (evernote.available()) {
+          if (evernote.planBlocked()) state = t("imp.en.planAuto");
+          acts.push(btn(t("imp.en.connectPaid"), async () => { try { await evernote.connect(); } catch { toast(t("imp.en.fail")); showDiag(); } }, true));
+        }
         alt = "";
       }
     } else if (svc === "keep") {
       title = "Google Keep";
       if (drivePickerReady()) {
         steps.push(t("imp.kd.step1"), t("imp.kd.step2"), t("imp.kd.step3"));
-        acts.push(btn(t("imp.keep.fromDrive"), async () => {
-          try { const d = await pickKeepDocFromDrive(lang()); if (d) { guide.close(); await analyseNotes(parseKeepDoc(d.html, d.name)); } }
-          catch { toast(t("imp.keep.driveFail")); }
-        }), btn(t("imp.kd.full"), () => openGuide("keep-takeout"), true));
+        acts.push(btn(t("imp.keep.fromDrive"), () => fromDrive("keep", pickKeepDocFromDrive, d => analyseNotes(parseKeepDoc(d.html, d.name)))),
+          btn(t("imp.kd.full"), () => openGuide("keep-takeout"), true));
         state = t("imp.kd.note");
       } else svc = "keep-takeout";
     }
     if (svc === "keep-takeout") {
       title = "Google Keep · Takeout";
       steps.push(el("li", {}, t("imp.keep.step1"), el("br"), link(t("imp.keep.openTakeout"), TAKEOUT_KEEP)), t(drivePickerReady() ? "imp.keep.step2" : "imp.keep.step2x"), t("imp.keep.step3"));
-      if (drivePickerReady()) acts.push(btn(t("imp.keep.fromDrive"), async () => {
-        try { const f = await pickTakeoutFromDrive(lang()); if (f) { guide.close(); await analyse([f]); } }
-        catch { toast(t("imp.keep.driveFail")); }
-      }));
+      if (drivePickerReady()) acts.push(btn(t("imp.keep.fromDrive"), () => fromDrive("keep-takeout", pickTakeoutFromDrive, f => analyse([f]))));
       else { acts.push(btn(t("imp.pickFile"), () => { guide.close(); pickFiles("keep"); })); alt = ""; }
       alt = drivePickerReady() ? "keep" : "";
     } else if (svc === "apple") {
@@ -93,6 +90,14 @@ export function setupImport({ existing, save, say, track = () => {} }) {
     if (autoStart) importEvernote();
   }
 
+  // Il selettore di Google non può stare sopra un <dialog> aperto: chiudo la guida e la riapro se si annulla o non va.
+  async function fromDrive(svc, pick, use) {
+    guide.close();
+    try { const d = await pick(lang()); if (d) return await use(d); }
+    catch { toast(t("imp.keep.driveFail")); }
+    openGuide(svc);
+  }
+
   // ---- Evernote collegato (P3) ----
   let busy = false;
   async function importEvernote() {
@@ -110,7 +115,7 @@ export function setupImport({ existing, save, say, track = () => {} }) {
     } catch (e) {
       prog.textContent = "";
       if (e.message === "evernote-auth") { evernote.disconnect(); paintStates(); toast(t("imp.en.expired")); }
-      else if (e.message === "evernote-plan") toast(t("imp.en.plan"));
+      else if (e.message === "evernote-plan") { evernote.markBlocked(); paintStates(); toast(t("imp.en.planAuto")); openGuide("evernote"); }
       else toast(t("imp.en.fail"));
       showDiag();
       say("importFail", "think");
@@ -121,11 +126,15 @@ export function setupImport({ existing, save, say, track = () => {} }) {
   }
 
   // Ritorno da Evernote dopo «Collega Evernote»: si parte subito con l'import.
-  evernote.finish().then(back => {
+  // Se si torna senza risposta (piano gratuito: Evernote si ferma su «MCP è a pagamento») si passa da solo al file .enex.
+  const backFromEvernote = back => {
     if (back === true) { say("syncOn", "wow"); openGuide("evernote", { autoStart: true }); }
     else if (back === false) { toast(t("imp.en.fail")); openGuide("evernote"); showDiag(); }
+    else if (back === "blocked") { toast(t("imp.en.planAuto")); openGuide("evernote"); }
     paintStates();
-  });
+  };
+  evernote.finish().then(backFromEvernote);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") evernote.finish().then(back => back && backFromEvernote(back)); });
   paintStates();
 
   // Dettagli tecnici (senza testo delle note) da copiare e mandare allo sviluppatore se Evernote risponde in modo inatteso.

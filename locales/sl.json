@@ -135,8 +135,9 @@
   "mascot.ev.syncOn": "Povezano! Tvoji zapiski zdaj potujejo s tabo.|Končano! Tvoje zapiske bom povsod ohranila enake.|Juhu, varna kopija v tvojem oblaku!",
   "imp.fromPhone": "izberite datoteko iz telefona",
   "imp.pickFile": "Izberite datoteko",
-  "imp.en.step1": "Prijavite se v svoj račun Evernote in dovolite, da Sumi prebere vaše zapiske: prinesem jih sem z zvezki, oznakami in prilogami. Deluje z načrti Evernote, ki vključujejo dostop za aplikacije (MCP).",
   "imp.en.connect": "Poveži Evernote",
+  "imp.en.connectPaid": "Poveži Evernote (plačljivi paketi)",
+  "imp.en.planAuto": "Neposredna povezava z Evernotom deluje le s plačljivimi paketi. Z brezplačnim paketom uporabi datoteko .enex spodaj.",
   "imp.en.connected": "✓ povezano",
   "imp.en.connectedLast": "✓ povezano · zadnji uvoz {date}",
   "imp.en.again": "Uvozi novo",
@@ -169,7 +170,6 @@
   "imp.kd.note": "Hitri način: preneseni so naslovi, besedila in seznami; oznake, barve in datumi ostanejo v Keep.",
   "imp.kd.share": "V Androidu lahko zapisek pošljete tudi iz Keep: Pošlji → Sumi Note (z nameščeno Sumi).",
   "imp.shared": "Zapisek, dodan iz druge aplikacije.",
-  "imp.en.plan": "Vaš načrt Evernote ne dovoljuje dostopa za aplikacije: izvozite datoteko .enex in jo izberite tukaj.",
   "imp.en.diag": "Kopiraj tehnične podrobnosti (brez besedila vaših zapiskov)",
   "imp.en.copied": "Podrobnosti so kopirane."
 }

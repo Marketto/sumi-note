@@ -135,8 +135,9 @@
   "mascot.ev.syncOn": "已连接！你的笔记现在随身而行。|好啦！我会让你的笔记处处一致。|太好了，云端有了一份安全的副本！",
   "imp.fromPhone": "从手机选择文件",
   "imp.pickFile": "选择文件",
-  "imp.en.step1": "登录你的 Evernote 账户，并允许 Sumi 读取你的笔记：我会把它们连同笔记本、标签和附件一起带到这里。适用于包含应用访问权限（MCP）的 Evernote 套餐。",
   "imp.en.connect": "连接 Evernote",
+  "imp.en.connectPaid": "连接 Evernote（付费方案）",
+  "imp.en.planAuto": "与 Evernote 直接连接仅适用于付费方案。免费方案请使用下方的 .enex 文件。",
   "imp.en.connected": "✓ 已连接",
   "imp.en.connectedLast": "✓ 已连接 · 上次导入 {date}",
   "imp.en.again": "导入新内容",
@@ -169,7 +170,6 @@
   "imp.kd.note": "快速方式：标题、文字和清单会过来；标签、颜色和日期仍留在 Keep。",
   "imp.kd.share": "在 Android 上，你也可以从 Keep 发送笔记：发送 → Sumi Note（需已安装 Sumi）。",
   "imp.shared": "笔记来自其他应用。",
-  "imp.en.plan": "你的 Evernote 套餐不允许应用访问：请导出 .enex 文件并在此选择。",
   "imp.en.diag": "复制技术详情（不含你的笔记文字）",
   "imp.en.copied": "详情已复制。"
 }

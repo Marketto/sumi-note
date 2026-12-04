@@ -135,8 +135,9 @@
   "mascot.ev.syncOn": "接続できたよ！ノートはこれからいっしょに旅するよ。|できた！どこでもノートを同じにしておくね。|わーい、クラウドに安全なコピーができたよ！",
   "imp.fromPhone": "スマホからファイルを選ぶ",
   "imp.pickFile": "ファイルを選ぶ",
-  "imp.en.step1": "Evernoteアカウントにログインして、Sumiにメモの読み取りを許可してください。ノートブック、タグ、添付ファイルも含めて、すべてここに持ってきます。Evernoteのプランにアプリからのアクセスが含まれている必要があります(MCP)。",
   "imp.en.connect": "Evernoteに接続",
+  "imp.en.connectPaid": "Evernote と連携（有料プラン）",
+  "imp.en.planAuto": "Evernote との直接連携は有料プランでのみ使えます。無料プランでは下の .enex ファイルを使ってください。",
   "imp.en.connected": "✓ 接続済み",
   "imp.en.connectedLast": "✓ 接続済み · 前回の取り込み {date}",
   "imp.en.again": "新しいものを取り込む",
@@ -169,7 +170,6 @@
   "imp.kd.note": "かんたんな方法:タイトル、テキスト、リストを取り込みます。ラベル、色、日付はKeepに残ります。",
   "imp.kd.share": "Androidでは、Keepからメモを送ることもできます。送信 → Sumi Note(Sumiをインストール済みの場合)。",
   "imp.shared": "ほかのアプリからメモを追加しました。",
-  "imp.en.plan": "お使いのEvernoteのプランではアプリからのアクセスができません。.enexファイルを書き出して、ここで選んでください。",
   "imp.en.diag": "技術的な詳細をコピー(メモの本文は含まれません)",
   "imp.en.copied": "詳細をコピーしました。"
 }

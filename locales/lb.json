@@ -135,8 +135,9 @@
   "mascot.ev.syncOn": "Verbonnen! Deng Notizen reese jhust mat dir.|Fäerdeg! Ech halen deng Notizen iwwerall d'selwecht.|Hurra, eng sécher Kopie an denger Cloud!",
   "imp.fromPhone": "eng Datei vum Telefon auswielen",
   "imp.pickFile": "D’Datei auswielen",
-  "imp.en.step1": "Mell dech an op dengem Evernote-Kont un an erlaub Sumi, deng Notizen ze liesen: Ech bréngen se hei hin, mat Noutizbicher, Tags an Unhäng. Et funktionéiert mat Evernote-Abonnementer, déi den App-Zougrëff (MCP) enthalen.",
   "imp.en.connect": "Evernote verbannen",
+  "imp.en.connectPaid": "Evernote verbannen (bezuelte Pläng)",
+  "imp.en.planAuto": "Déi direkt Verbindung mat Evernote funktionéiert nëmme mat bezuelte Pläng. Mam gratis Plang benotz de .enex-Fichier hei drënner.",
   "imp.en.connected": "✓ verbonnen",
   "imp.en.connectedLast": "✓ verbonnen · leschten Import {date}",
   "imp.en.again": "Neies importéieren",
@@ -169,7 +170,6 @@
   "imp.kd.note": "Séier Wee: Titelen, Texter a Lëschte kommen un; Etiketten, Faarwen an Datume bleiwen a Keep.",
   "imp.kd.share": "Op Android kanns du och eng Notiz aus Keep schécken: Deelen → Sumi Note (mat installéierter Sumi).",
   "imp.shared": "Notiz vun enger anerer App derbäigesat.",
-  "imp.en.plan": "Däin Evernote-Abonnement erlaabt keen App-Zougrëff: exportéier eng .enex-Datei a wiel se hei.",
   "imp.en.diag": "Technesch Detailer kopéieren (ouni den Text vun denge Notizen)",
   "imp.en.copied": "Detailer kopéiert."
 }

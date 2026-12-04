@@ -135,8 +135,9 @@
   "mascot.ev.syncOn": "Ceangailte! Taistealaíonn do nótaí leat anois.|Déanta! Coinneoidh mé do nótaí mar an gcéanna i ngach áit.|Hurá, cóip shlán i do scamall!",
   "imp.fromPhone": "roghnaigh comhad ó do ghuthán",
   "imp.pickFile": "Roghnaigh an comhad",
-  "imp.en.step1": "Sínigh isteach i do chuntas Evernote agus lig do Sumi do chuid nótaí a léamh: tabharfaidh mé iad go léir anseo, le leabhair nótaí, clibeanna agus ceangaltáin. Oibríonn sé le pleananna Evernote a chuimsíonn rochtain aipe (MCP).",
   "imp.en.connect": "Ceangail Evernote",
+  "imp.en.connectPaid": "Ceangail Evernote (pleananna íoctha)",
+  "imp.en.planAuto": "Ní oibríonn an ceangal díreach le Evernote ach le pleananna íoctha. Leis an bplean saor in aisce, bain úsáid as an gcomhad .enex thíos.",
   "imp.en.connected": "✓ ceangailte",
   "imp.en.connectedLast": "✓ ceangailte · iompórtáil dheireanach {date}",
   "imp.en.again": "Iompórtáil an rud nua",
@@ -169,7 +170,6 @@
   "imp.kd.note": "Bealach tapa: tagann teidil, téacs agus liostaí anall; fanann lipéid, dathanna agus dátaí i Keep.",
   "imp.kd.share": "Ar Android is féidir leat nóta a sheoladh ó Keep freisin: Seol → Sumi Note (le Sumi suiteáilte).",
   "imp.shared": "Nóta curtha leis ó aip eile.",
-  "imp.en.plan": "Ní cheadaíonn do phlean Evernote rochtain aipe: easpórtáil comhad .enex agus roghnaigh anseo é.",
   "imp.en.diag": "Cóipeáil sonraí teicniúla (gan téacs do nótaí)",
   "imp.en.copied": "Cóipeáladh na sonraí."
 }

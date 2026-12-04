@@ -135,8 +135,9 @@
   "mascot.ev.syncOn": "Pieslēgts! Tagad tavas piezīmes ceļo kopā ar tevi.|Gatavs! Turēšu tavas piezīmes vienādas visur.|Urā, droša kopija tavā mākonī!",
   "imp.fromPhone": "izvēlēties failu no tālruņa",
   "imp.pickFile": "Izvēlēties failu",
-  "imp.en.step1": "Pierakstieties savā Evernote kontā un atļaujiet Sumi lasīt jūsu piezīmes: es tās atnesīšu šeit kopā ar blociņiem, tagiem un pielikumiem. Darbojas ar Evernote plāniem, kas ietver piekļuvi lietotnēm (MCP).",
   "imp.en.connect": "Savienot Evernote",
+  "imp.en.connectPaid": "Savienot Evernote (maksas plāni)",
+  "imp.en.planAuto": "Tiešais savienojums ar Evernote darbojas tikai ar maksas plāniem. Ar bezmaksas plānu izmanto zemāk esošo .enex failu.",
   "imp.en.connected": "✓ savienots",
   "imp.en.connectedLast": "✓ savienots · pēdējais imports {date}",
   "imp.en.again": "Importēt jaunās",
@@ -169,7 +170,6 @@
   "imp.kd.note": "Ātrais veids: virsraksti, teksts un saraksti tiek pārnesti; etiķetes, krāsas un datumi paliek Keep.",
   "imp.kd.share": "Android ierīcē piezīmi no Keep var arī nosūtīt: Kopīgot → Sumi Note (ja Sumi ir instalēta).",
   "imp.shared": "Piezīme pievienota no citas lietotnes.",
-  "imp.en.plan": "Jūsu Evernote plāns neatļauj piekļuvi lietotnēm: eksportējiet .enex failu un izvēlieties to šeit.",
   "imp.en.diag": "Kopēt tehnisko informāciju (bez jūsu piezīmju teksta)",
   "imp.en.copied": "Informācija nokopēta."
 }

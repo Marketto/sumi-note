@@ -135,8 +135,9 @@
   "mascot.ev.syncOn": "Csatlakoztatva! A jegyzeteid mostantól veled utaznak.|Kész! Mindenhol ugyanolyan marad a jegyzeteid tartalma.|Hurrá, biztonságos másolat a felhődben!",
   "imp.fromPhone": "válassz fájlt a telefonodról",
   "imp.pickFile": "Fájl kiválasztása",
-  "imp.en.step1": "Jelentkezz be az Evernote-fiókodba, és engedd, hogy Sumi olvassa a jegyzeteidet: mindet áthozom ide, jegyzetfüzetekkel, címkékkel és mellékletekkel együtt. Olyan Evernote-csomagokkal működik, amelyek tartalmazzák az alkalmazás-hozzáférést (MCP).",
   "imp.en.connect": "Evernote összekapcsolása",
+  "imp.en.connectPaid": "Evernote összekapcsolása (fizetős csomagok)",
+  "imp.en.planAuto": "A közvetlen Evernote-kapcsolat csak fizetős csomagokkal működik. Ingyenes csomaggal használd a lenti .enex fájlt.",
   "imp.en.connected": "✓ összekapcsolva",
   "imp.en.connectedLast": "✓ összekapcsolva · utolsó importálás: {date}",
   "imp.en.again": "Újdonságok importálása",
@@ -169,7 +170,6 @@
   "imp.kd.note": "Gyors mód: a címek, a szöveg és a listák átjönnek; a címkék, a színek és a dátumok a Keepben maradnak.",
   "imp.kd.share": "Androidon jegyzetet a Keepből is küldhetsz: Küldés → Sumi Note (telepített Sumi esetén).",
   "imp.shared": "Jegyzet hozzáadva egy másik alkalmazásból.",
-  "imp.en.plan": "Az Evernote-csomagod nem engedélyezi az alkalmazás-hozzáférést: exportálj egy .enex fájlt, és válaszd ki itt.",
   "imp.en.diag": "Műszaki részletek másolása (a jegyzeteid szövege nélkül)",
   "imp.en.copied": "Részletek másolva."
 }

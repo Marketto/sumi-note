@@ -135,8 +135,9 @@
   "mascot.ev.syncOn": "Yhdistetty! Muistiinpanosi kulkevat nyt mukanasi.|Valmis! Pidän muistiinpanosi samoina kaikkialla.|Jee, turvallinen kopio pilvessäsi!",
   "imp.fromPhone": "valitse tiedosto puhelimesta",
   "imp.pickFile": "Valitse tiedosto",
-  "imp.en.step1": "Kirjaudu Evernote-tilillesi ja salli Sumin lukea muistiinpanosi: tuon ne kaikki tänne muistikirjoineen, tunnisteineen ja liitteineen. Se toimii Evernote-paketeilla, joihin sisältyy sovelluskäyttö (MCP).",
   "imp.en.connect": "Yhdistä Evernote",
+  "imp.en.connectPaid": "Yhdistä Evernote (maksulliset paketit)",
+  "imp.en.planAuto": "Suora yhteys Evernoteen toimii vain maksullisilla paketeilla. Ilmaisella paketilla käytä alla olevaa .enex-tiedostoa.",
   "imp.en.connected": "✓ yhdistetty",
   "imp.en.connectedLast": "✓ yhdistetty · viimeisin tuonti {date}",
   "imp.en.again": "Tuo uudet",
@@ -169,7 +170,6 @@
   "imp.kd.note": "Nopea tapa: otsikot, teksti ja listat siirtyvät; tunnisteet, värit ja päivämäärät jäävät Keepiin.",
   "imp.kd.share": "Androidilla voit myös lähettää muistiinpanon Keepistä: Lähetä → Sumi Note (kun Sumi on asennettu).",
   "imp.shared": "Muistiinpano lisätty toisesta sovelluksesta.",
-  "imp.en.plan": "Evernote-pakettisi ei salli sovelluskäyttöä: vie .enex-tiedosto ja valitse se tästä.",
   "imp.en.diag": "Kopioi tekniset tiedot (ilman muistiinpanojesi tekstiä)",
   "imp.en.copied": "Tiedot kopioitu."
 }

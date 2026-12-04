@@ -2,6 +2,10 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.2.3
+- Evernote: si parte dal file .enex, che va bene anche con il piano gratuito. «Collega Evernote» resta per i piani a pagamento; se Evernote lo ferma, Sumi se ne accorge e ti riporta al file.
+- Google Keep: il selettore di Google Drive ora si apre davanti e non più dietro la finestra di Sumi.
+
 ## 0.2.2
 - Evernote: «Collega Evernote» usa il nuovo accesso ufficiale di Evernote (per i piani che lo includono); per gli altri resta il file .enex.
 - Privacy aggiornata.

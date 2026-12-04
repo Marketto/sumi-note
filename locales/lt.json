@@ -135,8 +135,9 @@
   "mascot.ev.syncOn": "Prijungta! Dabar tavo užrašai keliauja kartu su tavimi.|Padaryta! Visur laikysiu tavo užrašus vienodus.|Valio, saugi kopija tavo debesyje!",
   "imp.fromPhone": "pasirinkti failą iš telefono",
   "imp.pickFile": "Pasirinkti failą",
-  "imp.en.step1": "Prisijunkite prie savo Evernote paskyros ir leiskite Sumi skaityti jūsų užrašus: atnešiu juos čia kartu su sąsiuviniais, žymomis ir priedais. Veikia su Evernote planais, kuriuose yra prieiga programoms (MCP).",
   "imp.en.connect": "Prijungti Evernote",
+  "imp.en.connectPaid": "Prijungti Evernote (mokami planai)",
+  "imp.en.planAuto": "Tiesioginis ryšys su Evernote veikia tik su mokamais planais. Su nemokamu planu naudok žemiau esantį .enex failą.",
   "imp.en.connected": "✓ prijungta",
   "imp.en.connectedLast": "✓ prijungta · paskutinis importas {date}",
   "imp.en.again": "Importuoti naujus",
@@ -169,7 +170,6 @@
   "imp.kd.note": "Greitas būdas: pavadinimai, tekstas ir sąrašai perkeliami; etiketės, spalvos ir datos lieka „Keep“.",
   "imp.kd.share": "„Android“ galite ir išsiųsti užrašą iš „Keep“: Bendrinti → Sumi Note (kai įdiegta Sumi).",
   "imp.shared": "Užrašas pridėtas iš kitos programos.",
-  "imp.en.plan": "Jūsų Evernote planas neleidžia prieigos programoms: eksportuokite .enex failą ir pasirinkite jį čia.",
   "imp.en.diag": "Kopijuoti technines detales (be jūsų užrašų teksto)",
   "imp.en.copied": "Detalės nukopijuotos."
 }

@@ -91,25 +91,36 @@ export const evernote = {
     }
     const { verifier, challenge } = await pkcePair(), state = randomState();
     sessionStorage.setItem("sumi.oauth", JSON.stringify({ provider: "evernote", verifier, state }));
+    save({ ...s, pending: Date.now() });
     location.assign(AUTH + "?" + new URLSearchParams({ response_type: "code", client_id: s.clientId, redirect_uri: appUrl(), code_challenge: challenge, code_challenge_method: "S256", scope: "read", state, resource: RESOURCE }));
   },
-  /** Al ritorno da Evernote (?code&state): true se collegato, false se negato o non riuscito, null se il ritorno non è di Evernote. */
+  /** Al ritorno da Evernote (?code&state): true se collegato, false se negato o non riuscito, null se il ritorno non è di Evernote.
+   *  "blocked" se si torna nell'app senza risposta (Evernote ferma il collegamento dei piani gratuiti con «MCP è a pagamento»). */
   async finish() {
     let pending = null;
     try { pending = JSON.parse(sessionStorage.getItem("sumi.oauth")); } catch {}
-    const p = new URLSearchParams(location.search);
-    if (pending?.provider !== "evernote" || !p.has("state")) return null;
+    const p = new URLSearchParams(location.search), started = load().pending || 0;
+    if (!p.has("state") || (pending && pending.provider !== "evernote")) {
+      if (!started || Date.now() - started < 3000) return null;
+      const s = load(); delete s.pending; save({ ...s, blocked: true });
+      if (pending?.provider === "evernote") sessionStorage.removeItem("sumi.oauth");
+      return Date.now() - started < 3_600_000 ? "blocked" : null;
+    }
+    if (pending?.provider !== "evernote") return null;
     sessionStorage.removeItem("sumi.oauth");
     history.replaceState(null, "", location.pathname + location.hash);
+    const s = load(); delete s.pending; save(s);
     if (p.get("state") !== pending.state || !p.has("code")) return false;
-    const s = load();
-    try { keepTokens(s, await form(TOKEN, { grant_type: "authorization_code", code: p.get("code"), redirect_uri: appUrl(), client_id: s.clientId, code_verifier: pending.verifier, resource: RESOURCE })); return true; }
+    try { keepTokens({ ...s, blocked: false }, await form(TOKEN, { grant_type: "authorization_code", code: p.get("code"), redirect_uri: appUrl(), client_id: s.clientId, code_verifier: pending.verifier, resource: RESOURCE })); return true; }
     catch (e) { diag.errors.push(`token: ${e.detail || e.message}`); return false; }
   },
+  /** true se un tentativo precedente si è fermato al piano di Evernote: allora la guida parte dal file .enex. */
+  planBlocked: () => !!load().blocked,
+  markBlocked() { const s = load(); save({ clientId: s.clientId, last: s.last, blocked: true }); },
   async disconnect() {
     const s = load();
     if (s.refresh) form(REVOKE, { token: s.refresh, token_type_hint: "refresh_token", client_id: s.clientId }).catch(() => {});
-    save({ clientId: s.clientId });
+    save({ clientId: s.clientId, last: s.last, blocked: s.blocked });
   },
   /** Scarica le note nuove o cambiate. onProgress(fatte, totali). { notes, upTo, pause, total }. */
   async fetchNew(onProgress = () => {}) {

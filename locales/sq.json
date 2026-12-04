@@ -135,8 +135,9 @@
   "mascot.ev.syncOn": "U lidh! Shënimet e tua tani udhëtojnë me ty.|U krye! Do t'i mbaj shënimet e tua njësoj kudo.|Hurra, një kopje e sigurt në resë tënde!",
   "imp.fromPhone": "zgjidh një skedar nga telefoni",
   "imp.pickFile": "Zgjidh skedarin",
-  "imp.en.step1": "Hyr në llogarinë tënde Evernote dhe lejo Sumin të lexojë shënimet e tua: do t'i sjell këtu me fletore, etiketa dhe bashkëngjitje. Funksionon me planet e Evernote që përfshijnë qasje për aplikacione (MCP).",
   "imp.en.connect": "Lidh Evernote",
+  "imp.en.connectPaid": "Lidh Evernote (planet me pagesë)",
+  "imp.en.planAuto": "Lidhja e drejtpërdrejtë me Evernote funksionon vetëm me planet me pagesë. Me planin falas, përdor skedarin .enex më poshtë.",
   "imp.en.connected": "✓ i lidhur",
   "imp.en.connectedLast": "✓ i lidhur · importi i fundit {date}",
   "imp.en.again": "Importo çfarë është e re",
@@ -169,7 +170,6 @@
   "imp.kd.note": "Mënyra e shpejtë: vijnë titujt, tekstet dhe listat; etiketat, ngjyrat dhe datat mbeten në Keep.",
   "imp.kd.share": "Në Android mund të dërgosh edhe një shënim nga Keep: Dërgo → Sumi Note (me Sumi të instaluar).",
   "imp.shared": "Shënim i shtuar nga një aplikacion tjetër.",
-  "imp.en.plan": "Plani yt i Evernote nuk lejon qasje për aplikacione: eksporto një skedar .enex dhe zgjidhe këtu.",
   "imp.en.diag": "Kopjo detajet teknike (pa tekstin e shënimeve të tua)",
   "imp.en.copied": "Detajet u kopjuan."
 }

@@ -135,8 +135,9 @@
   "mascot.ev.syncOn": "Připojeno! Tvé poznámky teď cestují s tebou.|Hotovo! Budu mít tvé poznámky všude stejné.|Hurá, bezpečná kopie ve tvém cloudu!",
   "imp.fromPhone": "vyber soubor z telefonu",
   "imp.pickFile": "Vybrat soubor",
-  "imp.en.step1": "Přihlas se ke svému účtu Evernote a povol Sumi číst tvé poznámky: přinesu je sem se sešity, štítky a přílohami. Funguje s tarify Evernote, které zahrnují přístup pro aplikace (MCP).",
   "imp.en.connect": "Připojit Evernote",
+  "imp.en.connectPaid": "Připojit Evernote (placené tarify)",
+  "imp.en.planAuto": "Přímé připojení k Evernote funguje jen s placenými tarify. S bezplatným tarifem použij soubor .enex níže.",
   "imp.en.connected": "✓ připojeno",
   "imp.en.connectedLast": "✓ připojeno · poslední import {date}",
   "imp.en.again": "Importovat novinky",
@@ -169,7 +170,6 @@
   "imp.kd.note": "Rychlý způsob: přijdou názvy, texty a seznamy; štítky, barvy a data zůstanou v Keep.",
   "imp.kd.share": "Na Androidu můžeš poznámku z Keep také poslat: Sdílet → Sumi Note (s nainstalovanou Sumi).",
   "imp.shared": "Poznámka přidána z jiné aplikace.",
-  "imp.en.plan": "Tvůj tarif Evernote nepovoluje přístup pro aplikace: exportuj soubor .enex a vyber ho tady.",
   "imp.en.diag": "Zkopírovat technické údaje (bez textu poznámek)",
   "imp.en.copied": "Údaje zkopírovány."
 }
