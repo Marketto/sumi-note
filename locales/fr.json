@@ -207,5 +207,21 @@
   "col.sky": "Ciel",
   "col.mint": "Menthe",
   "col.sand": "Sable",
-  "col.gray": "Gris"
+  "col.gray": "Gris",
+  "nav.open": "Ouvrir le menu",
+  "nav.title": "Tes notes",
+  "nav.all": "Toutes les notes",
+  "nav.notebooks": "Carnets",
+  "nav.tags": "Libellés",
+  "nav.more": "Autres",
+  "nav.pinned": "Épinglées",
+  "nav.archive": "Archives",
+  "nav.search": "Rechercher dans les notes",
+  "nav.none": "Aucune note ici.",
+  "note.notebook": "Carnet (ex. Maison / Recettes)",
+  "note.tags": "Libellés (ex. #idées #voyages)",
+  "note.pin": "Épingler en haut",
+  "note.archive": "Archiver",
+  "tour.menu.t": "Carnets et libellés",
+  "tour.menu.p": "Dans le menu ☰, tu trouves tes carnets (avec sous-dossiers), les libellés, les notes épinglées et les archives. Dans une note, choisis le carnet et les libellés sous le titre."
 }

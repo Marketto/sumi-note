@@ -7,13 +7,18 @@ import { htmlToMarkdown } from "./logic/import/html-md.js";
 import { uniqueName } from "./logic/note.js";
 import { shrinkImage } from "./image.js";
 import { COLORS, colorKey } from "./logic/colors.js";
+import { parseTags, cleanNotebook } from "./logic/organize.js";
 
 const $ = s => document.querySelector(s);
 
 export function setupEditor({ t, onClose }) {
   const dlg = $("#noteDlg"), body = $("#noteBody"), title = $("#noteTitle"), file = $("#edFile");
   const ed = dlg.querySelector(".ed"), sheet = $("#edSheet"), bgFile = $("#edBgFile");
-  let note = null, atts = [], urls = [], color = "", bg = "";
+  let note = null, atts = [], urls = [], color = "", bg = "", pinned = false, archived = false;
+  const pinBtn = $("#edPin"), archBtn = $("#edArchive"), nbIn = $("#noteNb"), tagsIn = $("#noteTags");
+  const paintFlags = () => { pinBtn.setAttribute("aria-pressed", String(pinned)); archBtn.setAttribute("aria-pressed", String(archived)); };
+  pinBtn.onclick = () => { pinned = !pinned; paintFlags(); };
+  archBtn.onclick = () => { archived = !archived; paintFlags(); };
 
   const urlOf = name => {
     const a = atts.find(x => x.name === name);
@@ -78,8 +83,14 @@ export function setupEditor({ t, onClose }) {
     return htmlToMarkdown(html);
   }
 
-  function open(n, isNew = !n) {
+  /** n: nota da aprire (null = nuova). preset: taccuino/etichetta della vista attuale per una nota nuova. notebooks: per i suggerimenti. */
+  function open(n, { preset = {}, notebooks = [] } = {}) {
+    const isNew = !n;
     note = n || null;
+    nbIn.value = n ? n.notebook || "" : preset.notebook || "";
+    tagsIn.value = (n ? n.tags || [] : preset.tags || []).map(x => "#" + x).join(" ");
+    pinned = !!n?.pinned; archived = !!n?.archived; paintFlags();
+    $("#nbList").replaceChildren(...notebooks.map(v => Object.assign(document.createElement("option"), { value: v })));
     atts = [...(n?.attachments || [])];
     $("#noteDlgT").textContent = t(isNew ? "note.new" : "note.edit");
     title.value = n?.title || "";
@@ -184,7 +195,7 @@ export function setupEditor({ t, onClose }) {
     const md = how === "delete" ? "" : toMarkdown();
     // Allegati che non compaiono più nel testo: tolti (es. foto cancellata).
     const used = atts.filter(a => a.name === bg || md.includes(`att:${encodeURI(a.name)}`) || !/^image\//.test(a.mime));
-    const out = { note: n, how, title: title.value, body: md, attachments: used, color, bg };
+    const out = { note: n, how, title: title.value, body: md, attachments: used, color, bg, pinned, archived, notebook: cleanNotebook(nbIn.value), tags: parseTags(tagsIn.value) };
     if (sheet.open) sheet.close();
     ed.style.removeProperty("--bg-img"); ed.classList.remove("has-bg");
     body.innerHTML = "";

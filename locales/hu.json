@@ -207,5 +207,21 @@
   "col.sky": "Égkék",
   "col.mint": "Menta",
   "col.sand": "Homok",
-  "col.gray": "Szürke"
+  "col.gray": "Szürke",
+  "nav.open": "Menü megnyitása",
+  "nav.title": "Jegyzeteid",
+  "nav.all": "Összes jegyzet",
+  "nav.notebooks": "Jegyzetfüzetek",
+  "nav.tags": "Címkék",
+  "nav.more": "Továbbiak",
+  "nav.pinned": "Kitűzöttek",
+  "nav.archive": "Archívum",
+  "nav.search": "Keresés a jegyzetekben",
+  "nav.none": "Itt nincs jegyzet.",
+  "note.notebook": "Jegyzetfüzet (pl. Otthon / Receptek)",
+  "note.tags": "Címkék (pl. #ötletek #utazás)",
+  "note.pin": "Kitűzés felülre",
+  "note.archive": "Archiválás",
+  "tour.menu.t": "Jegyzetfüzetek és címkék",
+  "tour.menu.p": "A ☰ menüben találod a jegyzetfüzeteket (almappákkal is), a címkéket, a kitűzött jegyzeteket és az archívumot. A jegyzetben a cím alatt választhatsz jegyzetfüzetet és címkéket."
 }

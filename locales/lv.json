@@ -207,5 +207,21 @@
   "col.sky": "Debesszils",
   "col.mint": "Piparmētra",
   "col.sand": "Smilšu",
-  "col.gray": "Pelēks"
+  "col.gray": "Pelēks",
+  "nav.open": "Atvērt izvēlni",
+  "nav.title": "Tavas piezīmes",
+  "nav.all": "Visas piezīmes",
+  "nav.notebooks": "Piezīmju grāmatas",
+  "nav.tags": "Etiķetes",
+  "nav.more": "Vairāk",
+  "nav.pinned": "Piespraustās",
+  "nav.archive": "Arhīvs",
+  "nav.search": "Meklēt piezīmēs",
+  "nav.none": "Šeit nav piezīmju.",
+  "note.notebook": "Piezīmju grāmata (piem., Mājas / Receptes)",
+  "note.tags": "Etiķetes (piem., #idejas #ceļojumi)",
+  "note.pin": "Piespraust augšā",
+  "note.archive": "Arhivēt",
+  "tour.menu.t": "Piezīmju grāmatas un etiķetes",
+  "tour.menu.p": "Izvēlnē ☰ atradīsi piezīmju grāmatas (arī ar apakšmapēm), etiķetes, piespraustās piezīmes un arhīvu. Piezīmē izvēlies piezīmju grāmatu un etiķetes zem virsraksta."
 }

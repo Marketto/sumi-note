@@ -207,5 +207,21 @@
   "col.sky": "Nebo",
   "col.mint": "Meta",
   "col.sand": "Pesek",
-  "col.gray": "Siva"
+  "col.gray": "Siva",
+  "nav.open": "Odpri meni",
+  "nav.title": "Vaše beležke",
+  "nav.all": "Vse beležke",
+  "nav.notebooks": "Zvezki",
+  "nav.tags": "Oznake",
+  "nav.more": "Več",
+  "nav.pinned": "Pripete",
+  "nav.archive": "Arhiv",
+  "nav.search": "Išči po beležkah",
+  "nav.none": "Tu ni beležk.",
+  "note.notebook": "Zvezek (npr. Dom / Recepti)",
+  "note.tags": "Oznake (npr. #ideje #potovanja)",
+  "note.pin": "Pripni na vrh",
+  "note.archive": "Arhiviraj",
+  "tour.menu.t": "Zvezki in oznake",
+  "tour.menu.p": "V meniju ☰ najdete zvezke (tudi s podmapami), oznake, pripete beležke in arhiv. V beležki pod naslovom izberite zvezek in oznake."
 }

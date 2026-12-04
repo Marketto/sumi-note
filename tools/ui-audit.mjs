@@ -101,6 +101,8 @@ for (const run of RUNS) {
   await page.click('.swatch[data-color="lavender"]'); await page.click("#edSheetOk"); await page.waitForTimeout(150);
   await audit(page, `nota colorata ${theme}@${w}`);
   await page.click("#edBack"); await page.waitForTimeout(300);
+  await page.waitForTimeout(200);
+  if (await page.isVisible("#menuBtn")) { await page.click("#menuBtn"); await page.waitForTimeout(150); await audit(page, `menu ${theme}@${w}`); await page.click("#drawerClose"); await page.waitForTimeout(100); }
   await audit(page, `principale ${theme}@${w}`);
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/principale-${theme}-${w}.png`, fullPage: true });
   await page.click("#settingsBtn"); await page.waitForTimeout(200);

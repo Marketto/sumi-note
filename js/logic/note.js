@@ -49,14 +49,21 @@ const EXT = { png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", gif: "ima
   pdf: "application/pdf", m4a: "audio/mp4", mp3: "audio/mpeg", wav: "audio/wav", mp4: "video/mp4", txt: "text/plain" };
 export const mimeOf = name => EXT[String(name).split(".").pop().toLowerCase()] || "application/octet-stream";
 
-/** Nota modificata dall'utente: stesso id e stessi dati, nuovo titolo, testo (e allegati se dati), data aggiornata.
- *  null se è diventata vuota; la stessa nota se non è cambiato niente. */
-export function editNote(n, { title, body, attachments, color, bg }, now = Date.now()) {
-  const t = String(title ?? "").trim(), b = String(body ?? "").replace(/\r\n?/g, "\n").trim();
-  const atts = attachments || n.attachments || [];
-  const c = color ?? n.color ?? "", g = bg ?? n.bg ?? "";
-  if (!t && !b && !g) return null;
-  const sameAtts = atts.length === (n.attachments || []).length && atts.every((a, i) => a.name === n.attachments[i].name);
-  if (t === n.title && b === n.body && sameAtts && c === (n.color || "") && g === (n.bg || "")) return n;
-  return { ...n, title: t, body: b, attachments: atts, color: c, bg: g, updated: now };
+/** Nota modificata dall'utente: stesso id e stessi dati, con i campi cambiati (titolo, testo, allegati, colore, sfondo,
+ *  taccuino, etichette, fissata, archiviata) e data aggiornata. null se è diventata vuota; la stessa nota se non è cambiato niente. */
+export function editNote(n, f, now = Date.now()) {
+  const t = String(f.title ?? "").trim(), b = String(f.body ?? "").replace(/\r\n?/g, "\n").trim();
+  const next = {
+    title: t, body: b,
+    attachments: f.attachments || n.attachments || [],
+    color: f.color ?? n.color ?? "", bg: f.bg ?? n.bg ?? "",
+    notebook: f.notebook ?? n.notebook ?? "", tags: f.tags ?? n.tags ?? [],
+    pinned: f.pinned ?? !!n.pinned, archived: f.archived ?? !!n.archived,
+  };
+  if (!t && !b && !next.bg) return null;
+  const same = (a, c) => JSON.stringify(a) === JSON.stringify(c);
+  const sameAtts = next.attachments.length === (n.attachments || []).length && next.attachments.every((a, i) => a.name === n.attachments[i].name);
+  if (t === n.title && b === n.body && sameAtts && next.color === (n.color || "") && next.bg === (n.bg || "") && next.notebook === (n.notebook || "")
+    && same(next.tags, n.tags || []) && next.pinned === !!n.pinned && next.archived === !!n.archived) return n;
+  return { ...n, ...next, updated: now };
 }

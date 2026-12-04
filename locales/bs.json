@@ -207,5 +207,21 @@
   "col.sky": "Nebo",
   "col.mint": "Menta",
   "col.sand": "Pijesak",
-  "col.gray": "Siva"
+  "col.gray": "Siva",
+  "nav.open": "Otvori meni",
+  "nav.title": "Tvoje bilješke",
+  "nav.all": "Sve bilješke",
+  "nav.notebooks": "Bilježnice",
+  "nav.tags": "Oznake",
+  "nav.more": "Više",
+  "nav.pinned": "Prikačene",
+  "nav.archive": "Arhiva",
+  "nav.search": "Pretraži bilješke",
+  "nav.none": "Ovdje nema bilješki.",
+  "note.notebook": "Bilježnica (npr. Dom / Recepti)",
+  "note.tags": "Oznake (npr. #ideje #putovanja)",
+  "note.pin": "Prikači na vrh",
+  "note.archive": "Arhiviraj",
+  "tour.menu.t": "Bilježnice i oznake",
+  "tour.menu.p": "U meniju ☰ nalaze se bilježnice (i s podmapama), oznake, prikačene bilješke i arhiva. U bilješci odaberi bilježnicu i oznake ispod naslova."
 }

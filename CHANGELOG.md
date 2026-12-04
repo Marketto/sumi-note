@@ -2,6 +2,12 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.3.2
+- Menu ☰ come Evernote: taccuini (anche con sottocartelle, es. «Casa / Ricette»), etichette, note fissate e archivio, con i conteggi.
+- Ricerca nelle note sopra l'elenco.
+- Nella nota: taccuino ed etichette sotto il titolo, e i pulsanti Fissa in cima e Archivia.
+- Le schede mostrano la miniatura della prima foto e le etichette.
+
 ## 0.3.1
 - Colori delle note: nella barra dell'editor il pulsante tavolozza fa scegliere tra otto colori pastello (anche nel tema scuro), oppure una tua foto come sfondo.
 - L'elenco delle note diventa una griglia di schede colorate, come Keep. I colori delle note di Keep importate restano.

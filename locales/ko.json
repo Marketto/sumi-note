@@ -207,5 +207,21 @@
   "col.sky": "하늘",
   "col.mint": "민트",
   "col.sand": "모래",
-  "col.gray": "회색"
+  "col.gray": "회색",
+  "nav.open": "메뉴 열기",
+  "nav.title": "내 메모",
+  "nav.all": "모든 메모",
+  "nav.notebooks": "노트북",
+  "nav.tags": "라벨",
+  "nav.more": "더보기",
+  "nav.pinned": "고정됨",
+  "nav.archive": "보관함",
+  "nav.search": "메모 검색",
+  "nav.none": "여기에는 메모가 없어요.",
+  "note.notebook": "노트북 (예: 집 / 레시피)",
+  "note.tags": "라벨 (예: #아이디어 #여행)",
+  "note.pin": "맨 위에 고정",
+  "note.archive": "보관",
+  "tour.menu.t": "노트북과 라벨",
+  "tour.menu.p": "☰ 메뉴에서 노트북(하위 폴더 포함), 라벨, 고정한 메모, 보관함을 찾을 수 있어요. 메모에서는 제목 아래에서 노트북과 라벨을 고를 수 있어요."
 }

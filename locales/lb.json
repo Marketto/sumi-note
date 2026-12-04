@@ -207,5 +207,21 @@
   "col.sky": "Himmel",
   "col.mint": "Minz",
   "col.sand": "Sand",
-  "col.gray": "Gro"
+  "col.gray": "Gro",
+  "nav.open": "Menü opmaachen",
+  "nav.title": "Deng Notizen",
+  "nav.all": "All Notizen",
+  "nav.notebooks": "Notizbicher",
+  "nav.tags": "Etiketten",
+  "nav.more": "Méi",
+  "nav.pinned": "Ugepinnt",
+  "nav.archive": "Archiv",
+  "nav.search": "Notizen sichen",
+  "nav.none": "Hei sinn keng Notizen.",
+  "note.notebook": "Notizbuch (z. B. Doheem / Rezepter)",
+  "note.tags": "Etiketten (z. B. #iddien #reesen)",
+  "note.pin": "Uewe unpinnen",
+  "note.archive": "Archivéieren",
+  "tour.menu.t": "Notizbicher an Etiketten",
+  "tour.menu.p": "Am Menü ☰ fënns du deng Notizbicher (och mat Ënneruerdner), Etiketten, ugepinnten Notizen an d'Archiv. An enger Notiz wiels du Notizbuch an Etiketten ënnert dem Titel."
 }

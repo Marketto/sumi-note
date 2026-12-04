@@ -207,5 +207,21 @@
   "col.sky": "Cel",
   "col.mint": "Menta",
   "col.sand": "Sorra",
-  "col.gray": "Gris"
+  "col.gray": "Gris",
+  "nav.open": "Obre el menú",
+  "nav.title": "Les teves notes",
+  "nav.all": "Totes les notes",
+  "nav.notebooks": "Quaderns",
+  "nav.tags": "Etiquetes",
+  "nav.more": "Més",
+  "nav.pinned": "Fixades",
+  "nav.archive": "Arxiu",
+  "nav.search": "Cerca a les notes",
+  "nav.none": "Aquí no hi ha cap nota.",
+  "note.notebook": "Quadern (p. ex. Casa / Receptes)",
+  "note.tags": "Etiquetes (p. ex. #idees #viatges)",
+  "note.pin": "Fixa a dalt",
+  "note.archive": "Arxiva",
+  "tour.menu.t": "Quaderns i etiquetes",
+  "tour.menu.p": "Al menú ☰ trobes els quaderns (també amb subcarpetes), les etiquetes, les notes fixades i l'arxiu. A la nota tria el quadern i les etiquetes sota el títol."
 }

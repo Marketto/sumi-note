@@ -207,5 +207,21 @@
   "col.sky": "Qielli",
   "col.mint": "Nenexhik",
   "col.sand": "Rëra",
-  "col.gray": "Gri"
+  "col.gray": "Gri",
+  "nav.open": "Hap menynë",
+  "nav.title": "Shënimet e tua",
+  "nav.all": "Të gjitha shënimet",
+  "nav.notebooks": "Fletoret",
+  "nav.tags": "Etiketat",
+  "nav.more": "Më shumë",
+  "nav.pinned": "Të fiksuara",
+  "nav.archive": "Arkivi",
+  "nav.search": "Kërko te shënimet",
+  "nav.none": "Këtu nuk ka shënime.",
+  "note.notebook": "Fletorja (p.sh. Shtëpia / Receta)",
+  "note.tags": "Etiketat (p.sh. #ide #udhëtime)",
+  "note.pin": "Fiksoje në krye",
+  "note.archive": "Arkivo",
+  "tour.menu.t": "Fletoret dhe etiketat",
+  "tour.menu.p": "Te menyja ☰ gjen fletoret (edhe me nëndosje), etiketat, shënimet e fiksuara dhe arkivin. Te shënimi zgjidh fletoren dhe etiketat nën titull."
 }

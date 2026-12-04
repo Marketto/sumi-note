@@ -207,5 +207,21 @@
   "col.sky": "Gökyüzü",
   "col.mint": "Nane",
   "col.sand": "Kum",
-  "col.gray": "Gri"
+  "col.gray": "Gri",
+  "nav.open": "Menüyü aç",
+  "nav.title": "Notların",
+  "nav.all": "Tüm notlar",
+  "nav.notebooks": "Defterler",
+  "nav.tags": "Etiketler",
+  "nav.more": "Diğer",
+  "nav.pinned": "Sabitlenenler",
+  "nav.archive": "Arşiv",
+  "nav.search": "Notlarda ara",
+  "nav.none": "Burada not yok.",
+  "note.notebook": "Defter (örn. Ev / Tarifler)",
+  "note.tags": "Etiketler (örn. #fikirler #seyahat)",
+  "note.pin": "En üste sabitle",
+  "note.archive": "Arşivle",
+  "tour.menu.t": "Defterler ve etiketler",
+  "tour.menu.p": "☰ menüsünde defterleri (alt klasörlerle birlikte), etiketleri, sabitlenmiş notları ve arşivi bulursun. Notta başlığın altından defteri ve etiketleri seç."
 }

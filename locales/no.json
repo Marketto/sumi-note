@@ -207,5 +207,21 @@
   "col.sky": "Himmel",
   "col.mint": "Mynte",
   "col.sand": "Sand",
-  "col.gray": "Grå"
+  "col.gray": "Grå",
+  "nav.open": "Åpne menyen",
+  "nav.title": "Notatene dine",
+  "nav.all": "Alle notater",
+  "nav.notebooks": "Notatbøker",
+  "nav.tags": "Etiketter",
+  "nav.more": "Mer",
+  "nav.pinned": "Festet",
+  "nav.archive": "Arkiv",
+  "nav.search": "Søk i notater",
+  "nav.none": "Ingen notater her.",
+  "note.notebook": "Notatbok (f.eks. Hjem / Oppskrifter)",
+  "note.tags": "Etiketter (f.eks. #ideer #reiser)",
+  "note.pin": "Fest øverst",
+  "note.archive": "Arkiver",
+  "tour.menu.t": "Notatbøker og etiketter",
+  "tour.menu.p": "I menyen ☰ finner du notatbøkene (også med undermapper), etiketter, festede notater og arkivet. I et notat velger du notatbok og etiketter under tittelen."
 }

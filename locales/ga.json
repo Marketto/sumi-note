@@ -207,5 +207,21 @@
   "col.sky": "Spéir",
   "col.mint": "Mionta",
   "col.sand": "Gaineamh",
-  "col.gray": "Liath"
+  "col.gray": "Liath",
+  "nav.open": "Oscail an roghchlár",
+  "nav.title": "Do nótaí",
+  "nav.all": "Gach nóta",
+  "nav.notebooks": "Nótaleabhair",
+  "nav.tags": "Lipéid",
+  "nav.more": "Tuilleadh",
+  "nav.pinned": "Greamaithe",
+  "nav.archive": "Cartlann",
+  "nav.search": "Cuardaigh nótaí",
+  "nav.none": "Níl aon nóta anseo.",
+  "note.notebook": "Nótaleabhar (m.sh. Baile / Oidis)",
+  "note.tags": "Lipéid (m.sh. #smaointe #taisteal)",
+  "note.pin": "Greamaigh ar an mbarr",
+  "note.archive": "Cartlannaigh",
+  "tour.menu.t": "Nótaleabhair agus lipéid",
+  "tour.menu.p": "Sa roghchlár ☰ gheobhaidh tú do nótaleabhair (le fofhillteáin freisin), lipéid, nótaí greamaithe agus an chartlann. I nóta, roghnaigh an nótaleabhar agus na lipéid faoin teideal."
 }

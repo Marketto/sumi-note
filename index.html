@@ -22,6 +22,7 @@
 <body>
 <a class="skip" href="#main" data-i18n="ui.skip"></a>
 <header class="bar">
+  <button class="icon-btn" id="menuBtn" type="button" data-i18n-aria="nav.open" aria-haspopup="dialog" hidden><i class="ic ic-menu" aria-hidden="true"></i></button>
   <button class="logo" id="logo" type="button" data-i18n-aria="mascot.label"></button>
   <h1 class="title">Sumi Note</h1>
   <nav class="tools" data-i18n-aria="ui.tools">
@@ -52,8 +53,10 @@
   </section>
 
   <section class="card" id="notesCard" hidden>
-    <div class="row between"><h2 data-i18n="notes.title"></h2><button class="btn" type="button" id="newNote"><i class="ic ic-plus" aria-hidden="true"></i><span data-i18n="notes.new"></span></button></div>
+    <div class="row between"><h2 id="notesT" data-i18n="notes.title"></h2><button class="btn" type="button" id="newNote"><i class="ic ic-plus" aria-hidden="true"></i><span data-i18n="notes.new"></span></button></div>
+    <input type="search" id="search" class="search" autocomplete="off" data-i18n-placeholder="nav.search" data-i18n-aria="nav.search">
     <ul id="notes" class="notes"></ul>
+    <p class="muted" id="noMatch" hidden data-i18n="nav.none"></p>
     <p class="muted" id="count"></p>
   </section>
 </main>
@@ -144,14 +147,26 @@
   </form>
 </dialog>
 
+<dialog id="drawer" class="drawer" aria-labelledby="drawerT">
+  <div class="row between"><h2 id="drawerT" data-i18n="nav.title"></h2><button class="icon-btn" type="button" id="drawerClose" data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
+  <nav id="navList" data-i18n-aria="nav.title"></nav>
+</dialog>
+
 <dialog id="noteDlg" class="full" aria-labelledby="noteDlgT">
   <div class="ed">
     <div class="ed-bar">
       <button class="icon-btn" type="button" id="edBack" data-i18n-aria="ed.back"><i class="ic ic-back" aria-hidden="true"></i></button>
       <h2 id="noteDlgT" class="ed-h" data-i18n="note.new"></h2>
+      <button class="icon-btn" type="button" id="edPin" data-i18n-aria="note.pin" aria-pressed="false"><i class="ic ic-pin" aria-hidden="true"></i></button>
+      <button class="icon-btn" type="button" id="edArchive" data-i18n-aria="note.archive" aria-pressed="false"><i class="ic ic-archive" aria-hidden="true"></i></button>
       <button class="icon-btn" type="button" id="noteDel" data-i18n-aria="note.delete" hidden><i class="ic ic-trash" aria-hidden="true"></i></button>
     </div>
     <input id="noteTitle" class="ed-title" autocomplete="off" data-i18n-placeholder="note.title" data-i18n-aria="note.title">
+    <div class="ed-meta">
+      <label class="ed-field"><i class="ic ic-book" aria-hidden="true"></i><input id="noteNb" list="nbList" autocomplete="off" data-i18n-placeholder="note.notebook" data-i18n-aria="note.notebook"></label>
+      <label class="ed-field"><i class="ic ic-tag" aria-hidden="true"></i><input id="noteTags" autocomplete="off" data-i18n-placeholder="note.tags" data-i18n-aria="note.tags"></label>
+      <datalist id="nbList"></datalist>
+    </div>
     <div id="noteBody" class="ed-body" contenteditable="true" role="textbox" aria-multiline="true" data-i18n-aria="note.text"></div>
     <div class="ed-tools" role="toolbar" data-i18n-aria="ed.tools">
       <button type="button" class="tool" data-tool="bold" data-i18n-aria="ed.bold"><b aria-hidden="true">B</b></button>

@@ -207,5 +207,21 @@
   "col.sky": "天空",
   "col.mint": "薄荷",
   "col.sand": "沙色",
-  "col.gray": "灰色"
+  "col.gray": "灰色",
+  "nav.open": "打开菜单",
+  "nav.title": "你的笔记",
+  "nav.all": "所有笔记",
+  "nav.notebooks": "笔记本",
+  "nav.tags": "标签",
+  "nav.more": "更多",
+  "nav.pinned": "已置顶",
+  "nav.archive": "归档",
+  "nav.search": "搜索笔记",
+  "nav.none": "这里没有笔记。",
+  "note.notebook": "笔记本（例如 家 / 食谱）",
+  "note.tags": "标签（例如 #灵感 #旅行）",
+  "note.pin": "置顶",
+  "note.archive": "归档",
+  "tour.menu.t": "笔记本和标签",
+  "tour.menu.p": "在 ☰ 菜单中可以找到笔记本（也包括子文件夹）、标签、已置顶的笔记和归档。在笔记里，标题下方可以选择笔记本和标签。"
 }

@@ -207,5 +207,21 @@
   "col.sky": "Himinn",
   "col.mint": "Mynta",
   "col.sand": "Sandur",
-  "col.gray": "Grár"
+  "col.gray": "Grár",
+  "nav.open": "Opna valmynd",
+  "nav.title": "Minnismiðarnir þínir",
+  "nav.all": "Allir minnismiðar",
+  "nav.notebooks": "Minnisbækur",
+  "nav.tags": "Merki",
+  "nav.more": "Meira",
+  "nav.pinned": "Fest",
+  "nav.archive": "Safn",
+  "nav.search": "Leita í minnismiðum",
+  "nav.none": "Engir minnismiðar hér.",
+  "note.notebook": "Minnisbók (t.d. Heima / Uppskriftir)",
+  "note.tags": "Merki (t.d. #hugmyndir #ferðalög)",
+  "note.pin": "Festa efst",
+  "note.archive": "Setja í safn",
+  "tour.menu.t": "Minnisbækur og merki",
+  "tour.menu.p": "Í valmyndinni ☰ finnurðu minnisbækur (líka með undirmöppum), merki, fasta minnismiða og safnið. Í minnismiða velurðu minnisbók og merki undir titlinum."
 }

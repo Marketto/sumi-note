@@ -207,5 +207,21 @@
   "col.sky": "Niebo",
   "col.mint": "Mięta",
   "col.sand": "Piasek",
-  "col.gray": "Szary"
+  "col.gray": "Szary",
+  "nav.open": "Otwórz menu",
+  "nav.title": "Twoje notatki",
+  "nav.all": "Wszystkie notatki",
+  "nav.notebooks": "Notesy",
+  "nav.tags": "Etykiety",
+  "nav.more": "Więcej",
+  "nav.pinned": "Przypięte",
+  "nav.archive": "Archiwum",
+  "nav.search": "Szukaj w notatkach",
+  "nav.none": "Brak notatek.",
+  "note.notebook": "Notes (np. Dom / Przepisy)",
+  "note.tags": "Etykiety (np. #pomysły #podróże)",
+  "note.pin": "Przypnij na górze",
+  "note.archive": "Archiwizuj",
+  "tour.menu.t": "Notesy i etykiety",
+  "tour.menu.p": "W menu ☰ znajdziesz notesy (także z podfolderami), etykiety, przypięte notatki i archiwum. W notatce wybierz notes i etykiety pod tytułem."
 }

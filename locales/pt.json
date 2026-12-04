@@ -207,5 +207,21 @@
   "col.sky": "Céu",
   "col.mint": "Menta",
   "col.sand": "Areia",
-  "col.gray": "Cinzento"
+  "col.gray": "Cinzento",
+  "nav.open": "Abrir o menu",
+  "nav.title": "As tuas notas",
+  "nav.all": "Todas as notas",
+  "nav.notebooks": "Cadernos",
+  "nav.tags": "Etiquetas",
+  "nav.more": "Mais",
+  "nav.pinned": "Fixadas",
+  "nav.archive": "Arquivo",
+  "nav.search": "Pesquisar nas notas",
+  "nav.none": "Aqui não há notas.",
+  "note.notebook": "Caderno (ex. Casa / Receitas)",
+  "note.tags": "Etiquetas (ex. #ideias #viagens)",
+  "note.pin": "Fixar no topo",
+  "note.archive": "Arquivar",
+  "tour.menu.t": "Cadernos e etiquetas",
+  "tour.menu.p": "No menu ☰ encontras os cadernos (também com subpastas), as etiquetas, as notas fixadas e o arquivo. Na nota escolhe o caderno e as etiquetas por baixo do título."
 }

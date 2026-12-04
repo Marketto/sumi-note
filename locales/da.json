@@ -207,5 +207,21 @@
   "col.sky": "Himmel",
   "col.mint": "Mynte",
   "col.sand": "Sand",
-  "col.gray": "Grå"
+  "col.gray": "Grå",
+  "nav.open": "Åbn menuen",
+  "nav.title": "Dine noter",
+  "nav.all": "Alle noter",
+  "nav.notebooks": "Notesbøger",
+  "nav.tags": "Etiketter",
+  "nav.more": "Mere",
+  "nav.pinned": "Fastgjorte",
+  "nav.archive": "Arkiv",
+  "nav.search": "Søg i noter",
+  "nav.none": "Ingen noter her.",
+  "note.notebook": "Notesbog (fx Hjem / Opskrifter)",
+  "note.tags": "Etiketter (fx #idéer #rejser)",
+  "note.pin": "Fastgør øverst",
+  "note.archive": "Arkivér",
+  "tour.menu.t": "Notesbøger og etiketter",
+  "tour.menu.p": "I menuen ☰ finder du notesbøger (også med undermapper), etiketter, fastgjorte noter og arkivet. I en note vælger du notesbog og etiketter under titlen."
 }

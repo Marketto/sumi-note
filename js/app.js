@@ -19,6 +19,8 @@ import { makeNote, editNote } from "./logic/note.js";
 import { attachNoteList } from "./notes-list.js";
 import { setupEditor } from "./editor.js";
 import { colorKey } from "./logic/colors.js";
+import { notebookTree, tagCounts, filterNotes, splitPath, thumbOf } from "./logic/organize.js";
+let view = "all", query = ""; // vista scelta nel menu laterale (P2) e testo cercato
 const listUrls = []; // foto di sfondo mostrate nell'elenco (liberate a ogni ridisegno)
 import { makeBackup, readBackup } from "./logic/backup.js";
 import { setupImport } from "./import-ui.js";
@@ -36,7 +38,11 @@ function render() {
   const has = notes.length > 0;
   $("#welcome").hidden = has;
   $("#notesCard").hidden = !has;
-  const sorted = [...notes].sort((a, b) => (b.pinned - a.pinned) || (b.updated - a.updated));
+  $("#menuBtn").hidden = !has;
+  const shown = filterNotes(notes, view, query);
+  const sorted = shown.sort((a, b) => (b.pinned - a.pinned) || (b.updated - a.updated));
+  $("#notesT").textContent = viewName(view);
+  $("#noMatch").hidden = sorted.length > 0;
   listUrls.splice(0).forEach(u => URL.revokeObjectURL(u));
   $("#notes").replaceChildren(...sorted.slice(0, 200).map(n => {
     const li = document.createElement("li");
@@ -49,14 +55,64 @@ function render() {
     const title = Object.assign(document.createElement("b"), { textContent: n.title || t("note.untitled") });
     if (n.pinned) title.prepend(Object.assign(document.createElement("span"), { className: "pin", textContent: "● " }));
     const meta = Object.assign(document.createElement("span"), { className: "meta", textContent: [n.notebook, preview(n.body)].filter(Boolean).join(" · ") });
+    // P8: miniatura della prima foto nel testo
+    const th = thumbOf(n), thAtt = th && n.attachments.find(a => a.name === th && a.bytes);
+    if (thAtt) { const u = URL.createObjectURL(new Blob([thAtt.bytes], { type: thAtt.mime })); listUrls.push(u); open.append(Object.assign(document.createElement("img"), { className: "thumb", src: u, alt: "" })); }
     open.append(title, meta);
+    if (n.tags?.length) open.append(Object.assign(document.createElement("span"), { className: "tags", textContent: n.tags.map(x => "#" + x).join(" ") }));
     li.append(open);
     return li;
   }));
-  $("#count").textContent = t("notes.count", { n: notes.length });
+  $("#count").textContent = t("notes.count", { n: sorted.length });
+  paintNav();
   $("#ver").textContent = t("ui.version", { v: APP_VERSION });
 }
 const reload = async () => { notes = await allNotes(); render(); };
+
+// ---- Menu laterale (P2): tutte, taccuini con sottocartelle, etichette, fissate, archivio ----
+function viewName(v) {
+  if (v === "pinned") return t("nav.pinned");
+  if (v === "archived") return t("nav.archive");
+  if (v.startsWith("nb:")) return splitPath(v.slice(3)).pop();
+  if (v.startsWith("tag:")) return "#" + v.slice(4);
+  return t("notes.title");
+}
+function paintNav() {
+  const item = (v, icon, label, count, depth = 0) => {
+    const b = Object.assign(document.createElement("button"), { type: "button", className: "nav-item" });
+    b.dataset.view = v;
+    if (depth) b.style.paddingInlineStart = `calc(var(--s3) + ${depth * 20}px)`;
+    if (v === view) b.setAttribute("aria-current", "page");
+    b.append(Object.assign(document.createElement("i"), { className: `ic ic-${icon}`, ariaHidden: "true" }),
+      Object.assign(document.createElement("span"), { textContent: label }),
+      Object.assign(document.createElement("small"), { textContent: count == null ? "" : String(count) }));
+    return b;
+  };
+  const head = k => Object.assign(document.createElement("h3"), { className: "nav-h", textContent: t(k) });
+  const live = notes.filter(n => !n.archived);
+  const nbs = notebookTree(notes), tags = tagCounts(notes);
+  const archived = notes.length - live.length, pinned = live.filter(n => n.pinned).length;
+  $("#navList").replaceChildren(
+    item("all", "notes", t("nav.all"), live.length),
+    ...(nbs.length ? [head("nav.notebooks"), ...nbs.map(x => item("nb:" + x.path, "book", x.name, x.count, x.depth))] : []),
+    ...(tags.length ? [head("nav.tags"), ...tags.map(x => item("tag:" + x.tag, "tag", x.tag, x.count))] : []),
+    ...(pinned || archived ? [head("nav.more")] : []),
+    ...(pinned ? [item("pinned", "pin", t("nav.pinned"), pinned)] : []),
+    ...(archived ? [item("archived", "archive", t("nav.archive"), archived)] : []),
+  );
+}
+function setupNav() {
+  const dlg = $("#drawer");
+  $("#menuBtn").onclick = () => { paintNav(); dlg.showModal(); };
+  $("#drawerClose").onclick = () => dlg.close();
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); }); // tocco fuori dal pannello
+  $("#navList").addEventListener("click", e => {
+    const b = e.target.closest(".nav-item"); if (!b) return;
+    view = b.dataset.view; dlg.close(); render(); usage.track("nav");
+  });
+  let timer;
+  $("#search").addEventListener("input", e => { clearTimeout(timer); timer = setTimeout(() => { query = e.target.value; render(); }, 150); });
+}
 
 function setupNotes() {
   // Elimina subito, con «Annulla» nell'avviso (niente domande di conferma).
@@ -65,21 +121,24 @@ function setupNotes() {
     await deleteNotes([id]); await reload(); sync.changed(); usage.track("delete");
     toast(t("note.deleted"), { label: t("backup.undo"), run: async () => { await putNotes([n]); await reload(); sync.changed(); } });
   };
-  const editor = setupEditor({ t, onClose: async ({ note: n, how, title, body, attachments, color, bg }) => {
+  const editor = setupEditor({ t, onClose: async ({ note: n, how, ...f }) => {
+    const { title, body, bg } = f;
     if (how === "delete") return n && remove(n.id);
     if (n) {
-      const e = editNote(n, { title, body, attachments, color, bg });
+      const e = editNote(n, f);
       if (!e) return remove(n.id);
       if (e === n) return;
       await putNotes([e]); await reload(); sync.changed(); usage.track("edit");
       return;
     }
     if (!title.trim() && !body.trim() && !bg) return;
-    await putNotes([makeNote({ title, body, attachments, color, bg, source: "sumi" })]); await reload(); sync.changed();
+    await putNotes([makeNote({ ...f, title: title.trim(), body: body.trim(), source: "sumi" })]); await reload(); sync.changed();
     mascot.say("added"); usage.track("add");
   } });
-  $("#newNote").onclick = () => editor.open(); $("#firstNote").onclick = () => editor.open();
-  attachNoteList($("#notes"), { onOpen: id => editor.open(notes.find(x => x.id === id)), onDelete: remove });
+  const ctx = () => ({ notebooks: notebookTree(notes).map(x => x.path),
+    preset: view.startsWith("nb:") ? { notebook: view.slice(3) } : view.startsWith("tag:") ? { tags: [view.slice(4)] } : {} });
+  $("#newNote").onclick = () => editor.open(null, ctx()); $("#firstNote").onclick = () => editor.open(null, ctx());
+  attachNoteList($("#notes"), { onOpen: id => editor.open(notes.find(x => x.id === id), ctx()), onDelete: remove });
 }
 
 function setupSettings() {
@@ -145,7 +204,7 @@ async function start() {
     if (wanted()) addEventListener("pointerdown", e => { if (!btn.contains(e.target) && !playing()) { setMusic(true); paint(); } }, { once: true });
   }
 
-  setupNotes();
+  setupNotes(); setupNav();
   setupImport({ existing: allNotes, save: async chosen => { await putNotes(chosen); await reload(); sync.changed(); },
     remove: async ids => { await deleteNotes(ids); await reload(); sync.changed(); }, say: (e, m) => mascot.say(e, m), track: usage.track });
   sync = await setupSync({ db: { all: allNotes, put: putNotes, del: deleteNotes }, onChange: reload, say: (e, m) => mascot.say(e, m) });

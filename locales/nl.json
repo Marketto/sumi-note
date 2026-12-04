@@ -207,5 +207,21 @@
   "col.sky": "Lucht",
   "col.mint": "Munt",
   "col.sand": "Zand",
-  "col.gray": "Grijs"
+  "col.gray": "Grijs",
+  "nav.open": "Menu openen",
+  "nav.title": "Je notities",
+  "nav.all": "Alle notities",
+  "nav.notebooks": "Notitieboeken",
+  "nav.tags": "Labels",
+  "nav.more": "Meer",
+  "nav.pinned": "Vastgepind",
+  "nav.archive": "Archief",
+  "nav.search": "Zoeken in notities",
+  "nav.none": "Geen notities hier.",
+  "note.notebook": "Notitieboek (bijv. Thuis / Recepten)",
+  "note.tags": "Labels (bijv. #ideeën #reizen)",
+  "note.pin": "Bovenaan vastpinnen",
+  "note.archive": "Archiveren",
+  "tour.menu.t": "Notitieboeken en labels",
+  "tour.menu.p": "In het menu ☰ vind je je notitieboeken (ook met submappen), labels, vastgepinde notities en het archief. Kies in een notitie het notitieboek en de labels onder de titel."
 }

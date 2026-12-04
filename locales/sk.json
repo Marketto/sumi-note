@@ -207,5 +207,21 @@
   "col.sky": "Obloha",
   "col.mint": "Mäta",
   "col.sand": "Piesok",
-  "col.gray": "Sivá"
+  "col.gray": "Sivá",
+  "nav.open": "Otvoriť ponuku",
+  "nav.title": "Vaše poznámky",
+  "nav.all": "Všetky poznámky",
+  "nav.notebooks": "Zošity",
+  "nav.tags": "Štítky",
+  "nav.more": "Ďalšie",
+  "nav.pinned": "Pripnuté",
+  "nav.archive": "Archív",
+  "nav.search": "Hľadať v poznámkach",
+  "nav.none": "Tu nie sú žiadne poznámky.",
+  "note.notebook": "Zošit (napr. Domov / Recepty)",
+  "note.tags": "Štítky (napr. #nápady #cestovanie)",
+  "note.pin": "Pripnúť navrch",
+  "note.archive": "Archivovať",
+  "tour.menu.t": "Zošity a štítky",
+  "tour.menu.p": "V ponuke ☰ nájdete zošity (aj s podpriečinkami), štítky, pripnuté poznámky a archív. V poznámke vyberte zošit a štítky pod nadpisom."
 }

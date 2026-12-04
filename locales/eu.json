@@ -207,5 +207,21 @@
   "col.sky": "Zerua",
   "col.mint": "Menta",
   "col.sand": "Harea",
-  "col.gray": "Grisa"
+  "col.gray": "Grisa",
+  "nav.open": "Ireki menua",
+  "nav.title": "Zure oharrak",
+  "nav.all": "Ohar guztiak",
+  "nav.notebooks": "Koadernoak",
+  "nav.tags": "Etiketak",
+  "nav.more": "Gehiago",
+  "nav.pinned": "Finkatuta",
+  "nav.archive": "Artxiboa",
+  "nav.search": "Bilatu oharretan",
+  "nav.none": "Ez dago oharrik hemen.",
+  "note.notebook": "Koadernoa (adib. Etxea / Errezetak)",
+  "note.tags": "Etiketak (adib. #ideiak #bidaiak)",
+  "note.pin": "Finkatu goian",
+  "note.archive": "Artxibatu",
+  "tour.menu.t": "Koadernoak eta etiketak",
+  "tour.menu.p": "☰ menuan koadernoak (azpikarpetekin ere), etiketak, finkatutako oharrak eta artxiboa daude. Oharrean, aukeratu koadernoa eta etiketak izenburuaren azpian."
 }

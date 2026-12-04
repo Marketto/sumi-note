@@ -207,5 +207,21 @@
   "col.sky": "Himmel",
   "col.mint": "Minze",
   "col.sand": "Sand",
-  "col.gray": "Grau"
+  "col.gray": "Grau",
+  "nav.open": "Menü öffnen",
+  "nav.title": "Deine Notizen",
+  "nav.all": "Alle Notizen",
+  "nav.notebooks": "Notizbücher",
+  "nav.tags": "Labels",
+  "nav.more": "Mehr",
+  "nav.pinned": "Angepinnt",
+  "nav.archive": "Archiv",
+  "nav.search": "Notizen durchsuchen",
+  "nav.none": "Hier sind keine Notizen.",
+  "note.notebook": "Notizbuch (z. B. Zuhause / Rezepte)",
+  "note.tags": "Labels (z. B. #ideen #reisen)",
+  "note.pin": "Oben anpinnen",
+  "note.archive": "Archivieren",
+  "tour.menu.t": "Notizbücher und Labels",
+  "tour.menu.p": "Im Menü ☰ findest du Notizbücher (auch mit Unterordnern), Labels, angepinnte Notizen und das Archiv. In der Notiz wählst du unter dem Titel Notizbuch und Labels aus."
 }

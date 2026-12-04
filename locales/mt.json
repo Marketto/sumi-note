@@ -207,5 +207,21 @@
   "col.sky": "Sema",
   "col.mint": "Nagħnagħ",
   "col.sand": "Ramel",
-  "col.gray": "Griż"
+  "col.gray": "Griż",
+  "nav.open": "Iftaħ il-menu",
+  "nav.title": "In-noti tiegħek",
+  "nav.all": "In-noti kollha",
+  "nav.notebooks": "Kwaderni",
+  "nav.tags": "Tikketti",
+  "nav.more": "Aktar",
+  "nav.pinned": "Marbuta",
+  "nav.archive": "Arkivju",
+  "nav.search": "Fittex fin-noti",
+  "nav.none": "Ma hemm l-ebda nota hawn.",
+  "note.notebook": "Kwadern (eż. Dar / Riċetti)",
+  "note.tags": "Tikketti (eż. #ideat #vjaġġi)",
+  "note.pin": "Orbot fuq nett",
+  "note.archive": "Arkivja",
+  "tour.menu.t": "Kwaderni u tikketti",
+  "tour.menu.p": "Mill-menu ☰ issib il-kwaderni (anke b'sottokartelli), it-tikketti, in-noti mmarkati u l-arkivju. Fin-nota agħżel il-kwadern u t-tikketti taħt it-titlu."
 }

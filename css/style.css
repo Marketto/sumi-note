@@ -281,3 +281,23 @@ dialog.full[open] { display: flex; }
 .swatch[aria-checked="true"] { outline: 3px solid var(--focus); outline-offset: 2px; }
 .swatch[aria-checked="true"]::after { content: "✓"; font-weight: 700; }
 .ed-sheet .btns { display: flex; flex-wrap: wrap; gap: var(--s2); }
+
+/* Menu laterale (P2), ricerca, taccuino/etichette nell'editor, miniatura (P8) */
+dialog.drawer { margin: 0; inset: 0 auto 0 0; height: 100%; max-height: 100dvh; width: min(86vw, 340px); max-width: none; border-radius: 0 var(--radius) var(--radius) 0; border-inline-start: 0; padding: var(--s4); overflow-y: auto; }
+[dir="rtl"] dialog.drawer { inset: 0 0 0 auto; border-radius: var(--radius) 0 0 var(--radius); }
+dialog.drawer h2 { margin: 0; font-size: 1.15rem; }
+.nav-h { margin: var(--s4) 0 var(--s1); font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.nav-item { display: flex; align-items: center; gap: var(--s3); width: 100%; min-height: var(--tap); padding: 0 var(--s3); border: 0; border-radius: var(--radius-s); background: none; color: var(--ink); font: inherit; text-align: start; cursor: pointer; }
+.nav-item span { flex: 1; overflow-wrap: anywhere; }
+.nav-item small { color: var(--muted); font-variant-numeric: tabular-nums; }
+.nav-item:hover { background: var(--soft); color: var(--soft-ink); }
+.nav-item[aria-current="page"] { background: var(--soft); color: var(--soft-ink); font-weight: 700; }
+.search { width: 100%; min-height: var(--tap); margin-top: var(--s3); padding: 0 var(--s4); border: var(--border) solid var(--line); border-radius: 999px; background: var(--bg); color: var(--ink); font: inherit; }
+.ed-meta { display: flex; flex-wrap: wrap; gap: var(--s2); padding: 0 var(--s4) var(--s2); }
+.ed-field { flex: 1 1 140px; display: flex; align-items: center; gap: var(--s2); min-height: var(--tap); padding: 0 var(--s3); border-radius: 999px; background: color-mix(in srgb, var(--surface) 70%, transparent); border: 1px solid var(--line); color: var(--muted); }
+.ed-field input { flex: 1; min-width: 0; border: 0; background: none; color: var(--ink); font: inherit; min-height: var(--tap); }
+.ed-field:focus-within { outline: 3px solid var(--focus); outline-offset: 1px; }
+.ed-field input:focus-visible { outline: none; }
+#edPin[aria-pressed="true"], #edArchive[aria-pressed="true"] { background: var(--soft); color: var(--soft-ink); }
+.note-open .thumb { width: calc(100% + 2 * var(--s4)); margin: calc(-1 * var(--s3)) calc(-1 * var(--s4)) var(--s1); max-height: 120px; object-fit: cover; }
+.note-open .tags { font-size: .8rem; color: var(--muted); overflow-wrap: anywhere; }

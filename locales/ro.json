@@ -207,5 +207,21 @@
   "col.sky": "Cer",
   "col.mint": "Mentă",
   "col.sand": "Nisip",
-  "col.gray": "Gri"
+  "col.gray": "Gri",
+  "nav.open": "Deschide meniul",
+  "nav.title": "Notițele tale",
+  "nav.all": "Toate notițele",
+  "nav.notebooks": "Caiete",
+  "nav.tags": "Etichete",
+  "nav.more": "Mai mult",
+  "nav.pinned": "Fixate",
+  "nav.archive": "Arhivă",
+  "nav.search": "Caută în notițe",
+  "nav.none": "Nicio notiță aici.",
+  "note.notebook": "Caiet (ex. Acasă / Rețete)",
+  "note.tags": "Etichete (ex. #idei #călătorii)",
+  "note.pin": "Fixează sus",
+  "note.archive": "Arhivează",
+  "tour.menu.t": "Caiete și etichete",
+  "tour.menu.p": "Din meniul ☰ găsești caietele (și cu subfoldere), etichetele, notițele fixate și arhiva. În notiță alege caietul și etichetele sub titlu."
 }

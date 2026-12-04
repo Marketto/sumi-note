@@ -207,5 +207,21 @@
   "col.sky": "Sky",
   "col.mint": "Mint",
   "col.sand": "Sand",
-  "col.gray": "Grey"
+  "col.gray": "Grey",
+  "nav.open": "Open the menu",
+  "nav.title": "Your notes",
+  "nav.all": "All notes",
+  "nav.notebooks": "Notebooks",
+  "nav.tags": "Labels",
+  "nav.more": "More",
+  "nav.pinned": "Pinned",
+  "nav.archive": "Archive",
+  "nav.search": "Search notes",
+  "nav.none": "No notes here.",
+  "note.notebook": "Notebook (e.g. Home / Recipes)",
+  "note.tags": "Labels (e.g. #ideas #travel)",
+  "note.pin": "Pin to top",
+  "note.archive": "Archive",
+  "tour.menu.t": "Notebooks and labels",
+  "tour.menu.p": "The ☰ menu has your notebooks (with subfolders too), labels, pinned notes and the archive. In a note, pick the notebook and labels under the title."
 }

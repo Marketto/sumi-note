@@ -207,5 +207,21 @@
   "col.sky": "Himmel",
   "col.mint": "Mint",
   "col.sand": "Sand",
-  "col.gray": "Grå"
+  "col.gray": "Grå",
+  "nav.open": "Öppna menyn",
+  "nav.title": "Dina anteckningar",
+  "nav.all": "Alla anteckningar",
+  "nav.notebooks": "Anteckningsböcker",
+  "nav.tags": "Etiketter",
+  "nav.more": "Mer",
+  "nav.pinned": "Fästa",
+  "nav.archive": "Arkiv",
+  "nav.search": "Sök i anteckningar",
+  "nav.none": "Inga anteckningar här.",
+  "note.notebook": "Anteckningsbok (t.ex. Hem / Recept)",
+  "note.tags": "Etiketter (t.ex. #idéer #resor)",
+  "note.pin": "Fäst högst upp",
+  "note.archive": "Arkivera",
+  "tour.menu.t": "Anteckningsböcker och etiketter",
+  "tour.menu.p": "I menyn ☰ hittar du anteckningsböcker (även med undermappar), etiketter, fästa anteckningar och arkivet. I en anteckning väljer du anteckningsbok och etiketter under titeln."
 }

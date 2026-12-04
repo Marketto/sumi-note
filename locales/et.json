@@ -207,5 +207,21 @@
   "col.sky": "Taevas",
   "col.mint": "Münt",
   "col.sand": "Liiv",
-  "col.gray": "Hall"
+  "col.gray": "Hall",
+  "nav.open": "Ava menüü",
+  "nav.title": "Sinu märkmed",
+  "nav.all": "Kõik märkmed",
+  "nav.notebooks": "Märkmikud",
+  "nav.tags": "Sildid",
+  "nav.more": "Veel",
+  "nav.pinned": "Kinnitatud",
+  "nav.archive": "Arhiiv",
+  "nav.search": "Otsi märkmeid",
+  "nav.none": "Siin pole märkmeid.",
+  "note.notebook": "Märkmik (nt Kodu / Retseptid)",
+  "note.tags": "Sildid (nt #ideed #reisid)",
+  "note.pin": "Kinnita ülesse",
+  "note.archive": "Arhiveeri",
+  "tour.menu.t": "Märkmikud ja sildid",
+  "tour.menu.p": "Menüüst ☰ leiad märkmikud (ka alamkaustadega), sildid, kinnitatud märkmed ja arhiivi. Märkmes vali pealkirja all märkmik ja sildid."
 }

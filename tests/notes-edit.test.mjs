@@ -38,3 +38,10 @@ test("editNote: colore e sfondo contano come modifica", () => {
   assert.equal(editNote(n, { title: "A", body: "x", bg: "mare.jpg" }, 5).bg, "mare.jpg");
   assert.notEqual(editNote(n, { title: "", body: "", bg: "mare.jpg" }, 5), null, "solo foto di sfondo: la nota resta");
 });
+
+test("editNote: taccuino, etichette, fissata, archiviata", () => {
+  const n = makeNote({ title: "A", body: "x", updated: 1 });
+  const e = editNote(n, { title: "A", body: "x", notebook: "Casa / Ricette", tags: ["dolci"], pinned: true, archived: false }, 7);
+  assert.deepEqual([e.notebook, e.tags, e.pinned, e.updated], ["Casa / Ricette", ["dolci"], true, 7]);
+  assert.equal(editNote(e, { title: "A", body: "x", notebook: "Casa / Ricette", tags: ["dolci"], pinned: true, archived: false }, 9), e);
+});

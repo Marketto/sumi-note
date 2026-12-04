@@ -207,5 +207,21 @@
   "col.sky": "Cielo",
   "col.mint": "Menta",
   "col.sand": "Sabbia",
-  "col.gray": "Grigio"
+  "col.gray": "Grigio",
+  "nav.open": "Apri il menu",
+  "nav.title": "Le tue note",
+  "nav.all": "Tutte le note",
+  "nav.notebooks": "Taccuini",
+  "nav.tags": "Etichette",
+  "nav.more": "Altro",
+  "nav.pinned": "Fissate",
+  "nav.archive": "Archivio",
+  "nav.search": "Cerca nelle note",
+  "nav.none": "Nessuna nota qui.",
+  "note.notebook": "Taccuino (es. Casa / Ricette)",
+  "note.tags": "Etichette (es. #idee #viaggi)",
+  "note.pin": "Fissa in cima",
+  "note.archive": "Archivia",
+  "tour.menu.t": "Taccuini ed etichette",
+  "tour.menu.p": "Dal menu ☰ trovi i taccuini (anche con sottocartelle), le etichette, le note fissate e l'archivio. Nella nota scegli taccuino ed etichette sotto il titolo."
 }

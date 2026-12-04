@@ -14,7 +14,8 @@
 - [x] Schermata «Importa» (P1 + P4), archivio note in IndexedDB, elenco note, nuova nota semplice, palette (P6-A).
 - [x] Editor visuale con caselle e foto (P4 + P7, 0.3.0).
 - [ ] Editor: menu «Modifica come Markdown / HTML» e diagrammi mermaid (P4, seconda parte).
-- [ ] Taccuini ed etichette (proposte P1–P3 in attesa di scelta), ricerca, cestino.
+- [x] Taccuini, etichette, fissate, archivio e ricerca (P2 + P8, 0.3.2).
+- [ ] Cestino (note eliminate recuperabili).
 - [x] Colore e foto di sfondo delle note (P1-A + P3, 0.3.1).
 - [ ] Export in .md/.zip (R-DATI-05). Importazioni grandi in un Worker (R17).
 - [ ] OneDrive: registrazione rimandata (serve un account Azure gratuito, vedi docs/CLOUD.md). Nell'app resta spento finché manca `ONEDRIVE_CLIENT_ID`.

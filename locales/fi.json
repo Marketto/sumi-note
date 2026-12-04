@@ -207,5 +207,21 @@
   "col.sky": "Taivas",
   "col.mint": "Minttu",
   "col.sand": "Hiekka",
-  "col.gray": "Harmaa"
+  "col.gray": "Harmaa",
+  "nav.open": "Avaa valikko",
+  "nav.title": "Muistiinpanosi",
+  "nav.all": "Kaikki muistiinpanot",
+  "nav.notebooks": "Muistikirjat",
+  "nav.tags": "Tunnisteet",
+  "nav.more": "Lisää",
+  "nav.pinned": "Kiinnitetyt",
+  "nav.archive": "Arkisto",
+  "nav.search": "Hae muistiinpanoista",
+  "nav.none": "Ei muistiinpanoja täällä.",
+  "note.notebook": "Muistikirja (esim. Koti / Reseptit)",
+  "note.tags": "Tunnisteet (esim. #ideat #matkat)",
+  "note.pin": "Kiinnitä ylös",
+  "note.archive": "Arkistoi",
+  "tour.menu.t": "Muistikirjat ja tunnisteet",
+  "tour.menu.p": "Valikosta ☰ löydät muistikirjat (myös alikansioineen), tunnisteet, kiinnitetyt muistiinpanot ja arkiston. Valitse muistiinpanossa muistikirja ja tunnisteet otsikon alta."
 }

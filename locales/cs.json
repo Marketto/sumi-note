@@ -207,5 +207,21 @@
   "col.sky": "Nebe",
   "col.mint": "Máta",
   "col.sand": "Písek",
-  "col.gray": "Šedá"
+  "col.gray": "Šedá",
+  "nav.open": "Otevřít nabídku",
+  "nav.title": "Tvé poznámky",
+  "nav.all": "Všechny poznámky",
+  "nav.notebooks": "Sešity",
+  "nav.tags": "Štítky",
+  "nav.more": "Více",
+  "nav.pinned": "Připnuté",
+  "nav.archive": "Archiv",
+  "nav.search": "Hledat v poznámkách",
+  "nav.none": "Žádné poznámky.",
+  "note.notebook": "Sešit (např. Domov / Recepty)",
+  "note.tags": "Štítky (např. #nápady #cestování)",
+  "note.pin": "Připnout nahoru",
+  "note.archive": "Archivovat",
+  "tour.menu.t": "Sešity a štítky",
+  "tour.menu.p": "V nabídce ☰ najdeš sešity (i s podsložkami), štítky, připnuté poznámky a archiv. V poznámce vyber sešit a štítky pod nadpisem."
 }

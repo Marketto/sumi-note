@@ -9,6 +9,7 @@ export const STEPS = [
   { id: "mascot", v: "0.1.0", sel: "#mascot" },
   { id: "import", v: "0.2.0", sel: "#welcome .src" },
   { id: "notes", v: "0.3.0", sel: "#notesCard" },
+  { id: "menu", v: "0.3.2", sel: "#menuBtn" },
   { id: "tools", v: "0.1.0", sel: ".tools" },
   { id: "sync", v: "0.1.0", sel: "#settingsBtn" },
   { id: "end", v: "0.1.0" },

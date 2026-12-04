@@ -207,5 +207,21 @@
   "col.sky": "そら",
   "col.mint": "ミント",
   "col.sand": "すな",
-  "col.gray": "グレー"
+  "col.gray": "グレー",
+  "nav.open": "メニューを開く",
+  "nav.title": "あなたのメモ",
+  "nav.all": "すべてのメモ",
+  "nav.notebooks": "ノートブック",
+  "nav.tags": "ラベル",
+  "nav.more": "その他",
+  "nav.pinned": "固定済み",
+  "nav.archive": "アーカイブ",
+  "nav.search": "メモを検索",
+  "nav.none": "ここにはメモがありません。",
+  "note.notebook": "ノートブック（例：家 / レシピ）",
+  "note.tags": "ラベル（例：#アイデア #旅行）",
+  "note.pin": "先頭に固定",
+  "note.archive": "アーカイブ",
+  "tour.menu.t": "ノートブックとラベル",
+  "tour.menu.p": "メニュー ☰ から、ノートブック（サブフォルダも）、ラベル、固定したメモ、アーカイブを開けます。メモでは、タイトルの下でノートブックとラベルを選べます。"
 }
