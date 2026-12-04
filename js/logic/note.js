@@ -1,5 +1,5 @@
 // Modello della nota e doppioni (R-NOTE-01, R-IMP-03). Logica pura.
-// Nota: { id, title, body (Markdown, o HTML se format = "html"), format, notebook, tags[], pinned, archived, color, bg (allegato usato come sfondo), created, updated (ms), attachments[], source }
+// Nota: { id, title, body (Markdown, o HTML se format = "html"), format, trashed (ms, 0 = no), notebook, tags[], pinned, archived, color, bg (allegato usato come sfondo), created, updated (ms), attachments[], source }
 // Allegato: { name, mime, bytes (Uint8Array) }. Nel testo: ![nome](att:nome) per le immagini, [📎 nome](att:nome) per il resto.
 
 export function makeNote(f = {}, now = Date.now()) {
@@ -14,6 +14,7 @@ export function makeNote(f = {}, now = Date.now()) {
     color: f.color || "",
     bg: f.bg || "",
     format: f.format === "html" ? "html" : "",
+    trashed: Number.isFinite(f.trashed) && f.trashed > 0 ? f.trashed : 0,
     created, updated: Number.isFinite(f.updated) ? f.updated : created,
     attachments: f.attachments || [],
     source: f.source || "",

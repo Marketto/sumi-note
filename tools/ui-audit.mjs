@@ -107,7 +107,16 @@ for (const run of RUNS) {
   await page.click("#edMore"); await page.click('[data-mode="visual"]'); await page.click("#edModeOk"); await page.waitForTimeout(100);
   await page.click("#edBack"); await page.waitForTimeout(300);
   await page.waitForTimeout(200);
-  if (await page.isVisible("#menuBtn")) { await page.click("#menuBtn"); await page.waitForTimeout(150); await audit(page, `menu ${theme}@${w}`); await page.click("#drawerClose"); await page.waitForTimeout(100); }
+  if (await page.isVisible("#menuBtn")) { await page.click("#menuBtn"); await page.waitForTimeout(150); await audit(page, `menu ${theme}@${w}`); await page.click("#drawerClose"); await page.waitForTimeout(100);
+    // cestino: una nota nel cestino, la vista Cestino e la domanda di conferma
+    await page.click(".note-open"); await page.waitForTimeout(150); await page.click("#noteDel"); await page.waitForTimeout(300);
+    await page.click("#menuBtn"); await page.click('.nav-item[data-view="trash"]'); await page.waitForTimeout(200);
+    await page.evaluate(() => { const t = document.querySelector("#toast"); if (t) t.hidden = true; }); // l'avviso «Annulla» è temporaneo
+    await audit(page, `cestino ${theme}@${w}`);
+    await page.click("#emptyTrash"); await page.waitForTimeout(150);
+    await audit(page, `conferma ${theme}@${w}`);
+    await page.click('#confirmDlg button[value="no"]'); await page.waitForTimeout(100);
+    await page.click(".trash-card .btn.ghost"); await page.waitForTimeout(200); }
   await audit(page, `principale ${theme}@${w}`);
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/principale-${theme}-${w}.png`, fullPage: true });
   await page.click("#settingsBtn"); await page.waitForTimeout(200);

@@ -316,3 +316,10 @@ dialog.drawer h2 { margin: 0; font-size: 1.15rem; }
 .mm-sheet { max-height: 92dvh; overflow-y: auto; }
 .mm-code { min-height: 140px; border: var(--border) solid var(--line); border-radius: var(--radius-s); margin-bottom: var(--s3); }
 .mm-view { min-height: 80px; padding: var(--s2); margin-bottom: var(--s3); border-radius: var(--radius-s); background: var(--bg); display: grid; place-items: center; }
+
+/* Cestino (P2) */
+.trash-card { display: grid; gap: var(--s1); height: 100%; padding: var(--s3) var(--s4); border-radius: var(--radius-s); border: 1px solid var(--line); background: var(--n, var(--bg)); overflow-wrap: anywhere; }
+.trash-card .meta { font-size: .875rem; color: var(--muted); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
+.trash-card .acts { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s2); }
+.trash-card .btn { min-height: var(--tap); padding-inline: var(--s3); font-size: .9rem; background: var(--surface); }
+:root[data-theme="contrast"] .trash-card[data-color] { background: var(--bg); border-left: 8px solid var(--n); }

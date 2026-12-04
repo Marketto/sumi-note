@@ -1,4 +1,4 @@
-// Taccuini, etichette, fissate, archivio e ricerca (proposta P2 «menu laterale», 2026-12-04). Logica pura, testata.
+// Taccuini, etichette, fissate, archivio, cestino e ricerca (proposta P2 «menu laterale», 2026-12-04). Logica pura, testata.
 // Un taccuino può avere sottocartelle con « / » nel nome: «Casa / Ricette» sta dentro «Casa».
 
 const norm = s => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -10,7 +10,7 @@ export const joinPath = parts => parts.join(" / ");
 export function notebookTree(notes) {
   const map = new Map();
   for (const n of notes) {
-    if (n.archived) continue;
+    if (n.archived || n.trashed) continue;
     const parts = splitPath(n.notebook);
     for (let i = 1; i <= parts.length; i++) {
       const path = joinPath(parts.slice(0, i));
@@ -24,14 +24,16 @@ export function notebookTree(notes) {
 /** Etichette con il numero di note (non archiviate), in ordine alfabetico. */
 export function tagCounts(notes) {
   const map = new Map();
-  for (const n of notes) if (!n.archived) for (const t of new Set(n.tags || [])) map.set(t, (map.get(t) || 0) + 1);
+  for (const n of notes) if (!n.archived && !n.trashed) for (const t of new Set(n.tags || [])) map.set(t, (map.get(t) || 0) + 1);
   return [...map].map(([tag, count]) => ({ tag, count })).sort((a, b) => a.tag.localeCompare(b.tag, undefined, { sensitivity: "base" }));
 }
 
-/** Vista: "all" | "pinned" | "archived" | "nb:<percorso>" | "tag:<etichetta>". q: testo da cercare (senza accenti e maiuscole). */
+/** Vista: "all" | "pinned" | "archived" | "trash" | "nb:<percorso>" | "tag:<etichetta>". q: testo da cercare (senza accenti e maiuscole). */
 export function filterNotes(notes, view = "all", q = "") {
   const words = norm(q).split(/\s+/).filter(Boolean);
   return notes.filter(n => {
+    if (view === "trash") return !!n.trashed && (!words.length || words.every(w => norm([n.title, n.body].join(" ")).includes(w)));
+    if (n.trashed) return false;
     if (view === "archived") { if (!n.archived) return false; }
     else if (n.archived) return false;
     if (view === "pinned" && !n.pinned) return false;

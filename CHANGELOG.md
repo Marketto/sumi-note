@@ -2,6 +2,9 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.3.4
+- Cestino: le note eliminate (anche con «Togli note importate») vanno nel cestino del menu ☰ e restano lì finché non lo svuoti. Da lì puoi ripristinarle o eliminarle per sempre.
+
 ## 0.3.3
 - Editor: dal menu ⋯ puoi scrivere la nota come Markdown o come HTML, e tornare all'editor visuale quando vuoi. Le note in HTML restano in HTML (ripulite da script e codice pericoloso).
 - Diagrammi: il pulsante Diagramma aggiunge un diagramma Mermaid, disegnato nella nota e modificabile con l'anteprima. Funziona anche offline.

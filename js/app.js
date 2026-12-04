@@ -43,7 +43,10 @@ function render() {
   const sorted = shown.sort((a, b) => (b.pinned - a.pinned) || (b.updated - a.updated));
   $("#notesT").textContent = viewName(view);
   $("#noMatch").hidden = sorted.length > 0;
+  const inTrash = view === "trash";
+  $("#newNote").hidden = inTrash; $("#emptyTrash").hidden = !inTrash || !sorted.length; $("#trashNote").hidden = !inTrash;
   listUrls.splice(0).forEach(u => URL.revokeObjectURL(u));
+  if (inTrash) { renderTrash(sorted); $("#count").textContent = t("notes.count", { n: sorted.length }); paintNav(); return; }
   $("#notes").replaceChildren(...sorted.slice(0, 200).map(n => {
     const li = document.createElement("li");
     li.dataset.del = t("note.delete");
@@ -69,10 +72,49 @@ function render() {
 }
 const reload = async () => { notes = await allNotes(); render(); };
 
+// ---- Cestino (P2: le note restano finché non lo svuoti) ----
+function renderTrash(list) {
+  $("#notes").replaceChildren(...list.map(n => {
+    const li = document.createElement("li");
+    const card = Object.assign(document.createElement("div"), { className: "trash-card" });
+    card.dataset.color = colorKey(n.color);
+    const btn = (k, cls, run) => Object.assign(document.createElement("button"), { type: "button", className: cls, textContent: t(k), onclick: run });
+    card.append(Object.assign(document.createElement("b"), { textContent: n.title || t("note.untitled") }),
+      Object.assign(document.createElement("span"), { className: "meta", textContent: preview(n.body, n.format) }),
+      Object.assign(document.createElement("div"), { className: "acts" }));
+    card.lastChild.append(btn("trash.restore", "btn ghost", () => restore(n)), btn("trash.forever", "btn danger", () => forever([n])));
+    li.append(card);
+    return li;
+  }));
+}
+async function toTrash(ids) {
+  const now = Date.now(), moved = notes.filter(n => ids.includes(n.id)).map(n => ({ ...n, trashed: now, updated: now }));
+  if (!moved.length) return [];
+  await putNotes(moved); await reload(); sync.changed();
+  return moved;
+}
+async function restore(n) {
+  await putNotes([{ ...n, trashed: 0, updated: Date.now() }]); await reload(); sync.changed();
+  toast(t("trash.restored")); usage.track("restore");
+}
+async function forever(list) {
+  if (!list.length || !(await confirmDlg(list.length === 1 ? t("trash.sureOne", { t: list[0].title || t("note.untitled") }) : t("trash.sureAll", { n: list.length }), t("trash.forever")))) return;
+  await deleteNotes(list.map(n => n.id)); await reload(); sync.changed();
+  toast(t("trash.gone", { n: list.length })); usage.track("delete-forever");
+}
+/** Domanda di conferma per le azioni che non si possono annullare. true = confermato. */
+function confirmDlg(text, action) {
+  const d = $("#confirmDlg");
+  $("#confirmTxt").textContent = text; $("#confirmGo").textContent = action;
+  d.returnValue = ""; d.showModal();
+  return new Promise(ok => d.addEventListener("close", () => ok(d.returnValue === "go"), { once: true }));
+}
+
 // ---- Menu laterale (P2): tutte, taccuini con sottocartelle, etichette, fissate, archivio ----
 function viewName(v) {
   if (v === "pinned") return t("nav.pinned");
   if (v === "archived") return t("nav.archive");
+  if (v === "trash") return t("nav.trash");
   if (v.startsWith("nb:")) return splitPath(v.slice(3)).pop();
   if (v.startsWith("tag:")) return "#" + v.slice(4);
   return t("notes.title");
@@ -89,16 +131,17 @@ function paintNav() {
     return b;
   };
   const head = k => Object.assign(document.createElement("h3"), { className: "nav-h", textContent: t(k) });
-  const live = notes.filter(n => !n.archived);
+  const live = notes.filter(n => !n.archived && !n.trashed);
   const nbs = notebookTree(notes), tags = tagCounts(notes);
-  const archived = notes.length - live.length, pinned = live.filter(n => n.pinned).length;
+  const archived = notes.filter(n => n.archived && !n.trashed).length, pinned = live.filter(n => n.pinned).length, trashed = notes.filter(n => n.trashed).length;
   $("#navList").replaceChildren(
     item("all", "notes", t("nav.all"), live.length),
     ...(nbs.length ? [head("nav.notebooks"), ...nbs.map(x => item("nb:" + x.path, "book", x.name, x.count, x.depth))] : []),
     ...(tags.length ? [head("nav.tags"), ...tags.map(x => item("tag:" + x.tag, "tag", x.tag, x.count))] : []),
-    ...(pinned || archived ? [head("nav.more")] : []),
+    ...(pinned || archived || trashed ? [head("nav.more")] : []),
     ...(pinned ? [item("pinned", "pin", t("nav.pinned"), pinned)] : []),
     ...(archived ? [item("archived", "archive", t("nav.archive"), archived)] : []),
+    ...(trashed ? [item("trash", "trash", t("nav.trash"), trashed)] : []),
   );
 }
 function setupNav() {
@@ -115,12 +158,13 @@ function setupNav() {
 }
 
 function setupNotes() {
-  // Elimina subito, con «Annulla» nell'avviso (niente domande di conferma).
+  // Nel cestino subito, con «Annulla» nell'avviso (niente domande di conferma).
   const remove = async id => {
     const n = notes.find(x => x.id === id); if (!n) return;
-    await deleteNotes([id]); await reload(); sync.changed(); usage.track("delete");
-    toast(t("note.deleted"), { label: t("backup.undo"), run: async () => { await putNotes([n]); await reload(); sync.changed(); } });
+    await toTrash([id]); usage.track("delete");
+    toast(t("trash.moved"), { label: t("backup.undo"), run: async () => { await putNotes([n]); await reload(); sync.changed(); } });
   };
+  $("#emptyTrash").onclick = () => forever(notes.filter(n => n.trashed));
   const editor = setupEditor({ t, onClose: async ({ note: n, how, ...f }) => {
     const { title, body, bg } = f;
     if (how === "delete") return n && remove(n.id);
@@ -206,7 +250,7 @@ async function start() {
 
   setupNotes(); setupNav();
   setupImport({ existing: allNotes, save: async chosen => { await putNotes(chosen); await reload(); sync.changed(); },
-    remove: async ids => { await deleteNotes(ids); await reload(); sync.changed(); }, say: (e, m) => mascot.say(e, m), track: usage.track });
+    remove: ids => toTrash(ids), say: (e, m) => mascot.say(e, m), track: usage.track });
   sync = await setupSync({ db: { all: allNotes, put: putNotes, del: deleteNotes }, onChange: reload, say: (e, m) => mascot.say(e, m) });
   await reload();
 

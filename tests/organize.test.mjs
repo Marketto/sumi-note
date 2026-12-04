@@ -38,3 +38,12 @@ test("etichette, taccuino, miniatura", () => {
   assert.equal(thumbOf(n), "foto 1.jpg");
   assert.equal(thumbOf({ body: "niente", attachments: [] }), "");
 });
+
+test("cestino: le note cestinate escono da tutte le viste tranne «trash»", () => {
+  const M = [...N, { id: 6, title: "Buttata", body: "z", notebook: "Casa", tags: ["dolci"], trashed: 5 }];
+  assert.deepEqual(filterNotes(M, "trash").map(n => n.id), [6]);
+  assert.ok(!filterNotes(M, "all").some(n => n.id === 6));
+  assert.ok(!filterNotes(M, "nb:Casa").some(n => n.id === 6));
+  assert.equal(notebookTree(M)[0].count, 2);
+  assert.deepEqual(tagCounts(M)[0], { tag: "dolci", count: 2 });
+});

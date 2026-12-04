@@ -53,7 +53,8 @@
   </section>
 
   <section class="card" id="notesCard" hidden>
-    <div class="row between"><h2 id="notesT" data-i18n="notes.title"></h2><button class="btn" type="button" id="newNote"><i class="ic ic-plus" aria-hidden="true"></i><span data-i18n="notes.new"></span></button></div>
+    <div class="row between"><h2 id="notesT" data-i18n="notes.title"></h2><button class="btn ghost" type="button" id="emptyTrash" hidden data-i18n="trash.empty"></button><button class="btn" type="button" id="newNote"><i class="ic ic-plus" aria-hidden="true"></i><span data-i18n="notes.new"></span></button></div>
+    <p class="muted small" id="trashNote" hidden data-i18n="trash.note"></p>
     <input type="search" id="search" class="search" autocomplete="off" data-i18n-placeholder="nav.search" data-i18n-aria="nav.search">
     <ul id="notes" class="notes"></ul>
     <p class="muted" id="noMatch" hidden data-i18n="nav.none"></p>
@@ -144,6 +145,13 @@
     <ul class="groups" id="groups"></ul>
     <p class="muted small" id="previewNote"></p>
     <div class="btns"><button class="btn soft" value="cancel" data-i18n="imp.cancel"></button><button class="btn" value="ok" id="previewGo"></button></div>
+  </form>
+</dialog>
+
+<dialog id="confirmDlg" aria-labelledby="confirmTxt">
+  <form method="dialog">
+    <p id="confirmTxt"></p>
+    <div class="btns"><button class="btn ghost" value="no" data-i18n="ui.cancel"></button><button class="btn danger" value="go" id="confirmGo"></button></div>
   </form>
 </dialog>
 

@@ -1,6 +1,6 @@
 // Una nota = un file .md con intestazione (R-DATI-02), leggibile anche senza l'app. Logica pura.
 // Nome del file: «Titolo [id].md»; allegati accanto: «id~nome». Intestazione YAML con valori JSON (YAML valido).
-const FIELDS = ["id", "title", "notebook", "tags", "pinned", "archived", "color", "bg", "format", "created", "updated", "source", "attachments"];
+const FIELDS = ["id", "title", "notebook", "tags", "pinned", "archived", "color", "bg", "format", "trashed", "created", "updated", "source", "attachments"];
 
 export const safeName = s => String(s || "").replace(/[\\/:*?"<>|#%\u0000-\u001f]+/g, " ").replace(/\s+/g, " ").trim().slice(0, 60);
 export const fileName = n => `${safeName(n.title) || "Nota"} [${n.id}].md`;
@@ -42,6 +42,7 @@ export function mdToNote(text, name = "", now = Date.now()) {
     color: typeof meta.color === "string" ? meta.color : "",
     bg: typeof meta.bg === "string" ? meta.bg : "",
     format: meta.format === "html" ? "html" : "",
+    trashed: Number.isFinite(meta.trashed) && meta.trashed > 0 ? meta.trashed : 0,
     created: ms(meta.created), updated: ms(meta.updated),
     source: typeof meta.source === "string" ? meta.source : "",
     attachments: atts.map(a => ({ name: String(a.name), mime: String(a.mime || ""), file: String(a.file || "") })),
