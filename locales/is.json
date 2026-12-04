@@ -171,5 +171,12 @@
   "imp.kd.share": "Í Android geturðu líka sent minnismiða úr Keep: Senda → Sumi Note (ef Sumi er uppsett).",
   "imp.shared": "Minnismiða bætt við úr öðru appi.",
   "imp.en.diag": "Afrita tæknilegar upplýsingar (án texta minnismiðanna þinna)",
-  "imp.en.copied": "Upplýsingar afritaðar."
+  "imp.en.copied": "Upplýsingar afritaðar.",
+  "imp.rm.link": "Fjarlægja innfluttar glósur",
+  "imp.rm.title": "Fjarlægja innfluttar glósur",
+  "imp.rm.go": "Fjarlægja glósur: {n}",
+  "imp.rm.sure": "Ýttu aftur til að fjarlægja glósur: {n}",
+  "imp.rm.done": "Glósur fjarlægðar: {n}",
+  "imp.rm.none": "Engar innfluttar glósur.",
+  "imp.rm.note": "Veldu hópana sem á að fjarlægja. Þeir hverfa líka úr tengdu skýi."
 }

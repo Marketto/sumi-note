@@ -171,5 +171,12 @@
   "imp.kd.share": "Në Android mund të dërgosh edhe një shënim nga Keep: Dërgo → Sumi Note (me Sumi të instaluar).",
   "imp.shared": "Shënim i shtuar nga një aplikacion tjetër.",
   "imp.en.diag": "Kopjo detajet teknike (pa tekstin e shënimeve të tua)",
-  "imp.en.copied": "Detajet u kopjuan."
+  "imp.en.copied": "Detajet u kopjuan.",
+  "imp.rm.link": "Hiq shënimet e importuara",
+  "imp.rm.title": "Hiq shënimet e importuara",
+  "imp.rm.go": "Hiq {n} shënime",
+  "imp.rm.sure": "Prek përsëri për të hequr {n} shënime",
+  "imp.rm.done": "Shënime të hequra: {n}",
+  "imp.rm.none": "Nuk ka shënime të importuara.",
+  "imp.rm.note": "Zgjidh grupet që do të heqësh. Zhduken edhe nga reja e lidhur."
 }

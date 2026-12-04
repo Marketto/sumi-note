@@ -171,5 +171,12 @@
   "imp.kd.share": "Androidilla voit myös lähettää muistiinpanon Keepistä: Lähetä → Sumi Note (kun Sumi on asennettu).",
   "imp.shared": "Muistiinpano lisätty toisesta sovelluksesta.",
   "imp.en.diag": "Kopioi tekniset tiedot (ilman muistiinpanojesi tekstiä)",
-  "imp.en.copied": "Tiedot kopioitu."
+  "imp.en.copied": "Tiedot kopioitu.",
+  "imp.rm.link": "Poista tuodut muistiinpanot",
+  "imp.rm.title": "Poista tuodut muistiinpanot",
+  "imp.rm.go": "Poista muistiinpanoja: {n}",
+  "imp.rm.sure": "Napauta uudelleen poistaaksesi muistiinpanoja: {n}",
+  "imp.rm.done": "Poistettuja muistiinpanoja: {n}",
+  "imp.rm.none": "Tuotuja muistiinpanoja ei ole.",
+  "imp.rm.note": "Valitse poistettavat ryhmät. Ne katoavat myös yhdistetystä pilvestä."
 }

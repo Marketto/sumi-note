@@ -123,7 +123,8 @@ async function start() {
   }
 
   setupNotes();
-  setupImport({ existing: allNotes, save: async chosen => { await putNotes(chosen); await reload(); sync.changed(); }, say: (e, m) => mascot.say(e, m), track: usage.track });
+  setupImport({ existing: allNotes, save: async chosen => { await putNotes(chosen); await reload(); sync.changed(); },
+    remove: async ids => { await deleteNotes(ids); await reload(); sync.changed(); }, say: (e, m) => mascot.say(e, m), track: usage.track });
   sync = await setupSync({ db: { all: allNotes, put: putNotes, del: deleteNotes }, onChange: reload, say: (e, m) => mascot.say(e, m) });
   await reload();
 

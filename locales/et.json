@@ -171,5 +171,12 @@
   "imp.kd.share": "Androidis saad märkme saata ka otse Keepist: Saada → Sumi Note (kui Sumi on paigaldatud).",
   "imp.shared": "Märge lisatud teisest rakendusest.",
   "imp.en.diag": "Kopeeri tehnilised üksikasjad (ilma märkmete tekstita)",
-  "imp.en.copied": "Üksikasjad kopeeritud."
+  "imp.en.copied": "Üksikasjad kopeeritud.",
+  "imp.rm.link": "Eemalda imporditud märkmed",
+  "imp.rm.title": "Eemalda imporditud märkmed",
+  "imp.rm.go": "Eemalda märkmeid: {n}",
+  "imp.rm.sure": "Puuduta uuesti, et eemaldada märkmeid: {n}",
+  "imp.rm.done": "Eemaldatud märkmeid: {n}",
+  "imp.rm.none": "Imporditud märkmeid pole.",
+  "imp.rm.note": "Vali eemaldatavad rühmad. Need kaovad ka ühendatud pilvest."
 }

@@ -171,5 +171,12 @@
   "imp.kd.share": "En Android tamén podes enviar unha nota desde Keep: Enviar → Sumi Note (con Sumi instalada).",
   "imp.shared": "Nota engadida desde outra app.",
   "imp.en.diag": "Copiar os detalles técnicos (sen o texto das túas notas)",
-  "imp.en.copied": "Detalles copiados."
+  "imp.en.copied": "Detalles copiados.",
+  "imp.rm.link": "Quitar notas importadas",
+  "imp.rm.title": "Quitar notas importadas",
+  "imp.rm.go": "Quitar {n} notas",
+  "imp.rm.sure": "Toca de novo para quitar {n} notas",
+  "imp.rm.done": "Notas quitadas: {n}",
+  "imp.rm.none": "Non hai notas importadas.",
+  "imp.rm.note": "Escolle os grupos que queres quitar. Tamén desaparecen da nube conectada."
 }

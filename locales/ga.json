@@ -171,5 +171,12 @@
   "imp.kd.share": "Ar Android is féidir leat nóta a sheoladh ó Keep freisin: Seol → Sumi Note (le Sumi suiteáilte).",
   "imp.shared": "Nóta curtha leis ó aip eile.",
   "imp.en.diag": "Cóipeáil sonraí teicniúla (gan téacs do nótaí)",
-  "imp.en.copied": "Cóipeáladh na sonraí."
+  "imp.en.copied": "Cóipeáladh na sonraí.",
+  "imp.rm.link": "Bain nótaí iompórtáilte",
+  "imp.rm.title": "Bain nótaí iompórtáilte",
+  "imp.rm.go": "Bain nótaí: {n}",
+  "imp.rm.sure": "Tapáil arís chun nótaí a bhaint: {n}",
+  "imp.rm.done": "Nótaí bainte: {n}",
+  "imp.rm.none": "Níl aon nótaí iompórtáilte ann.",
+  "imp.rm.note": "Roghnaigh na grúpaí le baint. Imeoidh siad ón scamall ceangailte freisin."
 }

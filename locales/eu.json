@@ -171,5 +171,12 @@
   "imp.kd.share": "Android-en ohar bat Keepetik bidal dezakezu: Bidali → Sumi Note (Sumi instalatuta badago).",
   "imp.shared": "Oharra beste aplikazio batetik gehitu da.",
   "imp.en.diag": "Kopiatu xehetasun teknikoak (zure oharren testurik gabe)",
-  "imp.en.copied": "Xehetasunak kopiatu dira."
+  "imp.en.copied": "Xehetasunak kopiatu dira.",
+  "imp.rm.link": "Kendu inportatutako oharrak",
+  "imp.rm.title": "Kendu inportatutako oharrak",
+  "imp.rm.go": "Kendu {n} ohar",
+  "imp.rm.sure": "Ukitu berriro {n} ohar kentzeko",
+  "imp.rm.done": "Kendutako oharrak: {n}",
+  "imp.rm.none": "Ez dago inportatutako oharrik.",
+  "imp.rm.note": "Aukeratu kendu nahi dituzun taldeak. Konektatutako hodeitik ere desagertuko dira."
 }

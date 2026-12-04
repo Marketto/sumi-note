@@ -171,5 +171,12 @@
   "imp.kd.share": "Pe Android poți trimite și o notiță din Keep: Trimite → Sumi Note (cu Sumi instalată).",
   "imp.shared": "Notiță adăugată dintr-o altă aplicație.",
   "imp.en.diag": "Copiază detaliile tehnice (fără textul notițelor tale)",
-  "imp.en.copied": "Detaliile au fost copiate."
+  "imp.en.copied": "Detaliile au fost copiate.",
+  "imp.rm.link": "Elimină notițele importate",
+  "imp.rm.title": "Elimină notițele importate",
+  "imp.rm.go": "Elimină {n} notițe",
+  "imp.rm.sure": "Atinge din nou ca să elimini {n} notițe",
+  "imp.rm.done": "Notițe eliminate: {n}",
+  "imp.rm.none": "Nu există notițe importate.",
+  "imp.rm.note": "Alege grupurile de eliminat. Dispar și din cloudul conectat."
 }

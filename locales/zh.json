@@ -171,5 +171,12 @@
   "imp.kd.share": "在 Android 上，你也可以从 Keep 发送笔记：发送 → Sumi Note（需已安装 Sumi）。",
   "imp.shared": "笔记来自其他应用。",
   "imp.en.diag": "复制技术详情（不含你的笔记文字）",
-  "imp.en.copied": "详情已复制。"
+  "imp.en.copied": "详情已复制。",
+  "imp.rm.link": "移除导入的笔记",
+  "imp.rm.title": "移除导入的笔记",
+  "imp.rm.go": "移除 {n} 条笔记",
+  "imp.rm.sure": "再点一次以移除 {n} 条笔记",
+  "imp.rm.done": "已移除笔记：{n}",
+  "imp.rm.none": "没有导入的笔记。",
+  "imp.rm.note": "选择要移除的分组。它们也会从已连接的云端消失。"
 }

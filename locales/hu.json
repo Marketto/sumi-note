@@ -171,5 +171,12 @@
   "imp.kd.share": "Androidon jegyzetet a Keepből is küldhetsz: Küldés → Sumi Note (telepített Sumi esetén).",
   "imp.shared": "Jegyzet hozzáadva egy másik alkalmazásból.",
   "imp.en.diag": "Műszaki részletek másolása (a jegyzeteid szövege nélkül)",
-  "imp.en.copied": "Részletek másolva."
+  "imp.en.copied": "Részletek másolva.",
+  "imp.rm.link": "Importált jegyzetek eltávolítása",
+  "imp.rm.title": "Importált jegyzetek eltávolítása",
+  "imp.rm.go": "{n} jegyzet eltávolítása",
+  "imp.rm.sure": "Koppints újra {n} jegyzet eltávolításához",
+  "imp.rm.done": "Eltávolított jegyzetek: {n}",
+  "imp.rm.none": "Nincsenek importált jegyzetek.",
+  "imp.rm.note": "Válaszd ki az eltávolítandó csoportokat. A csatlakoztatott felhőből is eltűnnek."
 }

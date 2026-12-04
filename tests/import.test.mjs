@@ -129,6 +129,23 @@ test("importFiles: Takeout di Keep, Note di Apple in zip, .enex, doppioni e file
   assert.deepEqual(r.skipped, [{ name: "foto.png", why: "unknown" }]);
 });
 
+test("importFiles: Takeout completo in più parti → solo Keep, allegati presi dall'altra parte", async () => {
+  const part1 = zip({
+    "Takeout/Keep/Foto.json": JSON.stringify({ title: "Foto", textContent: "mare", attachments: [{ filePath: "mare.jpg", mimetype: "image/jpeg" }], userEditedTimestampUsec: 1 }),
+    "Takeout/Drive/sito/cart.html": "<html><body>{{model.cart}}</body></html>",
+    "Takeout/Drive/sito/README.md": "# Progetto",
+    "Takeout/archive_browser.html": "<html>indice</html>",
+  });
+  const part2 = zip({ "Takeout/Keep/mare.jpg": enc("jpg"), "Takeout/Drive/altro.txt": "no" });
+  const soloDrive = zip({ "Takeout/Drive/a.txt": "no" });
+  const r = await importFiles([
+    { name: "takeout-001.zip", bytes: part1 }, { name: "takeout-002.zip", bytes: part2 }, { name: "takeout-drive.zip", bytes: soloDrive },
+  ], [], 0);
+  assert.deepEqual(r.counts, { keep: 1 });
+  assert.equal(r.notes[0].attachments[0].name, "mare.jpg");
+  assert.deepEqual(r.skipped, [{ name: "takeout-drive.zip", why: "no-notes" }]);
+});
+
 test("doppioni e nomi unici", () => {
   const a = makeNote({ title: "A", body: "x  y" }), b = makeNote({ title: "a", body: "X y" });
   assert.equal(dedupe([a], [b]).duplicates.length, 1);

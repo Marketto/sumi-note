@@ -171,5 +171,12 @@
   "imp.kd.share": "Android ierīcē piezīmi no Keep var arī nosūtīt: Kopīgot → Sumi Note (ja Sumi ir instalēta).",
   "imp.shared": "Piezīme pievienota no citas lietotnes.",
   "imp.en.diag": "Kopēt tehnisko informāciju (bez jūsu piezīmju teksta)",
-  "imp.en.copied": "Informācija nokopēta."
+  "imp.en.copied": "Informācija nokopēta.",
+  "imp.rm.link": "Noņemt importētās piezīmes",
+  "imp.rm.title": "Noņemt importētās piezīmes",
+  "imp.rm.go": "Noņemt piezīmes: {n}",
+  "imp.rm.sure": "Pieskaries vēlreiz, lai noņemtu piezīmes: {n}",
+  "imp.rm.done": "Noņemtas piezīmes: {n}",
+  "imp.rm.none": "Importētu piezīmju nav.",
+  "imp.rm.note": "Izvēlies grupas, ko noņemt. Tās pazudīs arī no savienotā mākoņa."
 }

@@ -171,5 +171,12 @@
   "imp.kd.share": "Android'de Keep'ten bir not da gönderebilirsiniz: Gönder → Sumi Note (Sumi yüklüyse).",
   "imp.shared": "Not başka bir uygulamadan eklendi.",
   "imp.en.diag": "Teknik ayrıntıları kopyala (notlarınızın metni olmadan)",
-  "imp.en.copied": "Ayrıntılar kopyalandı."
+  "imp.en.copied": "Ayrıntılar kopyalandı.",
+  "imp.rm.link": "İçe aktarılan notları kaldır",
+  "imp.rm.title": "İçe aktarılan notları kaldır",
+  "imp.rm.go": "{n} notu kaldır",
+  "imp.rm.sure": "{n} notu kaldırmak için tekrar dokun",
+  "imp.rm.done": "Kaldırılan notlar: {n}",
+  "imp.rm.none": "İçe aktarılmış not yok.",
+  "imp.rm.note": "Kaldırılacak grupları seç. Bağlı buluttan da silinirler."
 }

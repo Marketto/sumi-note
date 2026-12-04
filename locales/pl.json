@@ -171,5 +171,12 @@
   "imp.kd.share": "Na Androidzie możesz też wysłać notatkę z Keep: Udostępnij → Sumi Note (gdy Sumi jest zainstalowana).",
   "imp.shared": "Notatka dodana z innej aplikacji.",
   "imp.en.diag": "Skopiuj dane techniczne (bez treści Twoich notatek)",
-  "imp.en.copied": "Dane skopiowane."
+  "imp.en.copied": "Dane skopiowane.",
+  "imp.rm.link": "Usuń zaimportowane notatki",
+  "imp.rm.title": "Usuń zaimportowane notatki",
+  "imp.rm.go": "Usuń notatki: {n}",
+  "imp.rm.sure": "Dotknij ponownie, aby usunąć notatki: {n}",
+  "imp.rm.done": "Usunięte notatki: {n}",
+  "imp.rm.none": "Brak zaimportowanych notatek.",
+  "imp.rm.note": "Wybierz grupy do usunięcia. Znikną też z połączonej chmury."
 }

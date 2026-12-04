@@ -171,5 +171,12 @@
   "imp.kd.share": "På Android kan du också skicka en anteckning från Keep: Skicka → Sumi Note (med Sumi installerad).",
   "imp.shared": "Anteckning tillagd från en annan app.",
   "imp.en.diag": "Kopiera tekniska detaljer (utan texten i dina anteckningar)",
-  "imp.en.copied": "Detaljerna har kopierats."
+  "imp.en.copied": "Detaljerna har kopierats.",
+  "imp.rm.link": "Ta bort importerade anteckningar",
+  "imp.rm.title": "Ta bort importerade anteckningar",
+  "imp.rm.go": "Ta bort {n} anteckningar",
+  "imp.rm.sure": "Tryck igen för att ta bort {n} anteckningar",
+  "imp.rm.done": "Borttagna anteckningar: {n}",
+  "imp.rm.none": "Det finns inga importerade anteckningar.",
+  "imp.rm.note": "Välj grupperna som ska bort. De försvinner också från ditt anslutna moln."
 }

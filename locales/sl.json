@@ -171,5 +171,12 @@
   "imp.kd.share": "V Androidu lahko zapisek pošljete tudi iz Keep: Pošlji → Sumi Note (z nameščeno Sumi).",
   "imp.shared": "Zapisek, dodan iz druge aplikacije.",
   "imp.en.diag": "Kopiraj tehnične podrobnosti (brez besedila vaših zapiskov)",
-  "imp.en.copied": "Podrobnosti so kopirane."
+  "imp.en.copied": "Podrobnosti so kopirane.",
+  "imp.rm.link": "Odstrani uvožene zapiske",
+  "imp.rm.title": "Odstrani uvožene zapiske",
+  "imp.rm.go": "Odstrani zapiske: {n}",
+  "imp.rm.sure": "Tapni znova za odstranitev zapiskov: {n}",
+  "imp.rm.done": "Odstranjeni zapiski: {n}",
+  "imp.rm.none": "Ni uvoženih zapiskov.",
+  "imp.rm.note": "Izberi skupine za odstranitev. Izginejo tudi iz povezanega oblaka."
 }

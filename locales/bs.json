@@ -171,5 +171,12 @@
   "imp.kd.share": "Na Androidu možeš i poslati bilješku iz Keepa: Podijeli → Sumi Note (uz instaliranu Sumi).",
   "imp.shared": "Bilješka dodana iz druge aplikacije.",
   "imp.en.diag": "Kopiraj tehničke detalje (bez teksta bilješki)",
-  "imp.en.copied": "Detalji su kopirani."
+  "imp.en.copied": "Detalji su kopirani.",
+  "imp.rm.link": "Ukloni uvezene bilješke",
+  "imp.rm.title": "Ukloni uvezene bilješke",
+  "imp.rm.go": "Ukloni bilješke: {n}",
+  "imp.rm.sure": "Dodirni ponovo da ukloniš bilješke: {n}",
+  "imp.rm.done": "Uklonjeno bilješki: {n}",
+  "imp.rm.none": "Nema uvezenih bilješki.",
+  "imp.rm.note": "Odaberi grupe za uklanjanje. Nestat će i iz povezanog oblaka."
 }

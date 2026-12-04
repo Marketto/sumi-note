@@ -15,26 +15,30 @@ export const drivePickerReady = () => !!(CONFIG.googleClientId && CONFIG.googleA
 
 const DOC = "application/vnd.google-apps.document";
 
-async function pick(token, lang, { mimes, query }) {
+async function pick(token, lang, { mimes, query, many = false }) {
   const picker = await loadPicker();
   return new Promise(res => {
     const view = new picker.DocsView(picker.ViewId.DOCS).setMimeTypes(mimes).setMode(picker.DocsViewMode.LIST);
     if (query) view.setQuery(query);
-    new picker.PickerBuilder()
+    const b = new picker.PickerBuilder();
+    if (many) b.enableFeature(picker.Feature.MULTISELECT_ENABLED);
+    b
       .setOAuthToken(token).setDeveloperKey(CONFIG.googleApiKey).setAppId(CONFIG.googleClientId.split("-")[0]).setLocale(lang || "it")
-      .addView(view).setCallback(d => { if (d.action === picker.Action.PICKED) res(d.docs[0]); else if (d.action === picker.Action.CANCEL) res(null); })
+      .addView(view).setCallback(d => { if (d.action === picker.Action.PICKED) res(many ? d.docs : d.docs[0]); else if (d.action === picker.Action.CANCEL) res(null); })
       .build().setVisible(true);
   });
 }
 const get = async (url, token) => { const r = await fetch(url, { headers: { Authorization: `Bearer ${token}` } }); if (!r.ok) throw new Error("network"); return r; };
 
-/** Zip di Takeout: { name, bytes, date } oppure null se si annulla. Va chiamata da un tocco. */
+/** Zip di Takeout (anche più parti insieme): [{ name, bytes, date }] oppure null se si annulla. Va chiamata da un tocco. */
 export async function pickTakeoutFromDrive(lang) {
   const token = await driveToken();
-  const file = await pick(token, lang, { mimes: "application/zip,application/x-zip-compressed", query: "takeout" });
-  if (!file) return null;
-  const r = await get(`https://www.googleapis.com/drive/v3/files/${encodeURIComponent(file.id)}?alt=media`, token);
-  return { name: file.name, bytes: new Uint8Array(await r.arrayBuffer()), date: Date.now() };
+  const files = await pick(token, lang, { mimes: "application/zip,application/x-zip-compressed", query: "takeout", many: true });
+  if (!files?.length) return null;
+  return Promise.all(files.map(async file => {
+    const r = await get(`https://www.googleapis.com/drive/v3/files/${encodeURIComponent(file.id)}?alt=media`, token);
+    return { name: file.name, bytes: new Uint8Array(await r.arrayBuffer()), date: Date.now() };
+  }));
 }
 
 /** Documento Google creato da Keep: { name, html } oppure null. Va chiamata da un tocco. */

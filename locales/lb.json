@@ -171,5 +171,12 @@
   "imp.kd.share": "Op Android kanns du och eng Notiz aus Keep schécken: Deelen → Sumi Note (mat installéierter Sumi).",
   "imp.shared": "Notiz vun enger anerer App derbäigesat.",
   "imp.en.diag": "Technesch Detailer kopéieren (ouni den Text vun denge Notizen)",
-  "imp.en.copied": "Detailer kopéiert."
+  "imp.en.copied": "Detailer kopéiert.",
+  "imp.rm.link": "Importéiert Notizen ewechhuelen",
+  "imp.rm.title": "Importéiert Notizen ewechhuelen",
+  "imp.rm.go": "{n} Notizen ewechhuelen",
+  "imp.rm.sure": "Nach eng Kéier tippen, fir {n} Notizen ewechzehuelen",
+  "imp.rm.done": "Ewechgeholl Notizen: {n}",
+  "imp.rm.none": "Et gëtt keng importéiert Notizen.",
+  "imp.rm.note": "Wiel d'Gruppen, déi ewech sollen. Si verschwannen och aus der verbonnener Cloud."
 }

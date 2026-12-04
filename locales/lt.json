@@ -171,5 +171,12 @@
   "imp.kd.share": "„Android“ galite ir išsiųsti užrašą iš „Keep“: Bendrinti → Sumi Note (kai įdiegta Sumi).",
   "imp.shared": "Užrašas pridėtas iš kitos programos.",
   "imp.en.diag": "Kopijuoti technines detales (be jūsų užrašų teksto)",
-  "imp.en.copied": "Detalės nukopijuotos."
+  "imp.en.copied": "Detalės nukopijuotos.",
+  "imp.rm.link": "Pašalinti importuotus užrašus",
+  "imp.rm.title": "Pašalinti importuotus užrašus",
+  "imp.rm.go": "Pašalinti užrašų: {n}",
+  "imp.rm.sure": "Paliesk dar kartą, kad pašalintum užrašų: {n}",
+  "imp.rm.done": "Pašalinta užrašų: {n}",
+  "imp.rm.none": "Importuotų užrašų nėra.",
+  "imp.rm.note": "Pasirink grupes, kurias pašalinti. Jos dings ir iš prijungto debesies."
 }

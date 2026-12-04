@@ -171,5 +171,12 @@
   "imp.kd.share": "Na Androide môžete poslať poznámku aj z Keep: Odoslať → Sumi Note (s nainštalovanou Sumi).",
   "imp.shared": "Poznámka pridaná z inej aplikácie.",
   "imp.en.diag": "Skopírovať technické údaje (bez textu vašich poznámok)",
-  "imp.en.copied": "Údaje boli skopírované."
+  "imp.en.copied": "Údaje boli skopírované.",
+  "imp.rm.link": "Odstrániť importované poznámky",
+  "imp.rm.title": "Odstrániť importované poznámky",
+  "imp.rm.go": "Odstrániť poznámky: {n}",
+  "imp.rm.sure": "Ťukni znova na odstránenie poznámok: {n}",
+  "imp.rm.done": "Odstránené poznámky: {n}",
+  "imp.rm.none": "Nie sú tu žiadne importované poznámky.",
+  "imp.rm.note": "Vyber skupiny na odstránenie. Zmiznú aj z pripojeného cloudu."
 }

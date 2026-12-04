@@ -171,5 +171,12 @@
   "imp.kd.share": "Minn Android tista’ wkoll tibgħat nota minn Keep: Aqsam → Sumi Note (b’Sumi installata).",
   "imp.shared": "Nota miżjuda minn app oħra.",
   "imp.en.diag": "Ikkopja d-dettalji tekniċi (mingħajr it-test tan-noti tiegħek)",
-  "imp.en.copied": "Id-dettalji ġew ikkupjati."
+  "imp.en.copied": "Id-dettalji ġew ikkupjati.",
+  "imp.rm.link": "Neħħi n-noti importati",
+  "imp.rm.title": "Neħħi n-noti importati",
+  "imp.rm.go": "Neħħi {n} noti",
+  "imp.rm.sure": "Agħfas għal darb'oħra biex tneħħi {n} noti",
+  "imp.rm.done": "Noti mneħħija: {n}",
+  "imp.rm.none": "M'hemmx noti importati.",
+  "imp.rm.note": "Agħżel il-gruppi li trid tneħħi. Jisparixxu wkoll mill-cloud konness."
 }

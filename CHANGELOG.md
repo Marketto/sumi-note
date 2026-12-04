@@ -2,6 +2,10 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.2.4
+- Google Takeout: si possono scegliere più parti insieme (da Drive e dal telefono) e Sumi prende solo le note di Keep, non i file di Drive o di altri servizi.
+- Importa note › «Togli note importate»: scegli i gruppi da togliere (es. un import sbagliato), con conferma.
+
 ## 0.2.3
 - Evernote: si parte dal file .enex, che va bene anche con il piano gratuito. «Collega Evernote» resta per i piani a pagamento; se Evernote lo ferma, Sumi se ne accorge e ti riporta al file.
 - Google Keep: il selettore di Google Drive ora si apre davanti e non più dietro la finestra di Sumi.

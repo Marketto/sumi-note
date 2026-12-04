@@ -17,17 +17,25 @@ const $ = s => document.querySelector(s);
 const ACCEPT = { evernote: ".enex,.xml,.zip", keep: ".zip,.json", apple: ".md,.markdown,.txt,.html,.htm,.zip" };
 const ALL = ".enex,.xml,.zip,.json,.md,.markdown,.txt,.html,.htm";
 const SOURCE = { evernote: "Evernote", keep: "Google Keep" };
+const SOURCES = { evernote: 1, keep: 1, apple: 1 };
 const TAKEOUT_KEEP = "https://takeout.google.com/settings/takeout/custom/keep";
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter(Boolean)); return e; };
 const day = ms => new Date(ms).toLocaleDateString(document.documentElement.lang || undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 
-/** existing(): note già salvate; save(notes): salva quelle scelte; say(event, mood): mascotte; track(evento). */
-export function setupImport({ existing, save, say, track = () => {} }) {
+/** existing(): note già salvate; save(notes): salva quelle scelte; remove(ids): toglie note; say(event, mood): mascotte; track(evento). */
+export function setupImport({ existing, save, remove = async () => {}, say, track = () => {} }) {
   const input = $("#impFile"), dlg = $("#preview"), guide = $("#guide");
 
   const pickFiles = svc => { input.accept = ACCEPT[svc] || ALL; input.click(); };
   document.querySelectorAll("[data-src]").forEach(b => b.onclick = () => { $("#impDlg").close(); pickFiles(b.dataset.src); });
   document.querySelectorAll("[data-svc]").forEach(b => b.onclick = () => { $("#impDlg").close(); openGuide(b.dataset.svc); });
+  // Togli note importate (es. un import sbagliato): stessi gruppi dell'anteprima, nessuno scelto, conferma con un secondo tocco.
+  $("#impRemove").onclick = async () => {
+    $("#impDlg").close();
+    const mine = (await existing()).filter(n => n.source in SOURCES);
+    if (!mine.length) { toast(t("imp.rm.none")); return; }
+    preview({ notes: mine }, groups(mine), () => {}, "remove");
+  };
   $("#importNotes").onclick = () => { $("#settings").close(); paintStates(); $("#impDlg").showModal(); };
 
   function paintStates() {
@@ -68,7 +76,7 @@ export function setupImport({ existing, save, say, track = () => {} }) {
     if (svc === "keep-takeout") {
       title = "Google Keep · Takeout";
       steps.push(el("li", {}, t("imp.keep.step1"), el("br"), link(t("imp.keep.openTakeout"), TAKEOUT_KEEP)), t(drivePickerReady() ? "imp.keep.step2" : "imp.keep.step2x"), t("imp.keep.step3"));
-      if (drivePickerReady()) acts.push(btn(t("imp.keep.fromDrive"), () => fromDrive("keep-takeout", pickTakeoutFromDrive, f => analyse([f]))));
+      if (drivePickerReady()) acts.push(btn(t("imp.keep.fromDrive"), () => fromDrive("keep-takeout", pickTakeoutFromDrive, fs => analyse(fs))));
       else { acts.push(btn(t("imp.pickFile"), () => { guide.close(); pickFiles("keep"); })); alt = ""; }
       alt = drivePickerReady() ? "keep" : "";
     } else if (svc === "apple") {
@@ -176,29 +184,35 @@ export function setupImport({ existing, save, say, track = () => {} }) {
   }
 
   // ---- Anteprima (P4 del 1° dicembre) ----
-  function preview(r, gs, after = () => {}) {
+  function preview(r, gs, after = () => {}, mode = "import") {
+    const rm = mode === "remove";
     const total = () => [...dlg.querySelectorAll("#groups input:checked")].reduce((s, c) => s + +c.dataset.n, 0);
-    $("#previewT").textContent = gs.length ? t("imp.found", { n: r.notes.length }) : t("imp.none");
+    $("#previewT").textContent = rm ? t("imp.rm.title") : gs.length ? t("imp.found", { n: r.notes.length }) : t("imp.none");
     $("#groups").replaceChildren(...gs.map(g => {
-      const box = Object.assign(document.createElement("input"), { type: "checkbox", checked: true, value: g.key });
+      const box = Object.assign(document.createElement("input"), { type: "checkbox", checked: !rm, value: g.key });
       box.dataset.n = g.count;
       const src = SOURCE[g.source] || t("imp.apple");
       const name = el("b", { textContent: [src, g.notebook !== src ? g.notebook : ""].filter(Boolean).join(" · ") });
       return el("li", {}, el("label", {}, box, name, el("span", { className: "n", textContent: String(g.count) })));
     }));
     const info = [];
+    if (rm) info.push(t("imp.rm.note"));
     if (r.duplicates?.length) info.push(t("imp.dups", { n: r.duplicates.length }));
     if (r.skipped?.length) info.push(t("imp.skipped", { files: r.skipped.map(s => s.name).join(", ") }));
     if (r.pause) info.push(t("imp.en.pause", { min: Math.ceil(r.pause / 60) }));
     $("#previewNote").textContent = info.join(" · ");
     const go = $("#previewGo");
-    const paint = () => { const n = total(); go.textContent = t("imp.go", { n }); go.disabled = !n; };
+    let armed = false;
+    const paint = () => { const n = total(); armed = false; go.textContent = t(rm ? "imp.rm.go" : "imp.go", { n }); go.disabled = !n; go.classList.toggle("danger", rm); };
+    go.onclick = rm ? e => { if (!armed) { e.preventDefault(); armed = true; go.textContent = t("imp.rm.sure", { n: total() }); } } : null;
     go.hidden = !gs.length;
     $("#groups").onchange = paint; paint();
     dlg.returnValue = "";
     dlg.onclose = async () => {
+      go.classList.remove("danger");
       if (dlg.returnValue !== "ok") return;
       const chosen = pickGroups(r.notes, [...dlg.querySelectorAll("#groups input:checked")].map(c => c.value));
+      if (rm) { await remove(chosen.map(n => n.id)); toast(t("imp.rm.done", { n: chosen.length })); track("remove-imported"); return; }
       await save(chosen);
       after();
       say("notesIn", "wow");

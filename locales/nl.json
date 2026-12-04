@@ -171,5 +171,12 @@
   "imp.kd.share": "Op Android kun je ook een notitie vanuit Keep sturen: Delen → Sumi Note (met Sumi geïnstalleerd).",
   "imp.shared": "Notitie toegevoegd vanuit een andere app.",
   "imp.en.diag": "Technische details kopiëren (zonder de tekst van je notities)",
-  "imp.en.copied": "Details gekopieerd."
+  "imp.en.copied": "Details gekopieerd.",
+  "imp.rm.link": "Geïmporteerde notities verwijderen",
+  "imp.rm.title": "Geïmporteerde notities verwijderen",
+  "imp.rm.go": "{n} notities verwijderen",
+  "imp.rm.sure": "Tik nog eens om {n} notities te verwijderen",
+  "imp.rm.done": "Verwijderde notities: {n}",
+  "imp.rm.none": "Er zijn geen geïmporteerde notities.",
+  "imp.rm.note": "Kies de groepen die weg moeten. Ze verdwijnen ook uit je gekoppelde cloud."
 }

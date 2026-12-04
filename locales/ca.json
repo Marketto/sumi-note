@@ -171,5 +171,12 @@
   "imp.kd.share": "Des d'Android també pots enviar una nota de Keep: Comparteix → Sumi Note (amb Sumi instal·lada).",
   "imp.shared": "Nota afegida des d'una altra aplicació.",
   "imp.en.diag": "Copia els detalls tècnics (sense el text de les notes)",
-  "imp.en.copied": "Detalls copiats."
+  "imp.en.copied": "Detalls copiats.",
+  "imp.rm.link": "Treu les notes importades",
+  "imp.rm.title": "Treu les notes importades",
+  "imp.rm.go": "Treu {n} notes",
+  "imp.rm.sure": "Toca de nou per treure {n} notes",
+  "imp.rm.done": "Notes tretes: {n}",
+  "imp.rm.none": "No hi ha notes importades.",
+  "imp.rm.note": "Tria els grups que vols treure. També desapareixen del núvol connectat."
 }

@@ -171,5 +171,12 @@
   "imp.kd.share": "Auf Android kannst du auch eine Notiz aus Keep senden: Teilen → Sumi Note (mit installierter Sumi).",
   "imp.shared": "Notiz aus einer anderen App hinzugefügt.",
   "imp.en.diag": "Technische Details kopieren (ohne den Text deiner Notizen)",
-  "imp.en.copied": "Details kopiert."
+  "imp.en.copied": "Details kopiert.",
+  "imp.rm.link": "Importierte Notizen entfernen",
+  "imp.rm.title": "Importierte Notizen entfernen",
+  "imp.rm.go": "{n} Notizen entfernen",
+  "imp.rm.sure": "Nochmals tippen, um {n} Notizen zu entfernen",
+  "imp.rm.done": "Entfernte Notizen: {n}",
+  "imp.rm.none": "Es gibt keine importierten Notizen.",
+  "imp.rm.note": "Wähle die Gruppen zum Entfernen. Sie verschwinden auch aus der verbundenen Cloud."
 }

@@ -171,5 +171,12 @@
   "imp.kd.share": "På Android kan du også sende et notat fra Keep: Del → Sumi Note (med Sumi installert).",
   "imp.shared": "Notat lagt til fra en annen app.",
   "imp.en.diag": "Kopier tekniske detaljer (uten teksten i notatene dine)",
-  "imp.en.copied": "Detaljene er kopiert."
+  "imp.en.copied": "Detaljene er kopiert.",
+  "imp.rm.link": "Fjern importerte notater",
+  "imp.rm.title": "Fjern importerte notater",
+  "imp.rm.go": "Fjern {n} notater",
+  "imp.rm.sure": "Trykk igjen for å fjerne {n} notater",
+  "imp.rm.done": "Notater fjernet: {n}",
+  "imp.rm.none": "Det finnes ingen importerte notater.",
+  "imp.rm.note": "Velg gruppene som skal fjernes. De forsvinner også fra den tilkoblede skyen."
 }
