@@ -2,6 +2,10 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.3.6
+- Aprire e chiudere una nota senza toccarla non la segna più come modificata (prima l'editor riscriveva il testo con piccole differenze, es. una riga vuota prima degli elenchi).
+- Sincronizzazione: due versioni con lo stesso contenuto non chiedono più «quale tieni?», anche se hanno date diverse o il testo è scritto in modo leggermente diverso.
+
 ## 0.3.5
 - Sincronizzazione: le note salvate prima della 0.3.1 non risultano più «cambiate su due dispositivi» quando sono identiche (un campo nuovo veniva scritto in due modi diversi). I doppioni in sospeso si risolvono da soli alla prossima sincronizzazione.
 - Nella finestra delle differenze il testo si vede come nella nota (foto comprese), non come codice.

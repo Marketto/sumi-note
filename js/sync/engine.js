@@ -1,7 +1,7 @@
 // Motore della sincronizzazione (R-DATI-02…04): per ogni cloud collegato legge l'elenco dei file, fa il piano a tre vie
 // (js/logic/sync/plan.js) e lo esegue. I conflitti li decide l'utente (proposta P8, onConflict). Stato per la riga sotto la barra (P5).
 import { planSync } from "../logic/sync/plan.js";
-import { noteToMd, mdToNote, fileName, attFile, remoteId, noteHash } from "../logic/sync/md.js";
+import { noteToMd, mdToNote, fileName, attFile, remoteId, noteHash, sameContent } from "../logic/sync/md.js";
 import { makeNote } from "../logic/note.js";
 import { saved } from "./pkce.js";
 
@@ -56,7 +56,8 @@ export function createSync({ providers, db, onStatus, onConflict, onChange }) {
     if (plan.deleteLocal.length) { await db.del(plan.deleteLocal); plan.deleteLocal.forEach(id => delete base[id]); save(); changed = true; }
     for (const id of plan.conflicts) {
       const r = remote.get(id), theirs = await fetchNote(r), mine = notes.get(id);
-      if (noteHash(theirs) === noteHash(mine)) { base[id] = { rev: r.rev, ref: r.ref, hash: noteHash(mine), atts: theirs.attachments.map(a => attFile(id, a.name)) }; save(); continue; }
+      // Uguali nella sostanza (stesso testo, stessi dati): nessuna domanda, si tiene quella del dispositivo.
+      if (noteHash(theirs) === noteHash(mine) || sameContent(theirs, mine)) { base[id] = { rev: r.rev, ref: r.ref, hash: noteHash(mine), atts: theirs.attachments.map(a => attFile(id, a.name)) }; save(); continue; }
       const choice = await onConflict({ local: mine, remote: theirs, provider: p });
       if (choice === "remote") await keep(theirs, r);
       else if (choice === "local") await upload(mine);

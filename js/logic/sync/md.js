@@ -1,4 +1,6 @@
 // Una nota = un file .md con intestazione (R-DATI-02), leggibile anche senza l'app. Logica pura.
+import { markdownToHtml } from "../md-render.js";
+import { htmlToMarkdown } from "../import/html-md.js";
 // Nome del file: «Titolo [id].md»; allegati accanto: «id~nome». Intestazione YAML con valori JSON (YAML valido).
 const FIELDS = ["id", "title", "notebook", "tags", "pinned", "archived", "color", "bg", "format", "trashed", "created", "updated", "source", "attachments"];
 
@@ -57,3 +59,13 @@ export function hash(s) {
   return h >>> 0;
 }
 export const noteHash = n => hash(noteToMd({ ...n, attachments: (n.attachments || []).map(a => ({ name: a.name, mime: a.mime })) }));
+
+/** Stesso contenuto anche se le date di modifica sono diverse e il Markdown è scritto in modo un po' diverso
+ *  (es. riga vuota prima di un elenco, «*» invece di «-»): serve a non chiedere «quale tieni?» per due note uguali. */
+export function sameContent(a, b) {
+  const canon = n => {
+    const body = n.format === "html" ? n.body : htmlToMarkdown(markdownToHtml(n.body || ""));
+    return noteToMd({ ...n, body, created: 0, updated: 0, attachments: (n.attachments || []).map(x => ({ name: x.name, mime: x.mime })) });
+  };
+  return canon(a) === canon(b);
+}

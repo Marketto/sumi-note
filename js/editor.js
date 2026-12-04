@@ -19,6 +19,7 @@ export function setupEditor({ t, onClose }) {
   const dlg = $("#noteDlg"), body = $("#noteBody"), title = $("#noteTitle"), file = $("#edFile");
   const ed = dlg.querySelector(".ed"), sheet = $("#edSheet"), bgFile = $("#edBgFile");
   let note = null, atts = [], urls = [], color = "", bg = "", pinned = false, archived = false;
+  let dirty = false; // true appena l'utente cambia qualcosa: se no, alla chiusura la nota resta identica (niente riscrittura del Markdown)
   let format = "", mode = "visual"; // format: "" = Markdown, "html"; mode: "visual" | "md" | "html" (codice)
   const code = $("#edCode"), modeSheet = $("#edModeSheet"), mmDlg = $("#mmDlg"), mmCode = $("#mmCode"), mmView = $("#mmView");
   const pinBtn = $("#edPin"), archBtn = $("#edArchive"), nbIn = $("#noteNb"), tagsIn = $("#noteTags");
@@ -75,7 +76,7 @@ export function setupEditor({ t, onClose }) {
   }
   const caretLi = () => { let n = getSelection()?.anchorNode; while (n && n !== body && n.nodeName !== "LI") n = n.parentNode; return n?.nodeName === "LI" && n.parentElement?.matches("ul.checklist") ? n : null; };
   const place = (node, end = false) => { const r = document.createRange(); r.selectNodeContents(node); r.collapse(!end); getSelection().removeAllRanges(); getSelection().addRange(r); };
-  const toggle = li => { li.dataset.checked = String(li.dataset.checked !== "true"); if (li.dataset.checked === "true") li.parentElement.append(li); };
+  const toggle = li => { dirty = true; li.dataset.checked = String(li.dataset.checked !== "true"); if (li.dataset.checked === "true") li.parentElement.append(li); };
 
   /** HTML dell'editor pulito per salvarlo: immagini «att:nome», diagrammi come <pre data-lang="mermaid">, voci vuote tolte. */
   function cleanHtml() {
@@ -173,6 +174,7 @@ export function setupEditor({ t, onClose }) {
     body.hidden = false; code.hidden = true; code.value = "";
     dlg.querySelectorAll(".ed-tools [data-tool]").forEach(b => (b.disabled = false));
     fill(n?.body || "", format);
+    dirty = false;
     $("#noteDel").hidden = isNew;
     dlg.returnValue = "";
     dlg.showModal();
@@ -202,6 +204,9 @@ export function setupEditor({ t, onClose }) {
     requestAnimationFrame(() => { const n = caretLi(); if (n && n !== li) n.dataset.checked = "false"; });
   });
   body.addEventListener("input", normalize);
+  for (const el of [body, title, code, nbIn, tagsIn]) el.addEventListener("input", () => (dirty = true));
+  dlg.addEventListener("click", e => { if (e.target.closest("[data-tool], .swatch, #edPin, #edArchive, #edBgDel, [data-mode], #mmOk, #mmDel")) dirty = true; }, true);
+  for (const f of [file, bgFile]) f.addEventListener("change", () => (dirty = true));
   // Incolla come testo semplice: niente stili o script da altre pagine.
   body.addEventListener("paste", e => {
     const text = e.clipboardData?.getData("text/plain");
@@ -272,7 +277,7 @@ export function setupEditor({ t, onClose }) {
   dlg.addEventListener("close", () => {
     const n = note, how = dlg.returnValue;
     note = null;
-    const md = how === "delete" ? "" : current();
+    const md = how === "delete" ? "" : !dirty && n ? n.body : current();
     // Allegati che non compaiono più nel testo: tolti (es. foto cancellata).
     const used = atts.filter(a => a.name === bg || md.includes(`att:${encodeURI(a.name)}`) || !/^image\//.test(a.mime));
     const out = { note: n, how, title: title.value, body: md, format, attachments: used, color, bg, pinned, archived, notebook: cleanNotebook(nbIn.value), tags: parseTags(tagsIn.value) };

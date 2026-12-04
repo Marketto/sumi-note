@@ -49,3 +49,11 @@ test("nota salvata prima dei campi nuovi (bg, format, trashed): stessa impronta 
   assert.equal(hash2(fromMd2(toMd2(old), "T.md", 0)), hash2(old));
   assert.equal(hash2({ ...old, trashed: 0, bg: "", format: "" }), hash2(old));
 });
+
+import { sameContent } from "../js/logic/sync/md.js";
+test("stesso contenuto: date diverse e Markdown scritto in modo diverso non contano", () => {
+  const a = { id: "x", title: "Locali", body: "Primavalle:\n- Pizzeria", notebook: "", tags: [], created: 1, updated: 1, attachments: [] };
+  assert.ok(sameContent(a, { ...a, body: "Primavalle:\n\n- Pizzeria", updated: 99 }));
+  assert.ok(!sameContent(a, { ...a, body: "Primavalle:\n\n- Pizzeria al taglio" }));
+  assert.ok(!sameContent(a, { ...a, notebook: "Roma" }));
+});
