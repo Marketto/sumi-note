@@ -2,6 +2,10 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.2.2
+- Evernote: «Collega Evernote» usa il nuovo accesso ufficiale di Evernote (per i piani che lo includono); per gli altri resta il file .enex.
+- Privacy aggiornata.
+
 ## 0.2.1
 - Google Keep, modo veloce: seleziona le note, «Copia in Documenti Google» e prendi il documento da Google Drive.
 - Da Android: in Keep (o in altre app) «Invia» → Sumi Note aggiunge subito la nota.

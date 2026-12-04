@@ -135,7 +135,7 @@
   "mascot.ev.syncOn": "Ligado! As tuas notas viajam agora contigo.|Feito! Mantenho as tuas notas iguais em todo o lado.|Viva, uma cópia segura na tua nuvem!",
   "imp.fromPhone": "escolher um ficheiro do telemóvel",
   "imp.pickFile": "Escolher o ficheiro",
-  "imp.en.step1": "Inicie sessão na sua conta Evernote e permita que o Sumi leia as suas notas: trago-as todas para aqui, com cadernos, etiquetas e anexos.",
+  "imp.en.step1": "Inicie sessão na sua conta Evernote e permita que o Sumi leia as suas notas: trago-as para aqui com cadernos, etiquetas e anexos. Funciona com planos do Evernote que incluem acesso por aplicações (MCP).",
   "imp.en.connect": "Ligar o Evernote",
   "imp.en.connected": "✓ ligado",
   "imp.en.connectedLast": "✓ ligado · última importação {date}",
@@ -168,5 +168,8 @@
   "imp.kd.full": "Trazer também etiquetas e anexos (Takeout)",
   "imp.kd.note": "Forma rápida: vêm os títulos, os textos e as listas; as etiquetas, as cores e as datas ficam no Keep.",
   "imp.kd.share": "No Android também pode enviar uma nota a partir do Keep: Partilhar → Sumi Note (com a Sumi instalada).",
-  "imp.shared": "Nota adicionada a partir de outra aplicação."
+  "imp.shared": "Nota adicionada a partir de outra aplicação.",
+  "imp.en.plan": "O seu plano do Evernote não permite acesso por aplicações: exporte um ficheiro .enex e escolha-o aqui.",
+  "imp.en.diag": "Copiar detalhes técnicos (sem o texto das suas notas)",
+  "imp.en.copied": "Detalhes copiados."
 }

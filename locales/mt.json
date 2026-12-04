@@ -135,7 +135,7 @@
   "mascot.ev.syncOn": "Imqabbad! In-noti tiegħek issa jivvjaġġaw miegħek.|Lest! Inżomm in-noti tiegħek l-istess kullimkien.|Evviva, kopja sigura fil-cloud tiegħek!",
   "imp.fromPhone": "agħżel fajl mit-telefon",
   "imp.pickFile": "Agħżel il-fajl",
-  "imp.en.step1": "Idħol fil-kont Evernote tiegħek u ħalli lil Sumi jaqra n-noti tiegħek: se nġibhom kollha hawn, bin-notebooks, it-tags u l-annessi.",
+  "imp.en.step1": "Idħol fil-kont tiegħek ta’ Evernote u ħalli lil Sumi taqra n-noti tiegħek: se nġibhom hawn bin-notebooks, it-tags u l-annessi. Taħdem mal-pjanijiet ta’ Evernote li jinkludu aċċess għall-app (MCP).",
   "imp.en.connect": "Qabbad Evernote",
   "imp.en.connected": "✓ marbut",
   "imp.en.connectedLast": "✓ marbut · l-aħħar importazzjoni {date}",
@@ -168,5 +168,8 @@
   "imp.kd.full": "Ġib ukoll it-tikketti u l-annessi (Takeout)",
   "imp.kd.note": "Mod mgħaġġel: jiġu t-titli, it-testi u l-listi; it-tikketti, il-kuluri u d-dati jibqgħu f’Keep.",
   "imp.kd.share": "Minn Android tista’ wkoll tibgħat nota minn Keep: Aqsam → Sumi Note (b’Sumi installata).",
-  "imp.shared": "Nota miżjuda minn app oħra."
+  "imp.shared": "Nota miżjuda minn app oħra.",
+  "imp.en.plan": "Il-pjan tiegħek ta’ Evernote ma jippermettix aċċess għall-app: esporta fajl .enex u agħżlu hawn.",
+  "imp.en.diag": "Ikkopja d-dettalji tekniċi (mingħajr it-test tan-noti tiegħek)",
+  "imp.en.copied": "Id-dettalji ġew ikkupjati."
 }

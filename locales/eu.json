@@ -135,7 +135,7 @@
   "mascot.ev.syncOn": "Konektatuta! Zure oharrak zurekin bidaiatzen dute orain.|Eginda! Zure oharrak toki guztietan berdin mantenduko ditut.|Hori da, kopia seguru bat zure hodeian!",
   "imp.fromPhone": "aukeratu fitxategi bat telefonotik",
   "imp.pickFile": "Aukeratu fitxategia",
-  "imp.en.step1": "Hasi saioa zure Evernote kontuan eta baimendu Sumi-k zure oharrak irakurtzea: denak ekarriko ditut hona, koadernoekin, etiketekin eta eranskinekin.",
+  "imp.en.step1": "Hasi saioa zure Evernote kontuan eta baimendu Sumi-k zure oharrak irakurtzea: denak ekarriko ditut hona, koadernoekin, etiketekin eta eranskinekin. Aplikaziorako sarbidea barne hartzen duten Evernote planekin funtzionatzen du (MCP).",
   "imp.en.connect": "Konektatu Evernote",
   "imp.en.connected": "✓ konektatuta",
   "imp.en.connectedLast": "✓ konektatuta · azken inportazioa {date}",
@@ -168,5 +168,8 @@
   "imp.kd.full": "Ekarri etiketak eta eranskinak ere (Takeout)",
   "imp.kd.note": "Bide azkarra: tituluak, testua eta zerrendak etortzen dira; etiketak, koloreak eta datak Keepen geratzen dira.",
   "imp.kd.share": "Android-en ohar bat Keepetik bidal dezakezu: Bidali → Sumi Note (Sumi instalatuta badago).",
-  "imp.shared": "Oharra beste aplikazio batetik gehitu da."
+  "imp.shared": "Oharra beste aplikazio batetik gehitu da.",
+  "imp.en.plan": "Zure Evernote planak ez du aplikaziorako sarbiderik onartzen: esportatu .enex fitxategi bat eta aukeratu hemen.",
+  "imp.en.diag": "Kopiatu xehetasun teknikoak (zure oharren testurik gabe)",
+  "imp.en.copied": "Xehetasunak kopiatu dira."
 }

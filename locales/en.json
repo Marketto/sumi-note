@@ -135,7 +135,7 @@
   "mascot.ev.syncOn": "Connected! Your notes travel with you now.|Done! I'll keep your notes the same everywhere.|Hooray, a safe copy in your cloud!",
   "imp.fromPhone": "pick a file from your phone",
   "imp.pickFile": "Choose the file",
-  "imp.en.step1": "Sign in to your Evernote account and allow Sumi to read your notes: I'll bring them all here, with notebooks, tags and attachments.",
+  "imp.en.step1": "Sign in to your Evernote account and allow Sumi to read your notes: I'll bring them here with notebooks, tags and attachments. It works with Evernote plans that include app access (MCP).",
   "imp.en.connect": "Connect Evernote",
   "imp.en.connected": "✓ connected",
   "imp.en.connectedLast": "✓ connected · last import {date}",
@@ -168,5 +168,8 @@
   "imp.kd.full": "Also bring labels and attachments (Takeout)",
   "imp.kd.note": "Quick way: titles, text and lists come over; labels, colours and dates stay in Keep.",
   "imp.kd.share": "On Android you can also send a note from Keep: Send → Sumi Note (with Sumi installed).",
-  "imp.shared": "Note added from another app."
+  "imp.shared": "Note added from another app.",
+  "imp.en.plan": "Your Evernote plan doesn't allow app access: export an .enex file and choose it here.",
+  "imp.en.diag": "Copy technical details (without your notes' text)",
+  "imp.en.copied": "Details copied."
 }

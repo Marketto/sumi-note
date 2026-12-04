@@ -135,7 +135,7 @@
   "mascot.ev.syncOn": "Ühendatud! Sinu märkmed reisivad nüüd sinuga.|Valmis! Hoian sinu märkmed kõikjal samasugused.|Hurraa, turvaline koopia sinu pilves!",
   "imp.fromPhone": "vali fail telefonist",
   "imp.pickFile": "Vali fail",
-  "imp.en.step1": "Logi sisse oma Evernote'i kontole ja luba Sumil märkmeid lugeda: toon need kõik siia, koos märkmikute, siltide ja manustega.",
+  "imp.en.step1": "Logi sisse oma Evernote'i kontole ja luba Sumil märkmeid lugeda: toon need kõik siia, koos märkmikute, siltide ja manustega. See töötab Evernote'i paketiga, mis sisaldab rakenduse juurdepääsu (MCP).",
   "imp.en.connect": "Ühenda Evernote",
   "imp.en.connected": "✓ ühendatud",
   "imp.en.connectedLast": "✓ ühendatud · viimane import {date}",
@@ -168,5 +168,8 @@
   "imp.kd.full": "Too ka sildid ja manused (Takeout)",
   "imp.kd.note": "Kiire viis: pealkirjad, tekst ja loendid tulevad üle; sildid, värvid ja kuupäevad jäävad Keepi.",
   "imp.kd.share": "Androidis saad märkme saata ka otse Keepist: Saada → Sumi Note (kui Sumi on paigaldatud).",
-  "imp.shared": "Märge lisatud teisest rakendusest."
+  "imp.shared": "Märge lisatud teisest rakendusest.",
+  "imp.en.plan": "Sinu Evernote'i pakett ei luba rakenduse juurdepääsu: ekspordi .enex-fail ja vali see siin.",
+  "imp.en.diag": "Kopeeri tehnilised üksikasjad (ilma märkmete tekstita)",
+  "imp.en.copied": "Üksikasjad kopeeritud."
 }

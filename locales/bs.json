@@ -135,7 +135,7 @@
   "mascot.ev.syncOn": "Povezano! Tvoje bilješke sada putuju s tobom.|Gotovo! Držat ću tvoje bilješke istim svugdje.|Juhu, sigurna kopija u tvom oblaku!",
   "imp.fromPhone": "odaberi datoteku s telefona",
   "imp.pickFile": "Odaberi datoteku",
-  "imp.en.step1": "Prijavi se na svoj Evernote račun i dopusti Sumi da čita tvoje bilješke: donijet ću ih sve ovamo, s bilježnicama, oznakama i prilozima.",
+  "imp.en.step1": "Prijavi se na svoj Evernote račun i dozvoli Sumi da čita tvoje bilješke: donijet ću ih ovdje s bilježnicama, oznakama i prilozima. Radi s Evernote paketima koji uključuju pristup za aplikacije (MCP).",
   "imp.en.connect": "Poveži Evernote",
   "imp.en.connected": "✓ povezano",
   "imp.en.connectedLast": "✓ povezano · zadnji uvoz {date}",
@@ -168,5 +168,8 @@
   "imp.kd.full": "Prenesi i oznake i priloge (Takeout)",
   "imp.kd.note": "Brz način: stižu naslovi, tekstovi i liste; oznake, boje i datumi ostaju u Keepu.",
   "imp.kd.share": "Na Androidu možeš i poslati bilješku iz Keepa: Podijeli → Sumi Note (uz instaliranu Sumi).",
-  "imp.shared": "Bilješka dodana iz druge aplikacije."
+  "imp.shared": "Bilješka dodana iz druge aplikacije.",
+  "imp.en.plan": "Tvoj Evernote paket ne dozvoljava pristup za aplikacije: izvezi .enex datoteku i odaberi je ovdje.",
+  "imp.en.diag": "Kopiraj tehničke detalje (bez teksta bilješki)",
+  "imp.en.copied": "Detalji su kopirani."
 }

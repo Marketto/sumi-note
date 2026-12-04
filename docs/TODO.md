@@ -18,8 +18,8 @@
 - [x] Sincronizzazione con Dropbox e Google Drive (P1 + P5 + P8): `js/sync/`, logica in `js/logic/sync/`, test con cloud finto. Da provare sui servizi veri dopo la prima pubblicazione.
 - [ ] Ripristino da backup con sync attiva: le note non presenti nel backup vengono tolte anche dal cloud (finiscono nel cestino del servizio). Valutare un avviso.
 - [x] 42 lingue e testi legali tradotti (2026-12-03).
-- [x] Ponte Evernote (`worker/`) con pubblicazione da GitHub Actions; test. In attesa di chiave Evernote e segreti Cloudflare (docs/EVERNOTE.md).
-- [x] Client Evernote (Thrift via ponte, testato con risposte finte) e guide per servizio (P2 + P3). Da provare con un account vero dopo chiave e ponte.
+- [x] Ponte Evernote (`worker/`) rifatto come semplice inoltro per l'accesso MCP ufficiale (nessun segreto Evernote). Servono solo i segreti Cloudflare e la variabile EVERNOTE_PROXY_URL (docs/EVERNOTE.md).
+- [x] Client Evernote MCP (provato con un Evernote simulato: registrazione, accesso, SSE, ricerca a pagine, note e allegati) e guide per servizio (P2 + P3). Da provare con un account vero: gli schemi reali degli strumenti si vedono solo lì.
 - [ ] Privacy: ponte Evernote in 42 lingue prima di attivare l'import diretto.
 - [x] Keep da Drive (Google Picker) e guida Apple. Servono le variabili GOOGLE_API_KEY e APPLE_SHORTCUT_URL (docs/CLOUD.md, docs/APPLE.md).
 - [x] Keep veloce con «Copia in Documenti Google» e condivisione da Android (0.2.1). Da verificare con un documento vero come Google separa le note (titoli? linee?): se si dividono male, sistemare `keep-doc.js`.

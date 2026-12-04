@@ -135,7 +135,7 @@
   "mascot.ev.syncOn": "Tengt! Minnismiðarnir þínir ferðast nú með þér.|Búið! Ég held minnismiðunum þínum eins alls staðar.|Húrra, öruggt afrit í skýinu þínu!",
   "imp.fromPhone": "velja skrá úr símanum",
   "imp.pickFile": "Velja skrána",
-  "imp.en.step1": "Skráðu þig inn á Evernote-reikninginn þinn og leyfðu Sumi að lesa glósurnar þínar: ég flyt þær allar hingað, með minnisbókum, merkjum og viðhengjum.",
+  "imp.en.step1": "Skráðu þig inn á Evernote-reikninginn þinn og leyfðu Sumi að lesa glósurnar þínar: ég flyt þær allar hingað, með minnisbókum, merkjum og viðhengjum. Þetta virkar með Evernote-áskriftum sem innihalda aðgang fyrir öpp (MCP).",
   "imp.en.connect": "Tengja Evernote",
   "imp.en.connected": "✓ tengt",
   "imp.en.connectedLast": "✓ tengt · síðasti innflutningur {date}",
@@ -168,5 +168,8 @@
   "imp.kd.full": "Flytja líka merki og viðhengi (Takeout)",
   "imp.kd.note": "Fljótleg leið: titlar, texti og listar flytjast; merki, litir og dagsetningar verða eftir í Keep.",
   "imp.kd.share": "Í Android geturðu líka sent minnismiða úr Keep: Senda → Sumi Note (ef Sumi er uppsett).",
-  "imp.shared": "Minnismiða bætt við úr öðru appi."
+  "imp.shared": "Minnismiða bætt við úr öðru appi.",
+  "imp.en.plan": "Evernote-áskriftin þín leyfir ekki aðgang fyrir öpp: fluttu út .enex skrá og veldu hana hér.",
+  "imp.en.diag": "Afrita tæknilegar upplýsingar (án texta minnismiðanna þinna)",
+  "imp.en.copied": "Upplýsingar afritaðar."
 }

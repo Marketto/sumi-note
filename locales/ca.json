@@ -135,7 +135,7 @@
   "mascot.ev.syncOn": "Connectat! Les teves notes viatgen amb tu.|Fet! Tindré les teves notes iguals a tot arreu.|Visca, una còpia segura al teu núvol!",
   "imp.fromPhone": "tria un fitxer del telèfon",
   "imp.pickFile": "Tria el fitxer",
-  "imp.en.step1": "Inicia la sessió al teu compte d'Evernote i permet que Sumi llegeixi les teves notes: les portaré totes aquí, amb llibretes, etiquetes i adjunts.",
+  "imp.en.step1": "Inicia la sessió al teu compte d'Evernote i autoritza Sumi a llegir les teves notes: les porto aquí amb llibretes, etiquetes i adjunts. Funciona amb els plans d'Evernote que inclouen accés per a aplicacions (MCP).",
   "imp.en.connect": "Connecta Evernote",
   "imp.en.connected": "✓ connectat",
   "imp.en.connectedLast": "✓ connectat · última importació {date}",
@@ -168,5 +168,8 @@
   "imp.kd.full": "Porta també etiquetes i adjunts (Takeout)",
   "imp.kd.note": "Manera ràpida: arriben títols, textos i llistes; les etiquetes, els colors i les dates es queden a Keep.",
   "imp.kd.share": "Des d'Android també pots enviar una nota de Keep: Comparteix → Sumi Note (amb Sumi instal·lada).",
-  "imp.shared": "Nota afegida des d'una altra aplicació."
+  "imp.shared": "Nota afegida des d'una altra aplicació.",
+  "imp.en.plan": "El teu pla d'Evernote no permet l'accés per a aplicacions: exporta un fitxer .enex i tria'l aquí.",
+  "imp.en.diag": "Copia els detalls tècnics (sense el text de les notes)",
+  "imp.en.copied": "Detalls copiats."
 }

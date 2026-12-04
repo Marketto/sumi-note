@@ -135,7 +135,7 @@
   "mascot.ev.syncOn": "Anslutet! Dina anteckningar följer med dig nu.|Klart! Jag håller dina anteckningar likadana överallt.|Hurra, en trygg kopia i ditt moln!",
   "imp.fromPhone": "välj en fil från telefonen",
   "imp.pickFile": "Välj filen",
-  "imp.en.step1": "Logga in på ditt Evernote-konto och låt Sumi läsa dina anteckningar: jag tar hit allt, med anteckningsböcker, taggar och bilagor.",
+  "imp.en.step1": "Logga in på ditt Evernote-konto och låt Sumi läsa dina anteckningar: jag hämtar dem hit med anteckningsböcker, taggar och bilagor. Det fungerar med Evernote-planer som inkluderar appåtkomst (MCP).",
   "imp.en.connect": "Anslut Evernote",
   "imp.en.connected": "✓ ansluten",
   "imp.en.connectedLast": "✓ ansluten · senaste import {date}",
@@ -168,5 +168,8 @@
   "imp.kd.full": "Ta med även etiketter och bilagor (Takeout)",
   "imp.kd.note": "Snabbt sätt: rubriker, texter och listor följer med; etiketter, färger och datum blir kvar i Keep.",
   "imp.kd.share": "På Android kan du också skicka en anteckning från Keep: Skicka → Sumi Note (med Sumi installerad).",
-  "imp.shared": "Anteckning tillagd från en annan app."
+  "imp.shared": "Anteckning tillagd från en annan app.",
+  "imp.en.plan": "Din Evernote-plan tillåter inte appåtkomst: exportera en .enex-fil och välj den här.",
+  "imp.en.diag": "Kopiera tekniska detaljer (utan texten i dina anteckningar)",
+  "imp.en.copied": "Detaljerna har kopierats."
 }

@@ -48,7 +48,7 @@ export function setupImport({ existing, save, say, track = () => {} }) {
         acts.push(btn(t("imp.en.again"), () => importEvernote()), btn(t("imp.en.disconnect"), () => { evernote.disconnect(); toast(t("imp.en.disconnected")); paintStates(); guide.close(); }, true));
       } else if (evernote.available()) {
         steps.push(t("imp.en.step1"));
-        acts.push(btn(t("imp.en.connect"), () => evernote.connect()));
+        acts.push(btn(t("imp.en.connect"), async () => { try { await evernote.connect(); } catch { toast(t("imp.en.fail")); showDiag(); } }));
       } else {
         steps.push(t("imp.enx.step1"), t("imp.enx.step2"));
         acts.push(btn(t("imp.pickFile"), () => { guide.close(); pickFiles("evernote"); }));
@@ -110,7 +110,9 @@ export function setupImport({ existing, save, say, track = () => {} }) {
     } catch (e) {
       prog.textContent = "";
       if (e.message === "evernote-auth") { evernote.disconnect(); paintStates(); toast(t("imp.en.expired")); }
+      else if (e.message === "evernote-plan") toast(t("imp.en.plan"));
       else toast(t("imp.en.fail"));
+      showDiag();
       say("importFail", "think");
     } finally {
       busy = false;
@@ -118,11 +120,20 @@ export function setupImport({ existing, save, say, track = () => {} }) {
     }
   }
 
-  // Ritorno dal ponte dopo «Collega Evernote»: si parte subito con l'import.
-  const back = evernote.finish();
-  if (back === true) { say("syncOn", "wow"); openGuide("evernote", { autoStart: true }); }
-  else if (back === false) toast(t("imp.en.fail"));
+  // Ritorno da Evernote dopo «Collega Evernote»: si parte subito con l'import.
+  evernote.finish().then(back => {
+    if (back === true) { say("syncOn", "wow"); openGuide("evernote", { autoStart: true }); }
+    else if (back === false) { toast(t("imp.en.fail")); openGuide("evernote"); showDiag(); }
+    paintStates();
+  });
   paintStates();
+
+  // Dettagli tecnici (senza testo delle note) da copiare e mandare allo sviluppatore se Evernote risponde in modo inatteso.
+  function showDiag() {
+    const b = el("button", { type: "button", className: "link", textContent: t("imp.en.diag") });
+    b.onclick = async () => { try { await navigator.clipboard.writeText(evernote.diagnostics()); toast(t("imp.en.copied")); } catch {} };
+    $("#guideAlt").append(el("br"), b);
+  }
 
   // ---- File (dal telefono o da Drive) ----
   input.onchange = async () => {

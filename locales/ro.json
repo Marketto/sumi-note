@@ -135,7 +135,7 @@
   "mascot.ev.syncOn": "Conectat! Notițele tale călătoresc acum cu tine.|Gata! Voi păstra notițele la fel peste tot.|Ura, o copie sigură în cloudul tău!",
   "imp.fromPhone": "alege un fișier de pe telefon",
   "imp.pickFile": "Alege fișierul",
-  "imp.en.step1": "Conectează-te la contul Evernote și permite-i lui Sumi să-ți citească notițele: le aduc pe toate aici, cu caiete, etichete și atașamente.",
+  "imp.en.step1": "Conectează-te la contul Evernote și permite-i lui Sumi să-ți citească notițele: le aduc aici cu tot cu caiete, etichete și atașamente. Merge cu planurile Evernote care includ accesul pentru aplicații (MCP).",
   "imp.en.connect": "Conectează Evernote",
   "imp.en.connected": "✓ conectat",
   "imp.en.connectedLast": "✓ conectat · ultimul import {date}",
@@ -168,5 +168,8 @@
   "imp.kd.full": "Adu și etichetele și atașamentele (Takeout)",
   "imp.kd.note": "Mod rapid: vin titlurile, textele și listele; etichetele, culorile și datele rămân în Keep.",
   "imp.kd.share": "Pe Android poți trimite și o notiță din Keep: Trimite → Sumi Note (cu Sumi instalată).",
-  "imp.shared": "Notiță adăugată dintr-o altă aplicație."
+  "imp.shared": "Notiță adăugată dintr-o altă aplicație.",
+  "imp.en.plan": "Planul tău Evernote nu permite accesul aplicațiilor: exportă un fișier .enex și alege-l aici.",
+  "imp.en.diag": "Copiază detaliile tehnice (fără textul notițelor tale)",
+  "imp.en.copied": "Detaliile au fost copiate."
 }

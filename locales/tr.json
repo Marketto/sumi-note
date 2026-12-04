@@ -135,7 +135,7 @@
   "mascot.ev.syncOn": "Bağlandı! Notların artık seninle birlikte geziyor.|Tamam! Notlarını her yerde aynı tutacağım.|Yaşasın, bulutunda güvenli bir kopya!",
   "imp.fromPhone": "telefonundan bir dosya seç",
   "imp.pickFile": "Dosyayı seç",
-  "imp.en.step1": "Evernote hesabına giriş yap ve Sumi’nin notlarını okumasına izin ver: hepsini defterler, etiketler ve eklerle buraya getiririm.",
+  "imp.en.step1": "Evernote hesabınıza giriş yapın ve Sumi'nin notlarınızı okumasına izin verin: onları defterleri, etiketleri ve ekleriyle buraya getiririm. Uygulama erişimi (MCP) içeren Evernote planlarıyla çalışır.",
   "imp.en.connect": "Evernote’u bağla",
   "imp.en.connected": "✓ bağlandı",
   "imp.en.connectedLast": "✓ bağlandı · son içe aktarma {date}",
@@ -168,5 +168,8 @@
   "imp.kd.full": "Etiketleri ve ekleri de getir (Takeout)",
   "imp.kd.note": "Hızlı yol: başlıklar, metinler ve listeler gelir; etiketler, renkler ve tarihler Keep'te kalır.",
   "imp.kd.share": "Android'de Keep'ten bir not da gönderebilirsiniz: Gönder → Sumi Note (Sumi yüklüyse).",
-  "imp.shared": "Not başka bir uygulamadan eklendi."
+  "imp.shared": "Not başka bir uygulamadan eklendi.",
+  "imp.en.plan": "Evernote planınız uygulama erişimine izin vermiyor: bir .enex dosyası dışa aktarın ve burada seçin.",
+  "imp.en.diag": "Teknik ayrıntıları kopyala (notlarınızın metni olmadan)",
+  "imp.en.copied": "Ayrıntılar kopyalandı."
 }

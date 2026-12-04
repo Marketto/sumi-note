@@ -135,7 +135,7 @@
   "mascot.ev.syncOn": "Tilsluttet! Dine noter rejser nu med dig.|Færdig! Jeg holder dine noter ens overalt.|Hurra, en sikker kopi i din sky!",
   "imp.fromPhone": "vælg en fil fra din telefon",
   "imp.pickFile": "Vælg filen",
-  "imp.en.step1": "Log ind på din Evernote-konto og lad Sumi læse dine noter: jeg henter dem alle hertil, med notesbøger, tags og bilag.",
+  "imp.en.step1": "Log ind på din Evernote-konto og giv Sumi lov til at læse dine noter: jeg henter dem hertil med notesbøger, mærker og vedhæftede filer. Det virker med Evernote-abonnementer, der inkluderer adgang for apps (MCP).",
   "imp.en.connect": "Forbind Evernote",
   "imp.en.connected": "✓ forbundet",
   "imp.en.connectedLast": "✓ forbundet · seneste import {date}",
@@ -168,5 +168,8 @@
   "imp.kd.full": "Tag også etiketter og vedhæftede filer med (Takeout)",
   "imp.kd.note": "Hurtig måde: titler, tekster og lister kommer med; etiketter, farver og datoer bliver i Keep.",
   "imp.kd.share": "På Android kan du også sende en note fra Keep: Del → Sumi Note (med Sumi installeret).",
-  "imp.shared": "Note tilføjet fra en anden app."
+  "imp.shared": "Note tilføjet fra en anden app.",
+  "imp.en.plan": "Dit Evernote-abonnement tillader ikke adgang for apps: eksportér en .enex-fil og vælg den her.",
+  "imp.en.diag": "Kopiér tekniske detaljer (uden teksten i dine noter)",
+  "imp.en.copied": "Detaljer kopieret."
 }

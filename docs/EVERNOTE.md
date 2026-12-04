@@ -1,22 +1,17 @@
-# Ponte per Evernote (worker/)
+# Evernote in Sumi Note
 
-Evernote non ha un accesso possibile da una pagina web senza server (OAuth 1.0a con chiave segreta, chiamate senza CORS).
-Per l'import diretto c'è quindi un piccolo **Cloudflare Worker**, unica eccezione alla regola R20 (decisa il 2026-12-03):
-custodisce la chiave segreta, fa l'accesso e inoltra le chiamate dell'app a Evernote. **Non salva niente**: nessun archivio,
-nessun log del contenuto; il token dell'utente torna all'app nel frammento `#` dell'indirizzo e resta sul dispositivo.
+## Due vie
+1. **File `.enex`** (tutti i piani, anche gratis): Evernote sul computer → taccuino → Esporta → ENEX; in Sumi «scegli il file» o «Prendi da Google Drive». Logica: `js/logic/import/evernote.js`.
+2. **Accesso diretto** (2026-12-04): l'API classica (EDAM, OAuth 1.0a, chiavi su richiesta) è **deprecata**. Evernote offre un accesso ufficiale nuovo, il **server MCP** `https://mcp.evernote.com/mcp` con **OAuth 2.0 + registrazione automatica dell'app** (RFC 7591, nessuna chiave da chiedere). Secondo fonti non ufficiali è in beta e **solo per i piani a pagamento**: per i piani gratuiti resta la via 1.
 
-## Pezzi
-- `worker/src/index.js` — `/evernote/start`, `/evernote/callback`, `/evernote/edam` (inoltro solo verso `*.evernote.com/shard/…/notestore`, solo dall'origine dell'app).
-- `worker/src/oauth1.js` — firma HMAC-SHA1 e segreto temporaneo cifrato in un cookie (15 minuti). Test: `tests/worker.test.mjs`.
-- `worker/wrangler.toml` — nome `sumi-note-evernote`, `EVERNOTE_HOST` (`sandbox.evernote.com` per le prove), `ALLOWED_ORIGIN`.
-- `.github/workflows/worker.yml` — test e pubblicazione a ogni push in `worker/` o a mano (*Actions › Ponte Evernote › Run workflow*). Senza segreti non pubblica e lo dice.
+## Come funziona l'accesso diretto
+- Metadati: `https://mcp.evernote.com/.well-known/oauth-protected-resource` → server `https://accounts.evernote.com` (`/auth/register`, `/auth/authorize`, `/auth/token`, `/auth/revoke`), PKCE S256, client pubblico (`token_endpoint_auth_method: none`), ambiti `read create write delete` (Sumi chiede solo `read`).
+- Evernote **non accetta chiamate dirette dalle pagine web** (niente CORS su `/mcp` e `/auth/register`): passano dal **ponte** `worker/` (Cloudflare Worker), che inoltra solo verso quei 4 indirizzi, senza segreti, senza salvare né leggere niente.
+- App: `js/import/evernote.js` (registrazione per dispositivo, accesso, sessione MCP, `search_notes` → `get_note` → `get_attachment`), logica testata in `js/logic/import/evernote-mcp.js`. Gli argomenti degli strumenti si adattano allo schema letto da `tools/list`.
+- Se qualcosa non torna, nella guida c'è «Copia i dettagli tecnici»: nomi e tipi dei campi delle risposte, **senza** il testo delle note.
 
-## Da fare una volta
-1. **Chiave Evernote**: richiesta su https://dev.evernote.com (modulo, revisione manuale ~5 giorni lavorativi). Arrivano *consumer key* e *consumer secret*, attivi prima solo nel sandbox: per gli account veri va chiesta l'attivazione in produzione.
-2. **Cloudflare**: account gratuito; *My Profile › API Tokens › Create Token* con il modello **Edit Cloudflare Workers**; annota anche l'*Account ID*.
-3. **Segreti del repo** (*Settings › Secrets and variables › Actions › Secrets*): `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `EVERNOTE_CONSUMER_KEY`, `EVERNOTE_CONSUMER_SECRET`.
-4. **Pubblica**: *Actions › Ponte Evernote › Run workflow*. L'indirizzo è `https://sumi-note-evernote.<sottodominio>.workers.dev`.
-5. **Variabile del repo** `EVERNOTE_PROXY_URL` con quell'indirizzo (*Variables*): `pages.yml` lo scrive in `js/config.js`; senza, l'app non mostra «Collega Evernote».
-
-## Privacy
-Quando l'import diretto sarà attivo, privacy e condizioni (42 lingue) devono dire che le note di Evernote passano dal ponte senza essere salvate.
+## Da fare una volta (ponte)
+1. **Cloudflare**: account gratuito; *My Profile › API Tokens › Create Token* con il modello **Edit Cloudflare Workers**; annota l'*Account ID* (barra laterale di *Workers & Pages*).
+2. **Segreti del repo** (*Settings › Secrets and variables › Actions › Secrets*): `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`.
+3. **Pubblica**: *Actions › Ponte Evernote › Run workflow* (parte anche da solo a ogni modifica di `worker/`). Indirizzo: `https://sumi-note-evernote.<sottodominio>.workers.dev`.
+4. **Variabile del repo** `EVERNOTE_PROXY_URL` con quell'indirizzo: `pages.yml` lo scrive in `js/config.js`; senza, l'app propone solo il file `.enex`.

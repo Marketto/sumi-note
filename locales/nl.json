@@ -135,7 +135,7 @@
   "mascot.ev.syncOn": "Gekoppeld! Je notities reizen nu met je mee.|Klaar! Ik houd je notities overal gelijk.|Hoera, een veilige kopie in je cloud!",
   "imp.fromPhone": "kies een bestand op je telefoon",
   "imp.pickFile": "Kies het bestand",
-  "imp.en.step1": "Log in op je Evernote-account en geef Sumi toestemming je notities te lezen: ik breng ze allemaal hierheen, met notitieboeken, tags en bijlagen.",
+  "imp.en.step1": "Log in op je Evernote-account en geef Sumi toestemming je notities te lezen: ik breng ze hier naartoe, met notitieboeken, tags en bijlagen. Werkt met Evernote-abonnementen die app-toegang (MCP) bevatten.",
   "imp.en.connect": "Evernote koppelen",
   "imp.en.connected": "✓ gekoppeld",
   "imp.en.connectedLast": "✓ gekoppeld · laatste import {date}",
@@ -168,5 +168,8 @@
   "imp.kd.full": "Neem ook labels en bijlagen mee (Takeout)",
   "imp.kd.note": "Snelle manier: titels, tekst en lijsten komen mee; labels, kleuren en datums blijven in Keep.",
   "imp.kd.share": "Op Android kun je ook een notitie vanuit Keep sturen: Delen → Sumi Note (met Sumi geïnstalleerd).",
-  "imp.shared": "Notitie toegevoegd vanuit een andere app."
+  "imp.shared": "Notitie toegevoegd vanuit een andere app.",
+  "imp.en.plan": "Je Evernote-abonnement staat geen app-toegang toe: exporteer een .enex-bestand en kies het hier.",
+  "imp.en.diag": "Technische details kopiëren (zonder de tekst van je notities)",
+  "imp.en.copied": "Details gekopieerd."
 }

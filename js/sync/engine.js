@@ -115,10 +115,11 @@ export async function finishOAuth(providers) {
   if (!params.has("state")) return null;
   let pending = null;
   try { pending = JSON.parse(sessionStorage.getItem("sumi.oauth")); } catch {}
+  const p = providers.find(x => x.id === pending?.provider);
+  if (!p) return null; // ritorno di un altro servizio (es. Evernote): non è nostro
   sessionStorage.removeItem("sumi.oauth");
   history.replaceState(null, "", location.pathname + location.hash);
-  const p = providers.find(x => x.id === pending?.provider);
-  if (!p || params.get("state") !== pending.state) return null;
+  if (params.get("state") !== pending.state) return null;
   if (params.has("error") || !params.has("code")) throw Object.assign(new Error("denied"), { provider: p });
   await p.finish(params, pending);
   return p;
