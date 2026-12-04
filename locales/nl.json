@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Voeg de opdracht toe",
   "imp.apple.step1x": "Exporteer je notities als Markdown of tekst: op een Mac met een app zoals Exporter, op iPhone door de notitie te delen naar Bestanden.",
   "imp.apple.step2": "Voer hem uit: hij bewaart je notities in een bestand in de Bestanden-app.",
-  "imp.apple.step3": "Kom hier terug en kies het bestand (ook .zip)."
+  "imp.apple.step3": "Kom hier terug en kies het bestand (ook .zip).",
+  "imp.kd.step1": "Selecteer in Google Keep de notities die je wilt meenemen, desnoods alle (op de computer ga je met de muis over een notitie en klik je op ✓, op Android houd je ingedrukt).",
+  "imp.kd.step2": "Open het menu ⋮ en kies “Kopiëren naar Google Documenten”: binnen enkele seconden maakt Google een document met je notities.",
+  "imp.kd.step3": "Kom hier terug, haal het document op uit Google Drive en ik laat je de notities zien voordat ze worden opgeslagen.",
+  "imp.kd.full": "Neem ook labels en bijlagen mee (Takeout)",
+  "imp.kd.note": "Snelle manier: titels, tekst en lijsten komen mee; labels, kleuren en datums blijven in Keep.",
+  "imp.kd.share": "Op Android kun je ook een notitie vanuit Keep sturen: Delen → Sumi Note (met Sumi geïnstalleerd).",
+  "imp.shared": "Notitie toegevoegd vanuit een andere app."
 }

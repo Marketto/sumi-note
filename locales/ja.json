@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "ショートカットを追加",
   "imp.apple.step1x": "メモをMarkdownまたはテキストで書き出します。Macでは Exporter などのアプリで、iPhoneではメモを「ファイル」に共有して書き出せます。",
   "imp.apple.step2": "実行すると、メモが「ファイル」アプリのファイルに保存されます。",
-  "imp.apple.step3": "ここに戻って、ファイルを選んでください（.zipもOK）。"
+  "imp.apple.step3": "ここに戻って、ファイルを選んでください（.zipもOK）。",
+  "imp.kd.step1": "Google Keepで、取り込みたいメモを選んでください。すべて選んでも大丈夫です(パソコンではメモにカーソルを合わせて✓を押し、Androidでは長押しします)。",
+  "imp.kd.step2": "⋮メニューを開いて「Google ドキュメントにコピー」を選ぶと、数秒でGoogleがメモをまとめたドキュメントを作ります。",
+  "imp.kd.step3": "ここに戻って、Google Driveからそのドキュメントを取り込んでください。保存する前にメモをお見せします。",
+  "imp.kd.full": "ラベルと添付ファイルも取り込む(Takeout)",
+  "imp.kd.note": "かんたんな方法:タイトル、テキスト、リストを取り込みます。ラベル、色、日付はKeepに残ります。",
+  "imp.kd.share": "Androidでは、Keepからメモを送ることもできます。送信 → Sumi Note(Sumiをインストール済みの場合)。",
+  "imp.shared": "ほかのアプリからメモを追加しました。"
 }

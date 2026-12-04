@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Poți importa notițe din fișiere (.enex din Evernote, arhiva Google Takeout pentru Keep, .txt, .md sau .html din Notițe Apple): fișierele sunt citite doar pe acest dispozitiv. Dacă conectezi Evernote, aplicația îți citește notițele printr-un mic serviciu administrat de dezvoltator pe Cloudflare (Cloudflare Inc.), care păstrează cheia aplicației și transmite cererile fără a le stoca conținutul; codul tău de acces la Evernote rămâne doar pe acest dispozitiv și îl elimini cu „Deconectează Evernote” (îl poți revoca și din setările contului tău Evernote). Pentru Google Keep poți alege arhiva zip Takeout din Google Drive: aplicația vede doar fișierul pe care îl alegi. Aplicația nu accesează Google Keep sau iCloud."
+      "Poți importa notițe din fișiere (.enex din Evernote, arhiva Google Takeout pentru Keep, .txt, .md sau .html din Notițe Apple): fișierele sunt citite doar pe acest dispozitiv. Dacă conectezi Evernote, aplicația îți citește notițele printr-un mic serviciu administrat de dezvoltator pe Cloudflare (Cloudflare Inc.), care păstrează cheia aplicației și transmite cererile fără a le stoca conținutul; codul tău de acces la Evernote rămâne doar pe acest dispozitiv și îl elimini cu „Deconectează Evernote” (îl poți revoca și din setările contului tău Evernote). Pentru Google Keep poți alege, din Google Drive, documentul creat cu „Copiază în Google Docs” sau zip-ul Takeout: aplicația vede doar fișierul pe care îl alegi. Îi poți trimite lui Sumi și o notiță dintr-o altă aplicație (de exemplu cu „Trimite” pe Android): ajunge doar textul pe care îl partajezi. Aplicația nu accesează Google Keep sau iCloud."
     ],
     [
       "h",

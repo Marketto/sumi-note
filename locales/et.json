@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Lisa otsetee",
   "imp.apple.step1x": "Ekspordi märkmed Markdowni või tekstina: Macis näiteks rakendusega Exporter, iPhone'is jagades märkme rakendusse Failid.",
   "imp.apple.step2": "Käivita see: märkmed salvestatakse rakenduses Failid ühte faili.",
-  "imp.apple.step3": "Tule siia tagasi ja vali fail (ka .zip sobib)."
+  "imp.apple.step3": "Tule siia tagasi ja vali fail (ka .zip sobib).",
+  "imp.kd.step1": "Vali Google Keepis märkmed, mille tahad tuua, kasvõi kõik (arvutis vii kursor märkme kohale ja vajuta ✓, Androidis vajuta pikalt).",
+  "imp.kd.step2": "Ava menüü ⋮ ja vali „Kopeeri Google Docsi“: mõne sekundi pärast loob Google dokumendi sinu märkmetega.",
+  "imp.kd.step3": "Tule siia tagasi, võta dokument Google Drive'ist ja näitan sulle märkmeid enne salvestamist.",
+  "imp.kd.full": "Too ka sildid ja manused (Takeout)",
+  "imp.kd.note": "Kiire viis: pealkirjad, tekst ja loendid tulevad üle; sildid, värvid ja kuupäevad jäävad Keepi.",
+  "imp.kd.share": "Androidis saad märkme saata ka otse Keepist: Saada → Sumi Note (kui Sumi on paigaldatud).",
+  "imp.shared": "Märge lisatud teisest rakendusest."
 }

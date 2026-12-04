@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Dodaj skrót",
   "imp.apple.step1x": "Wyeksportuj notatki jako Markdown lub tekst: na Macu aplikacją taką jak Exporter, na iPhonie udostępniając notatkę do Plików.",
   "imp.apple.step2": "Uruchom go: zapisze notatki w pliku w aplikacji Pliki.",
-  "imp.apple.step3": "Wróć tutaj i wybierz plik (może być też .zip)."
+  "imp.apple.step3": "Wróć tutaj i wybierz plik (może być też .zip).",
+  "imp.kd.step1": "W Google Keep zaznacz notatki do przeniesienia, nawet wszystkie (na komputerze najedź na notatkę i kliknij ✓, na Androidzie przytrzymaj).",
+  "imp.kd.step2": "Otwórz menu ⋮ i wybierz „Skopiuj do Dokumentów Google”: po kilku sekundach Google utworzy dokument z Twoimi notatkami.",
+  "imp.kd.step3": "Wróć tutaj, pobierz dokument z Google Drive, a pokażę Ci notatki przed zapisaniem.",
+  "imp.kd.full": "Przenieś też etykiety i załączniki (Takeout)",
+  "imp.kd.note": "Szybki sposób: przenoszą się tytuły, teksty i listy; etykiety, kolory i daty zostają w Keep.",
+  "imp.kd.share": "Na Androidzie możesz też wysłać notatkę z Keep: Udostępnij → Sumi Note (gdy Sumi jest zainstalowana).",
+  "imp.shared": "Notatka dodana z innej aplikacji."
 }

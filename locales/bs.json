@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Dodaj prečicu",
   "imp.apple.step1x": "Izvezi bilješke kao Markdown ili tekst: na Macu aplikacijom poput Exporter, na iPhoneu dijeljenjem bilješke u Datoteke.",
   "imp.apple.step2": "Pokreni je: sprema tvoje bilješke u datoteku u aplikaciji Datoteke.",
-  "imp.apple.step3": "Vrati se ovdje i odaberi datoteku (može i .zip)."
+  "imp.apple.step3": "Vrati se ovdje i odaberi datoteku (može i .zip).",
+  "imp.kd.step1": "U Google Keepu odaberi bilješke koje želiš prenijeti, čak i sve (na računaru pređi mišem preko bilješke i pritisni ✓, na Androidu dugo pritisni).",
+  "imp.kd.step2": "Otvori meni ⋮ i odaberi «Kopiraj u Google dokumente»: za nekoliko sekundi Google napravi dokument s tvojim bilješkama.",
+  "imp.kd.step3": "Vrati se ovdje, uzmi dokument iz Google Drivea i pokazat ću ti bilješke prije spremanja.",
+  "imp.kd.full": "Prenesi i oznake i priloge (Takeout)",
+  "imp.kd.note": "Brz način: stižu naslovi, tekstovi i liste; oznake, boje i datumi ostaju u Keepu.",
+  "imp.kd.share": "Na Androidu možeš i poslati bilješku iz Keepa: Podijeli → Sumi Note (uz instaliranu Sumi).",
+  "imp.shared": "Bilješka dodana iz druge aplikacije."
 }

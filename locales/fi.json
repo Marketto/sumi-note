@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Lisää oikotie",
   "imp.apple.step1x": "Vie muistiinpanosi Markdown- tai tekstimuodossa: Macilla esimerkiksi Exporter-sovelluksella, iPhonella jakamalla muistiinpano Tiedostoihin.",
   "imp.apple.step2": "Suorita se: muistiinpanosi tallentuvat tiedostoksi Tiedostot-sovellukseen.",
-  "imp.apple.step3": "Palaa tänne ja valitse tiedosto (myös .zip käy)."
+  "imp.apple.step3": "Palaa tänne ja valitse tiedosto (myös .zip käy).",
+  "imp.kd.step1": "Valitse Google Keepissä tuotavat muistiinpanot, vaikka kaikki (tietokoneella vie osoitin muistiinpanon päälle ja paina ✓, Androidilla paina pitkään).",
+  "imp.kd.step2": "Avaa ⋮-valikko ja valitse ”Kopioi Google Docsiin”: muutamassa sekunnissa Google luo asiakirjan muistiinpanoistasi.",
+  "imp.kd.step3": "Palaa tänne, hae asiakirja Google Drivesta, niin näytän muistiinpanot ennen tallennusta.",
+  "imp.kd.full": "Tuo myös tunnisteet ja liitteet (Takeout)",
+  "imp.kd.note": "Nopea tapa: otsikot, teksti ja listat siirtyvät; tunnisteet, värit ja päivämäärät jäävät Keepiin.",
+  "imp.kd.share": "Androidilla voit myös lähettää muistiinpanon Keepistä: Lähetä → Sumi Note (kun Sumi on asennettu).",
+  "imp.shared": "Muistiinpano lisätty toisesta sovelluksesta."
 }

@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Pridať skratku",
   "imp.apple.step1x": "Exportujte poznámky ako Markdown alebo text: na Macu v aplikácii ako Exporter, na iPhone zdieľaním poznámky do Súborov.",
   "imp.apple.step2": "Spustite ju: uloží vaše poznámky do súboru v aplikácii Súbory.",
-  "imp.apple.step3": "Vráťte sa sem a vyberte súbor (aj .zip)."
+  "imp.apple.step3": "Vráťte sa sem a vyberte súbor (aj .zip).",
+  "imp.kd.step1": "V Google Keep vyberte poznámky, ktoré chcete preniesť, aj všetky (na počítači prejdite myšou nad poznámku a stlačte ✓, na Androide ju podržte).",
+  "imp.kd.step2": "Otvorte ponuku ⋮ a vyberte „Kopírovať do Dokumentov Google“: za pár sekúnd Google vytvorí dokument s vašimi poznámkami.",
+  "imp.kd.step3": "Vráťte sa sem, vezmite dokument z Google Drive a poznámky vám ukážem pred uložením.",
+  "imp.kd.full": "Preniesť aj štítky a prílohy (Takeout)",
+  "imp.kd.note": "Rýchly spôsob: prenesú sa názvy, texty a zoznamy; štítky, farby a dátumy zostanú v Keep.",
+  "imp.kd.share": "Na Androide môžete poslať poznámku aj z Keep: Odoslať → Sumi Note (s nainštalovanou Sumi).",
+  "imp.shared": "Poznámka pridaná z inej aplikácie."
 }

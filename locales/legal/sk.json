@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Poznámky môžete importovať zo súborov (.enex z Evernote, archív Google Takeout pre Keep, .txt, .md alebo .html z Poznámok Apple): súbory sa čítajú len na tomto zariadení. Ak pripojíte Evernote, aplikácia číta vaše poznámky cez malú službu vývojára na Cloudflare (Cloudflare Inc.), ktorá uchováva kľúč aplikácie a odovzdáva požiadavky bez ukladania ich obsahu; váš prístupový kód k Evernote zostáva len na tomto zariadení a odstránite ho tlačidlom „Odpojiť Evernote“ (môžete ho zrušiť aj v nastaveniach svojho účtu Evernote). Pre Google Keep môžete vybrať zip archív Takeout zo svojho Google Drive: aplikácia vidí iba súbor, ktorý vyberiete. Aplikácia nepristupuje ku Google Keep ani k iCloud."
+      "Poznámky môžete importovať zo súborov (.enex z Evernote, archív Google Takeout pre Keep, .txt, .md alebo .html z Poznámok Apple): súbory sa čítajú len na tomto zariadení. Ak pripojíte Evernote, aplikácia číta vaše poznámky cez malú službu vývojára na Cloudflare (Cloudflare Inc.), ktorá uchováva kľúč aplikácie a odovzdáva požiadavky bez ukladania ich obsahu; váš prístupový kód k Evernote zostáva len na tomto zariadení a odstránite ho tlačidlom „Odpojiť Evernote“ (môžete ho zrušiť aj v nastaveniach svojho účtu Evernote). Pre Google Keep môžete zo svojho Google Drive vybrať dokument vytvorený príkazom „Kopírovať do Dokumentov Google“ alebo zip archív Takeout: aplikácia vidí iba súbor, ktorý vyberiete. Sumi môžete poslať aj poznámku z inej aplikácie (napríklad tlačidlom „Odoslať“ na Androide): príde len text, ktorý zdieľate. Aplikácia nepristupuje ku Google Keep ani k iCloud."
     ],
     [
       "h",

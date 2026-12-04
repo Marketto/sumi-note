@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Ajouter le raccourci",
   "imp.apple.step1x": "Exportez vos notes en Markdown ou en texte : sur Mac avec une app comme Exporter, sur iPhone en partageant la note vers Fichiers.",
   "imp.apple.step2": "Lancez-le : il enregistre vos notes dans un fichier de l'app Fichiers.",
-  "imp.apple.step3": "Revenez ici et choisissez le fichier (un .zip convient aussi)."
+  "imp.apple.step3": "Revenez ici et choisissez le fichier (un .zip convient aussi).",
+  "imp.kd.step1": "Dans Google Keep, sélectionnez les notes à importer, même toutes (sur ordinateur, survolez une note et appuyez sur ✓ ; sur Android, appuyez longuement).",
+  "imp.kd.step2": "Ouvrez le menu ⋮ et choisissez « Copier dans Google Docs » : en quelques secondes, Google crée un document avec vos notes.",
+  "imp.kd.step3": "Revenez ici, récupérez le document depuis Google Drive et je vous montrerai les notes avant de les enregistrer.",
+  "imp.kd.full": "Importer aussi les libellés et les pièces jointes (Takeout)",
+  "imp.kd.note": "Méthode rapide : titres, texte et listes sont importés ; libellés, couleurs et dates restent dans Keep.",
+  "imp.kd.share": "Sur Android, vous pouvez aussi envoyer une note depuis Keep : Envoyer → Sumi Note (si Sumi est installé).",
+  "imp.shared": "Note ajoutée depuis une autre application."
 }

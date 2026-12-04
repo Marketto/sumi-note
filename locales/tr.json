@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Kısayolu ekle",
   "imp.apple.step1x": "Notlarını Markdown veya metin olarak dışa aktar: Mac’te Exporter gibi bir uygulamayla, iPhone’da notu Dosyalar’a paylaşarak.",
   "imp.apple.step2": "Çalıştır: notlarını Dosyalar uygulamasında bir dosyaya kaydeder.",
-  "imp.apple.step3": "Buraya dön ve dosyayı seç (.zip de olur)."
+  "imp.apple.step3": "Buraya dön ve dosyayı seç (.zip de olur).",
+  "imp.kd.step1": "Google Keep'te aktarmak istediğiniz notları seçin, hepsini de seçebilirsiniz (bilgisayarda bir notun üzerine gelip ✓'ye basın, Android'de uzun basın).",
+  "imp.kd.step2": "⋮ menüsünü açın ve “Google Dokümanlar'a kopyala”yı seçin: birkaç saniye içinde Google notlarınızla bir belge oluşturur.",
+  "imp.kd.step3": "Buraya dönün, belgeyi Google Drive'dan alın; kaydetmeden önce notları size göstereyim.",
+  "imp.kd.full": "Etiketleri ve ekleri de getir (Takeout)",
+  "imp.kd.note": "Hızlı yol: başlıklar, metinler ve listeler gelir; etiketler, renkler ve tarihler Keep'te kalır.",
+  "imp.kd.share": "Android'de Keep'ten bir not da gönderebilirsiniz: Gönder → Sumi Note (Sumi yüklüyse).",
+  "imp.shared": "Not başka bir uygulamadan eklendi."
 }

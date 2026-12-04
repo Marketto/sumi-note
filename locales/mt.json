@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Żid ix-shortcut",
   "imp.apple.step1x": "Esporta n-noti bħala Markdown jew test: fuq Mac b’app bħal Exporter, fuq iPhone billi taqsam in-nota ma’ Files.",
   "imp.apple.step2": "Ħaddimha: issejvja n-noti tiegħek f’fajl fl-app Files.",
-  "imp.apple.step3": "Erġa’ ejja hawn u agħżel il-fajl (anki .zip)."
+  "imp.apple.step3": "Erġa’ ejja hawn u agħżel il-fajl (anki .zip).",
+  "imp.kd.step1": "F’Google Keep agħżel in-noti li trid iġġib, anki kollha (fuq il-kompjuter qiegħed il-maws fuq nota u agħfas ✓, fuq Android żomm magħfus).",
+  "imp.kd.step2": "Iftaħ il-menu ⋮ u agħżel “Ikkopja f’Google Docs”: f’ftit sekondi Google joħloq dokument bin-noti tiegħek.",
+  "imp.kd.step3": "Erġa’ ejja hawn, ġib id-dokument minn Google Drive u nurik in-noti qabel ma tiffrankahom.",
+  "imp.kd.full": "Ġib ukoll it-tikketti u l-annessi (Takeout)",
+  "imp.kd.note": "Mod mgħaġġel: jiġu t-titli, it-testi u l-listi; it-tikketti, il-kuluri u d-dati jibqgħu f’Keep.",
+  "imp.kd.share": "Minn Android tista’ wkoll tibgħat nota minn Keep: Aqsam → Sumi Note (b’Sumi installata).",
+  "imp.shared": "Nota miżjuda minn app oħra."
 }

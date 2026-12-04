@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Dodaj bližnjico",
   "imp.apple.step1x": "Izvozite zapiske kot Markdown ali besedilo: na Macu z aplikacijo, kot je Exporter, na iPhonu pa z deljenjem zapiska v Datoteke.",
   "imp.apple.step2": "Zaženite jo: zapiske shrani v datoteko v aplikaciji Datoteke.",
-  "imp.apple.step3": "Vrnite se sem in izberite datoteko (tudi .zip)."
+  "imp.apple.step3": "Vrnite se sem in izberite datoteko (tudi .zip).",
+  "imp.kd.step1": "V Google Keep izberite zapiske, ki jih želite prenesti, tudi vse (v računalniku se z miško pomaknite nad zapisek in pritisnite ✓, v Androidu ga dolgo pritisnite).",
+  "imp.kd.step2": "Odprite meni ⋮ in izberite »Kopiraj v Google Dokumente«: v nekaj sekundah Google ustvari dokument z vašimi zapiski.",
+  "imp.kd.step3": "Vrnite se sem, vzemite dokument iz Google Drive in zapiske vam pokažem, preden jih shranim.",
+  "imp.kd.full": "Prenesi tudi oznake in priponke (Takeout)",
+  "imp.kd.note": "Hitri način: preneseni so naslovi, besedila in seznami; oznake, barve in datumi ostanejo v Keep.",
+  "imp.kd.share": "V Androidu lahko zapisek pošljete tudi iz Keep: Pošlji → Sumi Note (z nameščeno Sumi).",
+  "imp.shared": "Zapisek, dodan iz druge aplikacije."
 }

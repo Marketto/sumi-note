@@ -4,7 +4,7 @@
 import { t, lang } from "./i18n.js";
 import { esc } from "./ui.js";
 
-export const POLICY_VERSION = "0.2.0";
+export const POLICY_VERSION = "0.2.1";
 const KEY = "sumi-note:legal";
 const cache = {};
 async function texts() {

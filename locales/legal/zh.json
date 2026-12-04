@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "你可以从文件导入笔记（来自 Evernote 的 .enex、Keep 的 Google Takeout 压缩包、来自 Apple 备忘录的 .txt、.md 或 .html）：文件仅在此设备上读取。如果你连接 Evernote，应用会通过开发者在 Cloudflare（Cloudflare Inc.）上运行的小型服务读取你的笔记，该服务保管应用的密钥并转发请求，但不存储请求内容；你的 Evernote 访问码只保存在此设备上，可通过“断开 Evernote”将其移除（你也可以在 Evernote 账户设置中撤销）。对于 Google Keep，你可以从自己的 Google Drive 中选择 Takeout zip 文件：应用只能看到你所选的文件。应用不会访问 Google Keep 或 iCloud。"
+      "你可以从文件导入笔记（来自 Evernote 的 .enex、Keep 的 Google Takeout 压缩包、来自 Apple 备忘录的 .txt、.md 或 .html）：文件仅在此设备上读取。如果你连接 Evernote，应用会通过开发者在 Cloudflare（Cloudflare Inc.）上运行的小型服务读取你的笔记，该服务保管应用的密钥并转发请求，但不存储请求内容；你的 Evernote 访问码只保存在此设备上，可通过“断开 Evernote”将其移除（你也可以在 Evernote 账户设置中撤销）。对于 Google Keep，你可以从自己的 Google Drive 中选择用“复制到 Google 文档”生成的文档或 Takeout zip 文件：应用只能看到你所选的文件。你也可以从其他应用向 Sumi 发送笔记（例如在 Android 上使用“发送”）：只有你分享的文字会送达。应用不会访问 Google Keep 或 iCloud。"
     ],
     [
       "h",

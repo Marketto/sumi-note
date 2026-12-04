@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Pridėti spartųjį veiksmą",
   "imp.apple.step1x": "Eksportuokite užrašus kaip Markdown arba tekstą: Mac kompiuteryje programa, pvz., Exporter, iPhone bendrinkite užrašą į Failus.",
   "imp.apple.step2": "Paleiskite jį: jis išsaugos užrašus faile programoje Failai.",
-  "imp.apple.step3": "Grįžkite čia ir pasirinkite failą (tinka ir .zip)."
+  "imp.apple.step3": "Grįžkite čia ir pasirinkite failą (tinka ir .zip).",
+  "imp.kd.step1": "„Google Keep“ pasirinkite užrašus, kuriuos norite perkelti, galite ir visus (kompiuteryje užveskite pelę ant užrašo ir spustelėkite ✓, „Android“ – palaikykite paspaudę).",
+  "imp.kd.step2": "Atidarykite meniu ⋮ ir pasirinkite „Kopijuoti į „Google Dokumentus““: po kelių sekundžių „Google“ sukurs dokumentą su jūsų užrašais.",
+  "imp.kd.step3": "Grįžkite čia, paimkite dokumentą iš „Google Drive“ ir parodysiu užrašus prieš juos išsaugodama.",
+  "imp.kd.full": "Perkelti ir etiketes bei priedus (Takeout)",
+  "imp.kd.note": "Greitas būdas: pavadinimai, tekstas ir sąrašai perkeliami; etiketės, spalvos ir datos lieka „Keep“.",
+  "imp.kd.share": "„Android“ galite ir išsiųsti užrašą iš „Keep“: Bendrinti → Sumi Note (kai įdiegta Sumi).",
+  "imp.shared": "Užrašas pridėtas iš kitos programos."
 }

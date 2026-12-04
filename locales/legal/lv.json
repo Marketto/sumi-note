@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Piezīmes var importēt no failiem (Evernote .enex, Google Takeout arhīvs Keep piezīmēm, .txt, .md vai .html no Apple piezīmēm): faili tiek lasīti tikai šajā ierīcē. Ja savienojat Evernote, lietotne lasa jūsu piezīmes, izmantojot nelielu izstrādātāja uzturētu pakalpojumu platformā Cloudflare (Cloudflare Inc.), kas glabā lietotnes atslēgu un pārsūta pieprasījumus, nesaglabājot to saturu; jūsu Evernote piekļuves kods paliek tikai šajā ierīcē, un to var noņemt ar “Atvienot Evernote” (to var atsaukt arī sava Evernote konta iestatījumos). Google Keep gadījumā Takeout zip failu var izvēlēties no sava Google Drive: lietotne redz tikai jūsu izvēlēto failu. Lietotnei nav piekļuves Google Keep vai iCloud."
+      "Piezīmes var importēt no failiem (Evernote .enex, Google Takeout arhīvs Keep piezīmēm, .txt, .md vai .html no Apple piezīmēm): faili tiek lasīti tikai šajā ierīcē. Ja savienojat Evernote, lietotne lasa jūsu piezīmes, izmantojot nelielu izstrādātāja uzturētu pakalpojumu platformā Cloudflare (Cloudflare Inc.), kas glabā lietotnes atslēgu un pārsūta pieprasījumus, nesaglabājot to saturu; jūsu Evernote piekļuves kods paliek tikai šajā ierīcē, un to var noņemt ar “Atvienot Evernote” (to var atsaukt arī sava Evernote konta iestatījumos). Google Keep gadījumā no sava Google Drive varat izvēlēties dokumentu, kas izveidots ar “Kopēt pakalpojumā Google dokumenti”, vai Takeout zip failu: lietotne redz tikai jūsu izvēlēto failu. Sumi var nosūtīt arī piezīmi no citas lietotnes (piemēram, Android ierīcē ar “Kopīgot”): tiek saņemts tikai teksts, ko kopīgojat. Lietotnei nav piekļuves Google Keep vai iCloud."
     ],
     [
       "h",

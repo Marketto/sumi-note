@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Cuir an aicearra leis",
   "imp.apple.step1x": "Easpórtáil do chuid nótaí mar Markdown nó mar théacs: ar Mac le haip mar Exporter, ar iPhone trí nóta a roinnt le Files.",
   "imp.apple.step2": "Rith é: sábhálann sé do chuid nótaí i gcomhad san aip Files.",
-  "imp.apple.step3": "Fill anseo agus roghnaigh an comhad (oibríonn .zip freisin)."
+  "imp.apple.step3": "Fill anseo agus roghnaigh an comhad (oibríonn .zip freisin).",
+  "imp.kd.step1": "In Google Keep roghnaigh na nótaí atá le tabhairt anall, fiú iad uile (ar ríomhaire cuir an cúrsóir os cionn nóta agus brúigh ✓, ar Android brúigh go fada).",
+  "imp.kd.step2": "Oscail an roghchlár ⋮ agus roghnaigh “Cóipeáil chuig Google Docs”: i gceann cúpla soicind cruthaíonn Google doiciméad le do nótaí.",
+  "imp.kd.step3": "Fill anseo, faigh an doiciméad ó Google Drive agus taispeánfaidh mé na nótaí duit sula sábhálfar iad.",
+  "imp.kd.full": "Tabhair leat lipéid agus ceangaltáin freisin (Takeout)",
+  "imp.kd.note": "Bealach tapa: tagann teidil, téacs agus liostaí anall; fanann lipéid, dathanna agus dátaí i Keep.",
+  "imp.kd.share": "Ar Android is féidir leat nóta a sheoladh ó Keep freisin: Seol → Sumi Note (le Sumi suiteáilte).",
+  "imp.shared": "Nóta curtha leis ó aip eile."
 }

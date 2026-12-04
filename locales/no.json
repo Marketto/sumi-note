@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Legg til snarveien",
   "imp.apple.step1x": "Eksporter notatene som Markdown eller tekst: på Mac med en app som Exporter, på iPhone ved å dele notatet til Filer.",
   "imp.apple.step2": "Kjør den: den lagrer notatene dine i en fil i Filer-appen.",
-  "imp.apple.step3": "Kom tilbake hit og velg filen (.zip også)."
+  "imp.apple.step3": "Kom tilbake hit og velg filen (.zip også).",
+  "imp.kd.step1": "Velg i Google Keep notatene du vil ta med, gjerne alle (på datamaskin holder du musepekeren over et notat og trykker ✓, på Android trykker du og holder).",
+  "imp.kd.step2": "Åpne ⋮-menyen og velg «Kopier til Google Dokumenter»: på noen sekunder lager Google et dokument med notatene dine.",
+  "imp.kd.step3": "Kom tilbake hit, hent dokumentet fra Google Drive, så viser jeg deg notatene før de lagres.",
+  "imp.kd.full": "Ta med etiketter og vedlegg også (Takeout)",
+  "imp.kd.note": "Rask måte: titler, tekst og lister kommer med; etiketter, farger og datoer blir igjen i Keep.",
+  "imp.kd.share": "På Android kan du også sende et notat fra Keep: Del → Sumi Note (med Sumi installert).",
+  "imp.shared": "Notat lagt til fra en annen app."
 }

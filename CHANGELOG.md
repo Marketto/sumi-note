@@ -2,6 +2,11 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.2.1
+- Google Keep, modo veloce: seleziona le note, «Copia in Documenti Google» e prendi il documento da Google Drive.
+- Da Android: in Keep (o in altre app) «Invia» → Sumi Note aggiunge subito la nota.
+- Takeout resta per portare anche etichette e allegati.
+
 ## 0.2.0
 - Importa: scegli Evernote, Google Keep o Note di Apple e segui la guida in 3 passi.
 - Evernote si collega al tuo account e «Importa le novità» prende solo le note nuove.

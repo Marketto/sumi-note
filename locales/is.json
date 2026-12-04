@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Bæta við flýtileiðinni",
   "imp.apple.step1x": "Fluttu glósurnar út sem Markdown eða texta: á Mac með forriti eins og Exporter, á iPhone með því að deila glósunni í Skrár.",
   "imp.apple.step2": "Keyrðu hana: hún vistar glósurnar þínar í skrá í Skrár-forritinu.",
-  "imp.apple.step3": "Komdu aftur hingað og veldu skrána (.zip líka)."
+  "imp.apple.step3": "Komdu aftur hingað og veldu skrána (.zip líka).",
+  "imp.kd.step1": "Veldu í Google Keep minnismiðana sem þú vilt flytja, jafnvel alla (í tölvu færðu bendilinn yfir minnismiða og ýtir á ✓, í Android heldurðu inni).",
+  "imp.kd.step2": "Opnaðu ⋮ valmyndina og veldu „Afrita í Google skjöl“: eftir nokkrar sekúndur býr Google til skjal með minnismiðunum þínum.",
+  "imp.kd.step3": "Komdu aftur hingað, náðu í skjalið í Google Drive og ég sýni þér minnismiðana áður en þeir eru vistaðir.",
+  "imp.kd.full": "Flytja líka merki og viðhengi (Takeout)",
+  "imp.kd.note": "Fljótleg leið: titlar, texti og listar flytjast; merki, litir og dagsetningar verða eftir í Keep.",
+  "imp.kd.share": "Í Android geturðu líka sent minnismiða úr Keep: Senda → Sumi Note (ef Sumi er uppsett).",
+  "imp.shared": "Minnismiða bætt við úr öðru appi."
 }

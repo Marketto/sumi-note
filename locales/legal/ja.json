@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "ファイルからメモを読み込めます(Evernoteの.enex、Keep用のGoogle Takeoutアーカイブ、Appleメモの.txt、.md、.html)。ファイルはこの端末上でのみ読み取られます。Evernoteを接続した場合、アプリは、開発者がCloudflare(Cloudflare Inc.)上で運用する小さなサービスを通じてメモを読み取ります。このサービスはアプリのキーを保管し、内容を保存せずにリクエストを中継します。Evernoteのアクセスコードはこの端末にのみ残り、「Evernoteの接続を解除」で削除できます(Evernoteのアカウント設定から取り消すこともできます)。Google Keepについては、Google DriveからTakeoutのzipファイルを選べます。アプリが見るのは、あなたが選んだファイルだけです。アプリはGoogle KeepやiCloudにはアクセスしません。"
+      "ファイルからメモを読み込めます(Evernoteの.enex、Keep用のGoogle Takeoutアーカイブ、Appleメモの.txt、.md、.html)。ファイルはこの端末上でのみ読み取られます。Evernoteを接続した場合、アプリは、開発者がCloudflare(Cloudflare Inc.)上で運用する小さなサービスを通じてメモを読み取ります。このサービスはアプリのキーを保管し、内容を保存せずにリクエストを中継します。Evernoteのアクセスコードはこの端末にのみ残り、「Evernoteの接続を解除」で削除できます(Evernoteのアカウント設定から取り消すこともできます)。Google Keepについては、Google Driveから「Google ドキュメントにコピー」で作ったドキュメント、またはTakeoutのzipファイルを選べます。アプリが見るのは、あなたが選んだファイルだけです。ほかのアプリからSumiにメモを送ることもできます(たとえばAndroidの「送信」)。届くのは、共有したテキストだけです。 アプリはGoogle KeepやiCloudにはアクセスしません。"
     ],
     [
       "h",

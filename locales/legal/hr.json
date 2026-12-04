@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Bilješke možete uvesti iz datoteka (.enex iz Evernotea, arhiva Google Takeouta za Keep, .txt, .md ili .html iz aplikacije Bilješke tvrtke Apple): datoteke se čitaju samo na ovom uređaju. Ako povežete Evernote, aplikacija čita vaše bilješke putem male usluge koju programer pokreće na Cloudflareu (Cloudflare Inc.), a koja čuva ključ aplikacije i prosljeđuje zahtjeve bez pohranjivanja njihova sadržaja; vaš pristupni kod za Evernote ostaje samo na ovom uređaju, a uklanjate ga gumbom „Prekini vezu s Evernoteom” (možete ga opozvati i u postavkama svojeg Evernote računa). Za Google Keep možete odabrati Takeout zip sa svojeg Google Drivea: aplikacija vidi samo datoteku koju odaberete. Aplikacija ne pristupa Google Keepu ni iCloudu."
+      "Bilješke možete uvesti iz datoteka (.enex iz Evernotea, arhiva Google Takeouta za Keep, .txt, .md ili .html iz aplikacije Bilješke tvrtke Apple): datoteke se čitaju samo na ovom uređaju. Ako povežete Evernote, aplikacija čita vaše bilješke putem male usluge koju programer pokreće na Cloudflareu (Cloudflare Inc.), a koja čuva ključ aplikacije i prosljeđuje zahtjeve bez pohranjivanja njihova sadržaja; vaš pristupni kod za Evernote ostaje samo na ovom uređaju, a uklanjate ga gumbom „Prekini vezu s Evernoteom” (možete ga opozvati i u postavkama svojeg Evernote računa). Za Google Keep možete sa svojeg Google Drivea odabrati dokument izrađen naredbom „Kopiraj u Google dokumente” ili Takeout zip: aplikacija vidi samo datoteku koju odaberete. Sumiju možete poslati bilješku i iz druge aplikacije (na primjer naredbom „Pošalji” na Androidu): stiže samo tekst koji podijelite. Aplikacija ne pristupa Google Keepu ni iCloudu."
     ],
     [
       "h",

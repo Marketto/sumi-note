@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Adicionar o atalho",
   "imp.apple.step1x": "Exporte as notas em Markdown ou texto: no Mac com uma app como o Exporter, no iPhone partilhando a nota para Ficheiros.",
   "imp.apple.step2": "Execute-o: guarda as notas num ficheiro na app Ficheiros.",
-  "imp.apple.step3": "Volte aqui e escolha o ficheiro (também .zip)."
+  "imp.apple.step3": "Volte aqui e escolha o ficheiro (também .zip).",
+  "imp.kd.step1": "No Google Keep, selecione as notas que quer trazer, até todas (no computador passe o rato sobre uma nota e prima ✓, no Android mantenha premido).",
+  "imp.kd.step2": "Abra o menu ⋮ e escolha «Copiar para o Google Docs»: em poucos segundos o Google cria um documento com as suas notas.",
+  "imp.kd.step3": "Volte aqui, obtenha o documento no Google Drive e mostro-lhe as notas antes de as guardar.",
+  "imp.kd.full": "Trazer também etiquetas e anexos (Takeout)",
+  "imp.kd.note": "Forma rápida: vêm os títulos, os textos e as listas; as etiquetas, as cores e as datas ficam no Keep.",
+  "imp.kd.share": "No Android também pode enviar uma nota a partir do Keep: Partilhar → Sumi Note (com a Sumi instalada).",
+  "imp.shared": "Nota adicionada a partir de outra aplicação."
 }

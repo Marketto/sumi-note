@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Lägg till genvägen",
   "imp.apple.step1x": "Exportera dina anteckningar som Markdown eller text: på Mac med en app som Exporter, på iPhone genom att dela anteckningen till Filer.",
   "imp.apple.step2": "Kör den: den sparar dina anteckningar i en fil i appen Filer.",
-  "imp.apple.step3": "Kom tillbaka hit och välj filen (även .zip)."
+  "imp.apple.step3": "Kom tillbaka hit och välj filen (även .zip).",
+  "imp.kd.step1": "Markera i Google Keep de anteckningar du vill flytta, gärna alla (på dator håller du muspekaren över en anteckning och trycker på ✓, på Android trycker du länge).",
+  "imp.kd.step2": "Öppna menyn ⋮ och välj ”Kopiera till Google Dokument”: på några sekunder skapar Google ett dokument med dina anteckningar.",
+  "imp.kd.step3": "Kom tillbaka hit, hämta dokumentet från Google Drive så visar jag anteckningarna innan de sparas.",
+  "imp.kd.full": "Ta med även etiketter och bilagor (Takeout)",
+  "imp.kd.note": "Snabbt sätt: rubriker, texter och listor följer med; etiketter, färger och datum blir kvar i Keep.",
+  "imp.kd.share": "På Android kan du också skicka en anteckning från Keep: Skicka → Sumi Note (med Sumi installerad).",
+  "imp.shared": "Anteckning tillagd från en annan app."
 }

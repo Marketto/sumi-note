@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "添加快捷指令",
   "imp.apple.step1x": "把笔记导出为 Markdown 或文本：在 Mac 上用 Exporter 之类的应用，在 iPhone 上把笔记分享到“文件”。",
   "imp.apple.step2": "运行它：它会把你的笔记保存成“文件”应用里的一个文件。",
-  "imp.apple.step3": "回到这里，选择该文件（.zip 也可以）。"
+  "imp.apple.step3": "回到这里，选择该文件（.zip 也可以）。",
+  "imp.kd.step1": "在 Google Keep 中选择要带过来的笔记，全选也可以（在电脑上将鼠标移到笔记上并点击 ✓，在 Android 上长按）。",
+  "imp.kd.step2": "打开 ⋮ 菜单并选择“复制到 Google 文档”：几秒钟后 Google 会生成一份包含你笔记的文档。",
+  "imp.kd.step3": "回到这里，从 Google Drive 选取该文档，保存前我会先给你看笔记。",
+  "imp.kd.full": "同时带上标签和附件（Takeout）",
+  "imp.kd.note": "快速方式：标题、文字和清单会过来；标签、颜色和日期仍留在 Keep。",
+  "imp.kd.share": "在 Android 上，你也可以从 Keep 发送笔记：发送 → Sumi Note（需已安装 Sumi）。",
+  "imp.shared": "笔记来自其他应用。"
 }

@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Kurzbefehl hinzufügen",
   "imp.apple.step1x": "Exportiere deine Notizen als Markdown oder Text: auf dem Mac mit einer App wie Exporter, auf dem iPhone, indem du die Notiz in Dateien teilst.",
   "imp.apple.step2": "Führe ihn aus: Er speichert deine Notizen in einer Datei in der Dateien-App.",
-  "imp.apple.step3": "Komm hierher zurück und wähle die Datei (auch .zip)."
+  "imp.apple.step3": "Komm hierher zurück und wähle die Datei (auch .zip).",
+  "imp.kd.step1": "Wähle in Google Keep die Notizen aus, die du übernehmen willst, gern alle (am Computer mit der Maus über eine Notiz fahren und ✓ drücken, auf Android lange drücken).",
+  "imp.kd.step2": "Öffne das Menü ⋮ und wähle „In Google Docs kopieren“: In wenigen Sekunden erstellt Google ein Dokument mit deinen Notizen.",
+  "imp.kd.step3": "Komm hierher zurück, hol dir das Dokument aus Google Drive, und ich zeige dir die Notizen, bevor du sie speicherst.",
+  "imp.kd.full": "Auch Labels und Anhänge übernehmen (Takeout)",
+  "imp.kd.note": "Schneller Weg: Titel, Texte und Listen kommen mit; Labels, Farben und Datumsangaben bleiben in Keep.",
+  "imp.kd.share": "Auf Android kannst du auch eine Notiz aus Keep senden: Teilen → Sumi Note (mit installierter Sumi).",
+  "imp.shared": "Notiz aus einer anderen App hinzugefügt."
 }

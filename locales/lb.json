@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Ofkierzung derbäisetzen",
   "imp.apple.step1x": "Exportéier deng Notizen als Markdown oder Text: um Mac mat enger App wéi Exporter, um iPhone andeems s de d’Notiz an d’Dateien-App deels.",
   "imp.apple.step2": "Start se: si späichert deng Notizen als Datei an der Dateien-App.",
-  "imp.apple.step3": "Komm heihin zeréck a wiel d’Datei aus (och .zip)."
+  "imp.apple.step3": "Komm heihin zeréck a wiel d’Datei aus (och .zip).",
+  "imp.kd.step1": "Wiel a Google Keep d’Notizen aus, déi du wëlls mathuelen, och all (um Computer fuer mat der Maus iwwer eng Notiz a klick ✓, op Android laang drécken).",
+  "imp.kd.step2": "Maach d’⋮-Menü op a wiel „An Google Docs kopéieren“: a puer Sekonne mécht Google en Dokument mat denge Notizen.",
+  "imp.kd.step3": "Kuck hei erëm eran, hol d’Dokument vu Google Drive a ech weisen der d’Notizen, ier se gespäichert ginn.",
+  "imp.kd.full": "Och Etiketten an Unhäng matbréngen (Takeout)",
+  "imp.kd.note": "Séier Wee: Titelen, Texter a Lëschte kommen un; Etiketten, Faarwen an Datume bleiwen a Keep.",
+  "imp.kd.share": "Op Android kanns du och eng Notiz aus Keep schécken: Deelen → Sumi Note (mat installéierter Sumi).",
+  "imp.shared": "Notiz vun enger anerer App derbäigesat."
 }

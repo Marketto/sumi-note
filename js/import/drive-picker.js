@@ -1,5 +1,5 @@
-// Google Keep (P2): lo zip di Google Takeout consegnato in Google Drive si prende con un tocco dal selettore di Google
-// (Google Picker), che mostra solo gli zip di Takeout. Con il permesso drive.file l'app vede solo il file scelto.
+// Google Keep: dal selettore di Google (Google Picker) si prende con un tocco il documento creato da «Copia in Documenti Google»
+// (modo veloce) oppure lo zip di Takeout consegnato in Drive. Con il permesso drive.file l'app vede solo il file scelto.
 import { CONFIG } from "../config.js";
 import { driveToken } from "../sync/gdrive.js";
 
@@ -13,19 +13,35 @@ const loadPicker = () => gapiP ??= new Promise((ok, ko) => {
 
 export const drivePickerReady = () => !!(CONFIG.googleClientId && CONFIG.googleApiKey);
 
-/** Apre il selettore (da un tocco) e restituisce { name, bytes } dello zip scelto, oppure null se si annulla. */
-export async function pickTakeoutFromDrive(lang) {
-  const token = await driveToken();
+const DOC = "application/vnd.google-apps.document";
+
+async function pick(token, lang, { mimes, query }) {
   const picker = await loadPicker();
-  const file = await new Promise(res => {
-    const view = new picker.DocsView(picker.ViewId.DOCS).setMimeTypes("application/zip,application/x-zip-compressed").setQuery("takeout").setMode(picker.DocsViewMode.LIST);
+  return new Promise(res => {
+    const view = new picker.DocsView(picker.ViewId.DOCS).setMimeTypes(mimes).setMode(picker.DocsViewMode.LIST);
+    if (query) view.setQuery(query);
     new picker.PickerBuilder()
       .setOAuthToken(token).setDeveloperKey(CONFIG.googleApiKey).setAppId(CONFIG.googleClientId.split("-")[0]).setLocale(lang || "it")
       .addView(view).setCallback(d => { if (d.action === picker.Action.PICKED) res(d.docs[0]); else if (d.action === picker.Action.CANCEL) res(null); })
       .build().setVisible(true);
   });
+}
+const get = async (url, token) => { const r = await fetch(url, { headers: { Authorization: `Bearer ${token}` } }); if (!r.ok) throw new Error("network"); return r; };
+
+/** Zip di Takeout: { name, bytes, date } oppure null se si annulla. Va chiamata da un tocco. */
+export async function pickTakeoutFromDrive(lang) {
+  const token = await driveToken();
+  const file = await pick(token, lang, { mimes: "application/zip,application/x-zip-compressed", query: "takeout" });
   if (!file) return null;
-  const r = await fetch(`https://www.googleapis.com/drive/v3/files/${encodeURIComponent(file.id)}?alt=media`, { headers: { Authorization: `Bearer ${token}` } });
-  if (!r.ok) throw new Error("network");
+  const r = await get(`https://www.googleapis.com/drive/v3/files/${encodeURIComponent(file.id)}?alt=media`, token);
   return { name: file.name, bytes: new Uint8Array(await r.arrayBuffer()), date: Date.now() };
+}
+
+/** Documento Google creato da Keep: { name, html } oppure null. Va chiamata da un tocco. */
+export async function pickKeepDocFromDrive(lang) {
+  const token = await driveToken();
+  const file = await pick(token, lang, { mimes: DOC });
+  if (!file) return null;
+  const r = await get(`https://www.googleapis.com/drive/v3/files/${encodeURIComponent(file.id)}/export?mimeType=text%2Fhtml`, token);
+  return { name: file.name, html: await r.text() };
 }

@@ -1,6 +1,7 @@
 // Importa (proposte 2026-12-01 P1+P4 e 2026-12-03 P2+P3): scegli il servizio → guida in 3 passi con il pulsante giusto.
 //   Evernote: «Collega Evernote» (ponte worker/), poi resta collegato e «Importa le novità» prende solo le note cambiate.
-//   Google Keep: Takeout già impostato su Keep → «Aggiungi a Drive» → «Prendi da Google Drive» (solo zip di Takeout).
+//   Google Keep (scelta A, 2026-12-04): modo veloce «Copia in Documenti Google» → «Prendi da Google Drive»;
+//     per portare anche etichette e allegati, Takeout (consegna in Drive); da Android, «Invia» → Sumi Note (share_target).
 //   Note di Apple: Comando rapido «Esporta in Sumi» → file in File → scegli il file.
 // Sempre: «oppure scegli un file dal telefono». Prima di salvare, l'anteprima per provenienza e taccuino (P4).
 import { t, lang } from "./i18n.js";
@@ -9,7 +10,8 @@ import { CONFIG } from "./config.js";
 import { groups, pickGroups } from "./logic/import/preview.js";
 import { dedupe } from "./logic/note.js";
 import { evernote } from "./import/evernote.js";
-import { drivePickerReady, pickTakeoutFromDrive } from "./import/drive-picker.js";
+import { drivePickerReady, pickTakeoutFromDrive, pickKeepDocFromDrive } from "./import/drive-picker.js";
+import { parseKeepDoc, noteFromShare } from "./logic/import/keep-doc.js";
 
 const $ = s => document.querySelector(s);
 const ACCEPT = { evernote: ".enex,.xml,.zip", keep: ".zip,.json", apple: ".md,.markdown,.txt,.html,.htm,.zip" };
@@ -54,13 +56,25 @@ export function setupImport({ existing, save, say, track = () => {} }) {
       }
     } else if (svc === "keep") {
       title = "Google Keep";
+      if (drivePickerReady()) {
+        steps.push(t("imp.kd.step1"), t("imp.kd.step2"), t("imp.kd.step3"));
+        acts.push(btn(t("imp.keep.fromDrive"), async () => {
+          try { const d = await pickKeepDocFromDrive(lang()); if (d) { guide.close(); await analyseNotes(parseKeepDoc(d.html, d.name)); } }
+          catch { toast(t("imp.keep.driveFail")); }
+        }), btn(t("imp.kd.full"), () => openGuide("keep-takeout"), true));
+        state = t("imp.kd.note");
+      } else svc = "keep-takeout";
+    }
+    if (svc === "keep-takeout") {
+      title = "Google Keep · Takeout";
       steps.push(el("li", {}, t("imp.keep.step1"), el("br"), link(t("imp.keep.openTakeout"), TAKEOUT_KEEP)), t(drivePickerReady() ? "imp.keep.step2" : "imp.keep.step2x"), t("imp.keep.step3"));
       if (drivePickerReady()) acts.push(btn(t("imp.keep.fromDrive"), async () => {
         try { const f = await pickTakeoutFromDrive(lang()); if (f) { guide.close(); await analyse([f]); } }
         catch { toast(t("imp.keep.driveFail")); }
       }));
       else { acts.push(btn(t("imp.pickFile"), () => { guide.close(); pickFiles("keep"); })); alt = ""; }
-    } else {
+      alt = drivePickerReady() ? "keep" : "";
+    } else if (svc === "apple") {
       const s1 = el("li", {}, t(CONFIG.appleShortcutUrl ? "imp.apple.step1" : "imp.apple.step1x"));
       if (CONFIG.appleShortcutUrl) s1.append(el("br"), link(t("imp.apple.addShortcut"), CONFIG.appleShortcutUrl));
       steps.push(s1, t("imp.apple.step2"), t("imp.apple.step3"));
@@ -73,7 +87,8 @@ export function setupImport({ existing, save, say, track = () => {} }) {
     $("#guideSteps").hidden = !steps.length;
     $("#guideProg").textContent = "";
     $("#guideActs").replaceChildren(...acts);
-    $("#guideAlt").replaceChildren(...(alt ? [t("welcome.or") + " ", el("button", { type: "button", className: "link", textContent: t("imp.fromPhone"), onclick: () => { guide.close(); pickFiles(alt); } })] : []));
+    $("#guideAlt").replaceChildren(...(alt ? [t("welcome.or") + " ", el("button", { type: "button", className: "link", textContent: t("imp.fromPhone"), onclick: () => { guide.close(); pickFiles(alt); } })] : []),
+      ...(svc === "keep" ? [el("br"), t("imp.kd.share")] : []));
     if (!guide.open) guide.showModal();
     if (autoStart) importEvernote();
   }
@@ -124,6 +139,20 @@ export function setupImport({ existing, save, say, track = () => {} }) {
     } catch { say("importFail", "think"); return; }
     if (!r.notes.length) say("importNone", "think");
     preview(r, groups(r.notes));
+  }
+
+  async function analyseNotes(notes) {
+    const d = dedupe(await existing(), notes);
+    if (!d.added.length && !d.duplicates.length) say("importNone", "think");
+    preview({ notes: d.added, duplicates: d.duplicates, skipped: [] }, groups(d.added));
+  }
+
+  // Nota condivisa da un'altra app (Android: Keep → Invia → Sumi Note): entra subito.
+  const q = new URLSearchParams(location.search);
+  if (q.has("share_text") || q.has("share_title") || q.has("share_url")) {
+    const n = noteFromShare({ title: q.get("share_title") || "", text: q.get("share_text") || "", url: q.get("share_url") || "" });
+    history.replaceState(null, "", location.pathname + location.hash);
+    if (n.title || n.body) save([n]).then(() => { say("notesIn", "wow"); toast(t("imp.shared")); track("share-in"); });
   }
 
   // ---- Anteprima (P4 del 1° dicembre) ----

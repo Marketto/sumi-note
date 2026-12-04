@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Parancsikon hozzáadása",
   "imp.apple.step1x": "Exportáld a jegyzeteidet Markdown vagy szöveg formátumban: Macen egy olyan alkalmazással, mint az Exporter, iPhone-on a jegyzet megosztásával a Fájlok közé.",
   "imp.apple.step2": "Futtasd: a jegyzeteidet egy fájlba menti a Fájlok alkalmazásban.",
-  "imp.apple.step3": "Gyere vissza ide, és válaszd ki a fájlt (a .zip is jó)."
+  "imp.apple.step3": "Gyere vissza ide, és válaszd ki a fájlt (a .zip is jó).",
+  "imp.kd.step1": "A Google Keepben jelöld ki az áthozni kívánt jegyzeteket, akár az összeset (számítógépen vidd az egeret a jegyzet fölé és nyomd meg a ✓ jelet, Androidon nyomd hosszan).",
+  "imp.kd.step2": "Nyisd meg a ⋮ menüt, és válaszd a „Másolás a Google Dokumentumokba” parancsot: néhány másodperc alatt a Google dokumentumot készít a jegyzeteidből.",
+  "imp.kd.step3": "Gyere vissza ide, vedd elő a dokumentumot a Google Drive-ról, és mentés előtt megmutatom a jegyzeteket.",
+  "imp.kd.full": "A címkéket és a mellékleteket is hozd át (Takeout)",
+  "imp.kd.note": "Gyors mód: a címek, a szöveg és a listák átjönnek; a címkék, a színek és a dátumok a Keepben maradnak.",
+  "imp.kd.share": "Androidon jegyzetet a Keepből is küldhetsz: Küldés → Sumi Note (telepített Sumi esetén).",
+  "imp.shared": "Jegyzet hozzáadva egy másik alkalmazásból."
 }

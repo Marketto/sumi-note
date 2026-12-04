@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Aggiungi il Comando rapido",
   "imp.apple.step1x": "Esporta le note in Markdown o testo: su Mac con un'app come Exporter, su iPhone condividendo la nota in File.",
   "imp.apple.step2": "Avvialo: salva le note in un file nell'app File.",
-  "imp.apple.step3": "Torna qui e scegli il file (anche .zip)."
+  "imp.apple.step3": "Torna qui e scegli il file (anche .zip).",
+  "imp.kd.step1": "In Google Keep seleziona le note da portare, anche tutte (sul computer passa sopra una nota e premi ✓, su Android tieni premuto).",
+  "imp.kd.step2": "Apri il menu ⋮ e scegli «Copia in Documenti Google»: in pochi secondi Google crea un documento con le note.",
+  "imp.kd.step3": "Torna qui, prendi il documento da Google Drive e ti mostro le note prima di salvarle.",
+  "imp.kd.full": "Porta anche etichette e allegati (Takeout)",
+  "imp.kd.note": "Modo veloce: arrivano titoli, testi e liste; etichette, colori e date restano in Keep.",
+  "imp.kd.share": "Da Android puoi anche mandare una nota da Keep: Invia → Sumi Note (con Sumi installata).",
+  "imp.shared": "Nota aggiunta da un'altra app."
 }

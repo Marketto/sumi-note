@@ -22,3 +22,4 @@
 - [x] Client Evernote (Thrift via ponte, testato con risposte finte) e guide per servizio (P2 + P3). Da provare con un account vero dopo chiave e ponte.
 - [ ] Privacy: ponte Evernote in 42 lingue prima di attivare l'import diretto.
 - [x] Keep da Drive (Google Picker) e guida Apple. Servono le variabili GOOGLE_API_KEY e APPLE_SHORTCUT_URL (docs/CLOUD.md, docs/APPLE.md).
+- [x] Keep veloce con «Copia in Documenti Google» e condivisione da Android (0.2.1). Da verificare con un documento vero come Google separa le note (titoli? linee?): se si dividono male, sistemare `keep-doc.js`.

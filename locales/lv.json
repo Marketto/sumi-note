@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Pievienot saīsni",
   "imp.apple.step1x": "Eksportējiet piezīmes kā Markdown vai tekstu: Mac datorā ar lietotni, piemēram, Exporter, iPhone tālrunī kopīgojot piezīmi uz Failiem.",
   "imp.apple.step2": "Palaidiet to: tā saglabās piezīmes failā lietotnē Faili.",
-  "imp.apple.step3": "Atgriezieties šeit un izvēlieties failu (der arī .zip)."
+  "imp.apple.step3": "Atgriezieties šeit un izvēlieties failu (der arī .zip).",
+  "imp.kd.step1": "Programmā Google Keep atlasiet piezīmes, ko pārnest, var arī visas (datorā pavirziet peli virs piezīmes un nospiediet ✓, Android ierīcē turiet piespiestu).",
+  "imp.kd.step2": "Atveriet izvēlni ⋮ un izvēlieties “Kopēt pakalpojumā Google dokumenti”: pēc dažām sekundēm Google izveidos dokumentu ar jūsu piezīmēm.",
+  "imp.kd.step3": "Atgriezieties šeit, paņemiet dokumentu no Google Drive, un es parādīšu piezīmes, pirms tās saglabāt.",
+  "imp.kd.full": "Pārnest arī etiķetes un pielikumus (Takeout)",
+  "imp.kd.note": "Ātrais veids: virsraksti, teksts un saraksti tiek pārnesti; etiķetes, krāsas un datumi paliek Keep.",
+  "imp.kd.share": "Android ierīcē piezīmi no Keep var arī nosūtīt: Kopīgot → Sumi Note (ja Sumi ir instalēta).",
+  "imp.shared": "Piezīme pievienota no citas lietotnes."
 }

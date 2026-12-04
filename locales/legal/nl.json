@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Je kunt notities importeren uit bestanden (.enex van Evernote, het Google Takeout-archief voor Keep, .txt, .md of .html uit Apple Notities): bestanden worden alleen op dit apparaat gelezen. Als je Evernote koppelt, leest de app je notities via een kleine dienst van de ontwikkelaar op Cloudflare (Cloudflare Inc.), die de sleutel van de app bewaart en verzoeken doorstuurt zonder de inhoud op te slaan; je Evernote-toegangscode blijft alleen op dit apparaat en je verwijdert hem met “Evernote loskoppelen” (je kunt hem ook intrekken in de instellingen van je Evernote-account). Voor Google Keep kun je de Takeout-zip kiezen uit je Google Drive: de app ziet alleen het bestand dat je kiest. De app heeft geen toegang tot Google Keep of iCloud."
+      "Je kunt notities importeren uit bestanden (.enex van Evernote, het Google Takeout-archief voor Keep, .txt, .md of .html uit Apple Notities): bestanden worden alleen op dit apparaat gelezen. Als je Evernote koppelt, leest de app je notities via een kleine dienst van de ontwikkelaar op Cloudflare (Cloudflare Inc.), die de sleutel van de app bewaart en verzoeken doorstuurt zonder de inhoud op te slaan; je Evernote-toegangscode blijft alleen op dit apparaat en je verwijdert hem met “Evernote loskoppelen” (je kunt hem ook intrekken in de instellingen van je Evernote-account). Voor Google Keep kun je uit je Google Drive het document kiezen dat is gemaakt met “Kopiëren naar Google Documenten”, of de Takeout-zip: de app ziet alleen het bestand dat je kiest. Je kunt Sumi ook een notitie sturen vanuit een andere app (bijvoorbeeld met “Delen” op Android): alleen de tekst die je deelt komt binnen. De app heeft geen toegang tot Google Keep of iCloud."
     ],
     [
       "h",

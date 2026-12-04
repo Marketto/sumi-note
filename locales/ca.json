@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Afegeix la drecera",
   "imp.apple.step1x": "Exporta les notes com a Markdown o text: al Mac amb una app com Exporter, a l'iPhone compartint la nota a Fitxers.",
   "imp.apple.step2": "Executa-la: desa les notes en un fitxer a l'app Fitxers.",
-  "imp.apple.step3": "Torna aquí i tria el fitxer (també .zip)."
+  "imp.apple.step3": "Torna aquí i tria el fitxer (també .zip).",
+  "imp.kd.step1": "A Google Keep tria les notes que vols portar, fins i tot totes (a l'ordinador passa el cursor per sobre d'una nota i prem ✓, a Android mantén-la premuda).",
+  "imp.kd.step2": "Obre el menú ⋮ i tria «Copia a Google Docs»: en pocs segons Google crea un document amb les teves notes.",
+  "imp.kd.step3": "Torna aquí, agafa el document de Google Drive i et mostraré les notes abans de desar-les.",
+  "imp.kd.full": "Porta també etiquetes i adjunts (Takeout)",
+  "imp.kd.note": "Manera ràpida: arriben títols, textos i llistes; les etiquetes, els colors i les dates es queden a Keep.",
+  "imp.kd.share": "Des d'Android també pots enviar una nota de Keep: Comparteix → Sumi Note (amb Sumi instal·lada).",
+  "imp.shared": "Nota afegida des d'una altra aplicació."
 }

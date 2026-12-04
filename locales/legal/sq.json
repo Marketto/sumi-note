@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "Mund të importosh shënime nga skedarë (.enex nga Evernote, arkivi i Google Takeout për Keep, .txt, .md ose .html nga Shënimet e Apple): skedarët lexohen vetëm në këtë pajisje. Nëse lidh Evernote, aplikacioni i lexon shënimet përmes një shërbimi të vogël të zhvilluesit në Cloudflare (Cloudflare Inc.), i cili ruan çelësin e aplikacionit dhe përcjell kërkesat pa ruajtur përmbajtjen e tyre; kodi yt i qasjes në Evernote mbetet vetëm në këtë pajisje dhe e heq me «Shkëput Evernote» (mund ta shfuqizosh edhe nga cilësimet e llogarisë tënde Evernote). Për Google Keep mund të zgjedhësh zip-in e Takeout nga Google Drive yt: aplikacioni sheh vetëm skedarin që zgjedh. Aplikacioni nuk ka qasje në Google Keep ose iCloud."
+      "Mund të importosh shënime nga skedarë (.enex nga Evernote, arkivi i Google Takeout për Keep, .txt, .md ose .html nga Shënimet e Apple): skedarët lexohen vetëm në këtë pajisje. Nëse lidh Evernote, aplikacioni i lexon shënimet përmes një shërbimi të vogël të zhvilluesit në Cloudflare (Cloudflare Inc.), i cili ruan çelësin e aplikacionit dhe përcjell kërkesat pa ruajtur përmbajtjen e tyre; kodi yt i qasjes në Evernote mbetet vetëm në këtë pajisje dhe e heq me «Shkëput Evernote» (mund ta shfuqizosh edhe nga cilësimet e llogarisë tënde Evernote). Për Google Keep mund të zgjedhësh, nga Google Drive yt, dokumentin e krijuar me «Kopjo në Google Docs» ose zip-in e Takeout: aplikacioni sheh vetëm skedarin që zgjedh. Mund t'i dërgosh Sumit edhe një shënim nga një aplikacion tjetër (për shembull me «Dërgo» në Android): arrin vetëm teksti që ndan. Aplikacioni nuk ka qasje në Google Keep ose iCloud."
     ],
     [
       "h",

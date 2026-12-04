@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Adaugă scurtătura",
   "imp.apple.step1x": "Exportă notițele ca Markdown sau text: pe Mac cu o aplicație precum Exporter, pe iPhone partajând notița în Fișiere.",
   "imp.apple.step2": "Pornește-o: îți salvează notițele într-un fișier în aplicația Fișiere.",
-  "imp.apple.step3": "Revino aici și alege fișierul (și .zip)."
+  "imp.apple.step3": "Revino aici și alege fișierul (și .zip).",
+  "imp.kd.step1": "În Google Keep selectează notițele de adus, chiar și pe toate (pe computer treci cu mouse-ul peste o notiță și apasă ✓, pe Android ține apăsat).",
+  "imp.kd.step2": "Deschide meniul ⋮ și alege „Copiază în Google Docs”: în câteva secunde Google creează un document cu notițele tale.",
+  "imp.kd.step3": "Revino aici, ia documentul din Google Drive și îți arăt notițele înainte de a le salva.",
+  "imp.kd.full": "Adu și etichetele și atașamentele (Takeout)",
+  "imp.kd.note": "Mod rapid: vin titlurile, textele și listele; etichetele, culorile și datele rămân în Keep.",
+  "imp.kd.share": "Pe Android poți trimite și o notiță din Keep: Trimite → Sumi Note (cu Sumi instalată).",
+  "imp.shared": "Notiță adăugată dintr-o altă aplicație."
 }

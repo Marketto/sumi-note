@@ -41,7 +41,7 @@
     ],
     [
       "p",
-      "You can import notes from files (.enex from Evernote, the Google Takeout archive for Keep, .txt, .md or .html from Apple Notes): files are read only on this device. If you connect Evernote, the app reads your notes through a small service run by the developer on Cloudflare (Cloudflare Inc.), which keeps the app's key and forwards requests without storing their content; your Evernote access code stays only on this device and you remove it with “Disconnect Evernote” (you can also revoke it in your Evernote account settings). For Google Keep you can pick the Takeout zip from your Google Drive: the app sees only the file you pick. The app does not access Google Keep or iCloud."
+      "You can import notes from files (.enex from Evernote, the Google Takeout archive for Keep, .txt, .md or .html from Apple Notes): files are read only on this device. If you connect Evernote, the app reads your notes through a small service run by the developer on Cloudflare (Cloudflare Inc.), which keeps the app's key and forwards requests without storing their content; your Evernote access code stays only on this device and you remove it with “Disconnect Evernote” (you can also revoke it in your Evernote account settings). For Google Keep you can pick, from your Google Drive, the document created with “Copy to Google Docs” or the Takeout zip: the app sees only the file you pick. You can also send Sumi a note from another app (for example with “Send” on Android): only the text you share arrives. The app does not access Google Keep or iCloud."
     ],
     [
       "h",

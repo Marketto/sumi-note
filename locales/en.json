@@ -161,5 +161,12 @@
   "imp.apple.addShortcut": "Add the shortcut",
   "imp.apple.step1x": "Export your notes as Markdown or text: on a Mac with an app such as Exporter, on iPhone by sharing the note to Files.",
   "imp.apple.step2": "Run it: it saves your notes to a file in the Files app.",
-  "imp.apple.step3": "Come back here and choose the file (.zip too)."
+  "imp.apple.step3": "Come back here and choose the file (.zip too).",
+  "imp.kd.step1": "In Google Keep select the notes to bring over, even all of them (on a computer hover a note and press ✓, on Android long-press).",
+  "imp.kd.step2": "Open the ⋮ menu and choose “Copy to Google Docs”: in a few seconds Google creates a document with your notes.",
+  "imp.kd.step3": "Come back here, get the document from Google Drive and I'll show you the notes before saving them.",
+  "imp.kd.full": "Also bring labels and attachments (Takeout)",
+  "imp.kd.note": "Quick way: titles, text and lists come over; labels, colours and dates stay in Keep.",
+  "imp.kd.share": "On Android you can also send a note from Keep: Send → Sumi Note (with Sumi installed).",
+  "imp.shared": "Note added from another app."
 }
