@@ -2,6 +2,11 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.3.0
+- Nuovo editor: la nota si apre a tutto schermo e si scrive con grassetto, corsivo, titoli, elenchi, caselle da spuntare e foto. Si salva da sola quando la chiudi.
+- Caselle: un tocco le spunta e le fatte scendono in fondo, come in Keep.
+- Keep da Google Drive: una sola finestra per documenti e zip di Takeout insieme, senza rifare l'accesso ogni volta.
+
 ## 0.2.7
 - Takeout da Google Drive: il selettore mostra gli zip di Takeout anche quando Drive li registra con un tipo diverso, e ha la scheda con le cartelle (apri «Takeout»).
 

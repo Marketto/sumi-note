@@ -29,13 +29,21 @@ async function askToken(prompt) {
   });
 }
 
-/** Token per il selettore di Drive (import): chiede ogni volta quale account Google usare, così si sceglie quello
- *  che ha davvero le note (spesso non è quello della sincronizzazione). Non tocca la sincronizzazione. Serve un tocco. */
-export async function driveToken() {
+/** Token per il selettore di Drive (import). Si chiede una volta e si riusa finché vale (un'ora); se c'è già quello
+ *  della sincronizzazione si usa quello. choose = true: Google mostra la scelta dell'account («Cambia account»).
+ *  Non tocca la sincronizzazione. Va chiamata da un tocco (può aprire la finestra di Google). */
+const IMPORT_KEY = "gdrive-import";
+export async function driveToken({ choose = false } = {}) {
+  if (!choose) for (const k of [IMPORT_KEY, KEY]) { const t = saved.get(k); if (t?.access && t.exp > Date.now()) return t.access; }
   const oauth = await loadGis();
   return new Promise((ok, ko) => oauth.initTokenClient({
-    client_id: CONFIG.googleClientId, scope: SCOPE, prompt: "select_account",
-    callback: r => (r.access_token ? ok(r.access_token) : ko(new Error("auth"))), error_callback: () => ko(new Error("auth")),
+    client_id: CONFIG.googleClientId, scope: SCOPE, prompt: choose ? "select_account" : "",
+    callback: r => {
+      if (!r.access_token) return ko(new Error("auth"));
+      saved.set(IMPORT_KEY, { access: r.access_token, exp: Date.now() + ((r.expires_in || 3600) - 60) * 1000 });
+      ok(r.access_token);
+    },
+    error_callback: () => ko(new Error("auth")),
   }).requestAccessToken());
 }
 

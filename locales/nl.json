@@ -106,7 +106,7 @@
   "tour.import.t": "Breng je notities mee",
   "tour.import.p": "Kies waar ze vandaan komen: Evernote, Google Keep of Apple Notes. Ik leid je stap voor stap en laat zien wat ik gevonden heb voordat ik opsla.",
   "tour.notes.t": "Je notities",
-  "tour.notes.p": "Hier staan al je notities: tik op een notitie om haar te openen en te bewerken, veeg naar links om haar te verwijderen. Met Nieuwe notitie schrijf je er een.",
+  "tour.notes.p": "Hier staan al je notities: tik op een notitie om haar te openen en te schrijven met vet, koppen, aanvinkvakjes en foto's; veeg naar links om haar te verwijderen. Met Nieuwe notitie schrijf je er een.",
   "mascot.ev.reading": "Ik lees je bestanden…|Een momentje, ik blader met al mijn armen!|Lezen, lezen… bijna klaar!",
   "mascot.ev.importFail": "Ik kan dit bestand niet lezen. Proberen we een ander?|Mijn inkt zit in de knoop: probeer een ander bestand.",
   "mascot.ev.importNone": "Ik vind hier geen notities. Kijk eens bij “Hoe exporteer ik mijn notities?”|Geen notities in deze bestanden, maar we proberen het opnieuw!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Verwijderde notities: {n}",
   "imp.rm.none": "Er zijn geen geïmporteerde notities.",
   "imp.rm.note": "Kies de groepen die weg moeten. Ze verdwijnen ook uit je gekoppelde cloud.",
-  "imp.drive.account": "Google vraagt welk account je wilt gebruiken: kies het account met je Keep-notities. Is de export in delen gesplitst (…-001.zip, …-002.zip), selecteer ze dan allemaal."
+  "imp.drive.account": "In het Google-venster kun je documenten en Takeout-zips samen kiezen (ook alle delen).",
+  "ed.back": "Sluiten en opslaan",
+  "ed.tools": "Opmaak",
+  "ed.bold": "Vet",
+  "ed.italic": "Cursief",
+  "ed.heading": "Kop",
+  "ed.list": "Lijst met opsommingstekens",
+  "ed.check": "Aanvinkvakjes",
+  "ed.photo": "Foto toevoegen",
+  "ed.ph": "Schrijf hier…",
+  "imp.drive.switch": "Een ander Google-account gebruiken"
 }

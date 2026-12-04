@@ -106,7 +106,7 @@
   "tour.import.t": "Donesi svoje bilješke",
   "tour.import.p": "Odaberi odakle dolaze: Evernote, Google Keep ili Apple Bilješke. Vodit ću te korak po korak i pokazati ti što sam pronašla prije spremanja.",
   "tour.notes.t": "Tvoje bilješke",
-  "tour.notes.p": "Ovdje su sve bilješke: dodirni bilješku da je otvoriš i urediš, povuci je ulijevo da je izbrišeš. S „Nova bilješka“ pišeš novu.",
+  "tour.notes.p": "Ovdje su sve tvoje bilješke: dodirni bilješku da je otvoriš i pišeš podebljano, s naslovima, kvadratićima i fotografijama; povuci ulijevo da je izbrišeš. Pomoću „Nova bilješka“ napišeš novu.",
   "mascot.ev.reading": "Čitam tvoje datoteke…|Trenutak, prelistavam sa svim svojim krakovima!|Čitam, čitam… skoro gotovo!",
   "mascot.ev.importFail": "Ne mogu pročitati ovu datoteku. Probamo drugu?|Moja tinta se zapetljala: probaj drugu datoteku.",
   "mascot.ev.importNone": "Ovdje ne nalazim bilješke. Pogledaj «Kako izvesti svoje bilješke?»|U ovim datotekama nema bilježaka, ali probat ćemo opet!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Uklonjeno bilješki: {n}",
   "imp.rm.none": "Nema uvezenih bilješki.",
   "imp.rm.note": "Odaberi grupe za uklanjanje. Nestat će i iz povezanog oblaka.",
-  "imp.drive.account": "Google pita koji račun koristiti: odaberi onaj na kojem su bilješke iz Keepa. Ako je izvoz podijeljen na dijelove (…-001.zip, …-002.zip), odaberi sve."
+  "imp.drive.account": "U Googleovu prozoru možeš zajedno odabrati dokumente i Takeout zip datoteke (i sve dijelove).",
+  "ed.back": "Zatvori i spremi",
+  "ed.tools": "Oblikovanje",
+  "ed.bold": "Podebljano",
+  "ed.italic": "Kurziv",
+  "ed.heading": "Naslov",
+  "ed.list": "Popis s grafičkim oznakama",
+  "ed.check": "Kvadratići za označavanje",
+  "ed.photo": "Dodaj fotografiju",
+  "ed.ph": "Piši ovdje…",
+  "imp.drive.switch": "Koristi drugi Google račun"
 }

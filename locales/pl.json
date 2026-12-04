@@ -106,7 +106,7 @@
   "tour.import.t": "Przenieś swoje notatki",
   "tour.import.p": "Wybierz, skąd pochodzą: Evernote, Google Keep lub Apple Notes. Poprowadzę cię krok po kroku i pokażę, co znalazłem, zanim zapiszę.",
   "tour.notes.t": "Twoje notatki",
-  "tour.notes.p": "Tu są wszystkie notatki: dotknij notatki, aby ją otworzyć i edytować, przesuń w lewo, aby ją usunąć. Przyciskiem Nowa notatka napiszesz nową.",
+  "tour.notes.p": "Tu są wszystkie notatki: dotknij notatki, aby ją otworzyć i pisać z pogrubieniem, nagłówkami, polami wyboru i zdjęciami; przesuń w lewo, aby ją usunąć. Przyciskiem Nowa notatka napiszesz nową.",
   "mascot.ev.reading": "Czytam Twoje pliki…|Chwileczkę, kartkuję wszystkimi ramionami!|Czytam, czytam… prawie skończone!",
   "mascot.ev.importFail": "Nie mogę odczytać tego pliku. Spróbujemy innego?|Mój atrament się splątał: spróbuj innego pliku.",
   "mascot.ev.importNone": "Nie widzę tu notatek. Zajrzyj do „Jak wyeksportować moje notatki?”|Brak notatek w tych plikach, ale spróbujemy jeszcze raz!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Usunięte notatki: {n}",
   "imp.rm.none": "Brak zaimportowanych notatek.",
   "imp.rm.note": "Wybierz grupy do usunięcia. Znikną też z połączonej chmury.",
-  "imp.drive.account": "Google zapyta, którego konta użyć: wybierz to, na którym są notatki z Keep. Jeśli eksport jest podzielony na części (…-001.zip, …-002.zip), zaznacz wszystkie."
+  "imp.drive.account": "W oknie Google możesz wybrać razem dokumenty i pliki zip z Takeout (także wszystkie części).",
+  "ed.back": "Zamknij i zapisz",
+  "ed.tools": "Formatowanie",
+  "ed.bold": "Pogrubienie",
+  "ed.italic": "Kursywa",
+  "ed.heading": "Nagłówek",
+  "ed.list": "Lista punktowana",
+  "ed.check": "Pola wyboru",
+  "ed.photo": "Dodaj zdjęcie",
+  "ed.ph": "Pisz tutaj…",
+  "imp.drive.switch": "Użyj innego konta Google"
 }

@@ -106,7 +106,7 @@
   "tour.import.t": "Sill shënimet e tua",
   "tour.import.p": "Zgjidh nga vijnë: Evernote, Google Keep ose Apple Notes. Do të të udhëheq hap pas hapi dhe do të të tregoj çfarë gjeta para se ta ruaj.",
   "tour.notes.t": "Shënimet e tua",
-  "tour.notes.p": "Këtu janë të gjitha shënimet: prek një shënim për ta hapur dhe ndryshuar, rrëshqite majtas për ta fshirë. Me Shënim i ri shkruan një.",
+  "tour.notes.p": "Këtu janë të gjitha shënimet: prek një shënim për ta hapur dhe për të shkruar me shkronja të trasha, tituj, kuti për shënim dhe foto; rrëshqite majtas për ta fshirë. Me Shënim i ri shkruan një.",
   "mascot.ev.reading": "Po i lexoj skedarët e tu…|Një çast, po i shfletoj me të gjitha krahët!|Po lexoj, po lexoj… gati!",
   "mascot.ev.importFail": "Nuk e lexoj dot këtë skedar. Provojmë një tjetër?|Boja ime u ngatërrua: provo një skedar tjetër.",
   "mascot.ev.importNone": "Nuk gjej shënime këtu. Hidh një sy te «Si t'i eksportoj shënimet e mia?»|Nuk ka shënime në këta skedarë, por do provojmë përsëri!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Shënime të hequra: {n}",
   "imp.rm.none": "Nuk ka shënime të importuara.",
   "imp.rm.note": "Zgjidh grupet që do të heqësh. Zhduken edhe nga reja e lidhur.",
-  "imp.drive.account": "Google të pyet cilën llogari të përdorë: zgjidh atë ku janë shënimet e Keep. Nëse eksporti është në pjesë (…-001.zip, …-002.zip), zgjidhi të gjitha."
+  "imp.drive.account": "Në dritaren e Google mund të zgjedhësh bashkë dokumente dhe zip të Takeout (edhe të gjitha pjesët).",
+  "ed.back": "Mbyll dhe ruaj",
+  "ed.tools": "Formatimi",
+  "ed.bold": "Të trasha",
+  "ed.italic": "Të pjerrëta",
+  "ed.heading": "Titull",
+  "ed.list": "Listë me pika",
+  "ed.check": "Kuti për shënim",
+  "ed.photo": "Shto foto",
+  "ed.ph": "Shkruaj këtu…",
+  "imp.drive.switch": "Përdor një llogari tjetër Google"
 }

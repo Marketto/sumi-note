@@ -106,7 +106,7 @@
   "tour.import.t": "Notlarını getir",
   "tour.import.p": "Notların nereden geldiğini seç: Evernote, Google Keep veya Apple Notes. Seni adım adım yönlendiririm ve kaydetmeden önce bulduklarımı gösteririm.",
   "tour.notes.t": "Notların",
-  "tour.notes.p": "Tüm notların burada: açıp düzenlemek için bir nota dokun, silmek için sola kaydır. Yeni not ile bir tane yaz.",
+  "tour.notes.p": "Tüm notların burada: bir nota dokunup açabilir, kalın yazı, başlık, onay kutusu ve fotoğrafla yazabilirsin; silmek için sola kaydır. Yeni not ile bir tane yaz.",
   "mascot.ev.reading": "Dosyalarını okuyorum…|Bir saniye, bütün kollarımla karıştırıyorum!|Okuyorum, okuyorum… neredeyse bitti!",
   "mascot.ev.importFail": "Bu dosyayı okuyamıyorum. Başka birini deneyelim mi?|Mürekkebim karıştı: farklı bir dosya dene.",
   "mascot.ev.importNone": "Burada not bulamıyorum. “Notlarımı nasıl dışa aktarırım?” bölümüne bir göz at.|Bu dosyalarda not yok ama tekrar deneriz!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Kaldırılan notlar: {n}",
   "imp.rm.none": "İçe aktarılmış not yok.",
   "imp.rm.note": "Kaldırılacak grupları seç. Bağlı buluttan da silinirler.",
-  "imp.drive.account": "Google hangi hesabın kullanılacağını sorar: Keep notlarının olduğu hesabı seç. Dışa aktarma parçalara bölündüyse (…-001.zip, …-002.zip) hepsini seç."
+  "imp.drive.account": "Google penceresinde belgeleri ve Takeout zip dosyalarını birlikte seçebilirsin (tüm parçalar da dahil).",
+  "ed.back": "Kapat ve kaydet",
+  "ed.tools": "Biçim",
+  "ed.bold": "Kalın",
+  "ed.italic": "İtalik",
+  "ed.heading": "Başlık",
+  "ed.list": "Madde işaretli liste",
+  "ed.check": "Onay kutuları",
+  "ed.photo": "Fotoğraf ekle",
+  "ed.ph": "Buraya yaz…",
+  "imp.drive.switch": "Başka bir Google hesabı kullan"
 }

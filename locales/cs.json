@@ -106,7 +106,7 @@
   "tour.import.t": "Přines své poznámky",
   "tour.import.p": "Vyber, odkud pocházejí: Evernote, Google Keep nebo Apple Notes. Provedu tě krok za krokem a před uložením ti ukážu, co jsem našel.",
   "tour.notes.t": "Tvé poznámky",
-  "tour.notes.p": "Tady jsou všechny poznámky: klepnutím poznámku otevřeš a upravíš, přetažením doleva ji smažeš. Tlačítkem Nová poznámka napíšeš novou.",
+  "tour.notes.p": "Tady jsou všechny tvé poznámky: klepni na poznámku, otevři ji a piš tučně, s nadpisy, zaškrtávacími políčky a fotkami; přejetím doleva ji smažeš. Tlačítkem Nová poznámka napíšeš novou.",
   "mascot.ev.reading": "Čtu tvé soubory…|Chviličku, listuju všemi rameny!|Čtu, čtu… skoro hotovo!",
   "mascot.ev.importFail": "Tento soubor nedokážu přečíst. Zkusíme jiný?|Můj inkoust se zamotal: zkus jiný soubor.",
   "mascot.ev.importNone": "Tady žádné poznámky nenacházím. Mrkni na „Jak exportuji své poznámky?“|V těchto souborech nejsou žádné poznámky, ale zkusíme to znovu!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Odebráno poznámek: {n}",
   "imp.rm.none": "Nejsou tu žádné importované poznámky.",
   "imp.rm.note": "Vyber skupiny k odebrání. Zmizí i z připojeného cloudu.",
-  "imp.drive.account": "Google se zeptá, který účet použít: vyber ten, kde máš poznámky z Keepu. Pokud je export rozdělený na části (…-001.zip, …-002.zip), vyber je všechny."
+  "imp.drive.account": "V okně Google můžeš vybrat najednou dokumenty i zipy z Takeoutu (i všechny části).",
+  "ed.back": "Zavřít a uložit",
+  "ed.tools": "Formát",
+  "ed.bold": "Tučně",
+  "ed.italic": "Kurzíva",
+  "ed.heading": "Nadpis",
+  "ed.list": "Odrážkový seznam",
+  "ed.check": "Zaškrtávací políčka",
+  "ed.photo": "Přidat fotku",
+  "ed.ph": "Pište sem…",
+  "imp.drive.switch": "Použít jiný účet Google"
 }

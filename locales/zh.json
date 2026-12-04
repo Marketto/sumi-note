@@ -106,7 +106,7 @@
   "tour.import.t": "带来你的笔记",
   "tour.import.p": "选择笔记来自哪里：Evernote、Google Keep 或 Apple Notes。我会一步步带你，并在保存前让你看看我找到了什么。",
   "tour.notes.t": "你的笔记",
-  "tour.notes.p": "所有笔记都在这里：点按笔记可打开并编辑，向左滑动可删除。用「新建笔记」写一条。",
+  "tour.notes.p": "所有笔记都在这里：点按笔记可打开，并用粗体、标题、勾选框和照片来写；向左滑动可删除。用「新建笔记」写一条。",
   "mascot.ev.reading": "正在读你的文件…|稍等，我用所有触手翻阅中！|读呀读… 快好啦！",
   "mascot.ev.importFail": "我读不了这个文件。换一个试试好吗？|我的墨汁缠在一起啦：换个文件试试吧。",
   "mascot.ev.importNone": "这里我没找到笔记。看看“如何导出我的笔记？”吧。|这些文件里没有笔记，不过我们再试一次！",
@@ -182,5 +182,15 @@
   "imp.rm.done": "已移除笔记：{n}",
   "imp.rm.none": "没有导入的笔记。",
   "imp.rm.note": "选择要移除的分组。它们也会从已连接的云端消失。",
-  "imp.drive.account": "Google 会询问使用哪个账号：请选择有 Keep 笔记的那个账号。如果导出分成了多个部分（…-001.zip、…-002.zip），请全部选中。"
+  "imp.drive.account": "在 Google 窗口中可以同时选择文档和 Takeout 的 zip 文件（包括所有分卷）。",
+  "ed.back": "关闭并保存",
+  "ed.tools": "格式",
+  "ed.bold": "粗体",
+  "ed.italic": "斜体",
+  "ed.heading": "标题",
+  "ed.list": "项目符号列表",
+  "ed.check": "待办勾选框",
+  "ed.photo": "添加照片",
+  "ed.ph": "在这里写…",
+  "imp.drive.switch": "使用其他 Google 账号"
 }

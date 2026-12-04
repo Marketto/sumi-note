@@ -17,6 +17,7 @@ import { setMusic, wanted, playing } from "./music.js";
 import { allNotes, putNotes, deleteNotes, replaceAll } from "./notes-db.js";
 import { makeNote, editNote } from "./logic/note.js";
 import { attachNoteList } from "./notes-list.js";
+import { setupEditor } from "./editor.js";
 import { makeBackup, readBackup } from "./logic/backup.js";
 import { setupImport } from "./import-ui.js";
 import { setupSync } from "./sync-ui.js";
@@ -52,39 +53,27 @@ function render() {
 const reload = async () => { notes = await allNotes(); render(); };
 
 function setupNotes() {
-  const dlg = $("#noteDlg");
-  let editing = null; // nota aperta, oppure null per una nota nuova
-  const open = n => {
-    editing = n || null;
-    $("#noteDlgT").textContent = t(n ? "note.edit" : "note.new");
-    $("#noteTitle").value = n?.title || ""; $("#noteBody").value = n?.body || "";
-    $("#noteDel").hidden = !n;
-    dlg.returnValue = ""; dlg.showModal();
-  };
-  $("#newNote").onclick = () => open(); $("#firstNote").onclick = () => open();
   // Elimina subito, con «Annulla» nell'avviso (niente domande di conferma).
   const remove = async id => {
     const n = notes.find(x => x.id === id); if (!n) return;
     await deleteNotes([id]); await reload(); sync.changed(); usage.track("delete");
     toast(t("note.deleted"), { label: t("backup.undo"), run: async () => { await putNotes([n]); await reload(); sync.changed(); } });
   };
-  attachNoteList($("#notes"), { onOpen: id => open(notes.find(x => x.id === id)), onDelete: remove });
-  dlg.onclose = async () => {
-    const n = editing; editing = null;
-    if (dlg.returnValue === "delete" && n) return remove(n.id);
-    if (dlg.returnValue !== "save") return;
-    const title = $("#noteTitle").value.trim(), body = $("#noteBody").value;
+  const editor = setupEditor({ t, onClose: async ({ note: n, how, title, body, attachments }) => {
+    if (how === "delete") return n && remove(n.id);
     if (n) {
-      const e = editNote(n, { title, body });
+      const e = editNote(n, { title, body, attachments });
       if (!e) return remove(n.id);
       if (e === n) return;
       await putNotes([e]); await reload(); sync.changed(); usage.track("edit");
       return;
     }
-    if (!title && !body.trim()) { mascot.say("empty", "think"); return; }
-    await putNotes([makeNote({ title, body, source: "sumi" })]); await reload(); sync.changed();
+    if (!title.trim() && !body.trim()) return;
+    await putNotes([makeNote({ title, body, attachments, source: "sumi" })]); await reload(); sync.changed();
     mascot.say("added"); usage.track("add");
-  };
+  } });
+  $("#newNote").onclick = () => editor.open(); $("#firstNote").onclick = () => editor.open();
+  attachNoteList($("#notes"), { onOpen: id => editor.open(notes.find(x => x.id === id)), onDelete: remove });
 }
 
 function setupSettings() {

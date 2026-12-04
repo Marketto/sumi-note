@@ -106,7 +106,7 @@
   "tour.import.t": "Porta les teves notes",
   "tour.import.p": "Tria d'on vénen: Evernote, Google Keep o Apple Notes. Et guiaré pas a pas i et mostraré què he trobat abans de desar.",
   "tour.notes.t": "Les teves notes",
-  "tour.notes.p": "Aquí hi ha totes les notes: toca una nota per obrir-la i editar-la, llisca-la cap a l'esquerra per eliminar-la. Amb Nota nova n'escrius una.",
+  "tour.notes.p": "Aquí tens totes les notes: toca una nota per obrir-la i escriure amb negreta, títols, caselles per marcar i fotos; llisca-la cap a l'esquerra per eliminar-la. Amb Nota nova en 'escrius una.",
   "mascot.ev.reading": "Llegint els teus fitxers…|Un moment, els vaig fullejant amb tots els meus braços!|Llegeixo, llegeixo… gairebé acabat!",
   "mascot.ev.importFail": "No puc llegir aquest fitxer. En provem un altre?|La meva tinta s'ha embolicat: prova un fitxer diferent.",
   "mascot.ev.importNone": "Aquí no trobo notes. Fes un cop d'ull a «Com exporto les meves notes?»|No hi ha notes en aquests fitxers, però ho tornarem a provar!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Notes tretes: {n}",
   "imp.rm.none": "No hi ha notes importades.",
   "imp.rm.note": "Tria els grups que vols treure. També desapareixen del núvol connectat.",
-  "imp.drive.account": "Google et pregunta quin compte vols fer servir: tria el que té les notes de Keep. Si l'exportació està en parts (…-001.zip, …-002.zip), selecciona-les totes."
+  "imp.drive.account": "A la finestra de Google pots triar alhora documents i zips de Takeout (també totes les parts).",
+  "ed.back": "Tanca i desa",
+  "ed.tools": "Format",
+  "ed.bold": "Negreta",
+  "ed.italic": "Cursiva",
+  "ed.heading": "Títol",
+  "ed.list": "Llista amb punts",
+  "ed.check": "Caselles per marcar",
+  "ed.photo": "Afegeix una foto",
+  "ed.ph": "Escriu aquí…",
+  "imp.drive.switch": "Fes servir un altre compte de Google"
 }

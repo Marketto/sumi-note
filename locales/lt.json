@@ -106,7 +106,7 @@
   "tour.import.t": "Perkelk savo užrašus",
   "tour.import.p": "Pasirinkite, iš kur jie ateina: Evernote, Google Keep ar Apple Notes. Vesiu jus žingsnis po žingsnio ir parodysiu, ką radau, prieš išsaugodama.",
   "tour.notes.t": "Tavo užrašai",
-  "tour.notes.p": "Čia visi tavo užrašai: paliesk užrašą, kad atidarytum ir redaguotum, braukite kairėn, kad ištrintum. Su „Naujas užrašas“ parašai naują.",
+  "tour.notes.p": "Čia visi tavo užrašai: paliesk užrašą, kad jį atidarytum ir rašytum su pastorinimu, antraštėmis, žymimaisiais langeliais ir nuotraukomis; braukite kairėn, kad ištrintum. Su „Naujas užrašas“ parašai naują.",
   "mascot.ev.reading": "Skaitau tavo failus…|Akimirką, vartau visomis rankomis!|Skaitau, skaitau… beveik baigiau!",
   "mascot.ev.importFail": "Negaliu perskaityti šio failo. Pabandykime kitą?|Mano rašalas susipynė: išbandyk kitą failą.",
   "mascot.ev.importNone": "Čia užrašų neradau. Pažiūrėk „Kaip eksportuoti savo užrašus?“|Šiuose failuose užrašų nėra, bet pabandysime dar kartą!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Pašalinta užrašų: {n}",
   "imp.rm.none": "Importuotų užrašų nėra.",
   "imp.rm.note": "Pasirink grupes, kurias pašalinti. Jos dings ir iš prijungto debesies.",
-  "imp.drive.account": "Google paklaus, kurią paskyrą naudoti: pasirink tą, kurioje yra Keep užrašai. Jei eksportas padalytas į dalis (…-001.zip, …-002.zip), pažymėk jas visas."
+  "imp.drive.account": "„Google“ lange gali kartu pasirinkti dokumentus ir „Takeout“ zip failus (taip pat visas dalis).",
+  "ed.back": "Uždaryti ir išsaugoti",
+  "ed.tools": "Formatavimas",
+  "ed.bold": "Pastorinti",
+  "ed.italic": "Kursyvas",
+  "ed.heading": "Antraštė",
+  "ed.list": "Sąrašas su ženkleliais",
+  "ed.check": "Žymimieji langeliai",
+  "ed.photo": "Pridėti nuotrauką",
+  "ed.ph": "Rašyk čia…",
+  "imp.drive.switch": "Naudoti kitą „Google“ paskyrą"
 }

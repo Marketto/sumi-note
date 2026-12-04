@@ -106,7 +106,7 @@
   "tour.import.t": "Ekarri zure oharrak",
   "tour.import.p": "Aukeratu nondik datozen: Evernote, Google Keep edo Apple Notes. Pausoz pauso gidatuko zaitut eta gorde aurretik aurkitutakoa erakutsiko dizut.",
   "tour.notes.t": "Zure oharrak",
-  "tour.notes.p": "Hemen daude ohar guztiak: ukitu ohar bat irekitzeko eta editatzeko, irristatu ezkerrera ezabatzeko. Ohar berria botoiarekin bat idazten duzu.",
+  "tour.notes.p": "Hemen dituzu ohar guztiak: ukitu ohar bat irekitzeko eta lodia, izenburuak, markatzeko laukiak eta argazkiak erabiliz idazteko; pasatu ezkerrera ezabatzeko. «Ohar berria» botoiarekin bat idazten duzu.",
   "mascot.ev.reading": "Zure fitxategiak irakurtzen…|Une bat, besoi guztiekin orriak pasatzen ari naiz!|Irakurtzen, irakurtzen… ia amaitu dut!",
   "mascot.ev.importFail": "Ezin dut fitxategi hau irakurri. Beste bat probatuko dugu?|Nire tinta korapilatu da: probatu beste fitxategi bat.",
   "mascot.ev.importNone": "Ezin dut oharrik aurkitu hemen. Begiratu “Nola esportatu ditut nire oharrak?”|Ez dago oharrik fitxategi hauetan, baina berriro saiatuko gara!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Kendutako oharrak: {n}",
   "imp.rm.none": "Ez dago inportatutako oharrik.",
   "imp.rm.note": "Aukeratu kendu nahi dituzun taldeak. Konektatutako hodeitik ere desagertuko dira.",
-  "imp.drive.account": "Googlek zein kontu erabili galdetuko dizu: aukeratu Keep-eko oharrak dituena. Esportazioa zatitan badago (…-001.zip, …-002.zip), hautatu guztiak."
+  "imp.drive.account": "Google-ren leihoan dokumentuak eta Takeout-eko zip-ak batera aukera ditzakezu (zati guztiak ere bai).",
+  "ed.back": "Itxi eta gorde",
+  "ed.tools": "Formatua",
+  "ed.bold": "Lodia",
+  "ed.italic": "Etzana",
+  "ed.heading": "Izenburua",
+  "ed.list": "Zerrenda",
+  "ed.check": "Markatzeko laukiak",
+  "ed.photo": "Gehitu argazkia",
+  "ed.ph": "Idatzi hemen…",
+  "imp.drive.switch": "Erabili beste Google kontu bat"
 }

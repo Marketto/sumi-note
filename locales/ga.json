@@ -106,7 +106,7 @@
   "tour.import.t": "Tabhair do nótaí leat",
   "tour.import.p": "Roghnaigh cárb as a dtagann siad: Evernote, Google Keep nó Apple Notes. Treoreoidh mé thú céim ar chéim agus taispeánfaidh mé duit cad a fuair mé sular sábhálaim.",
   "tour.notes.t": "Do nótaí",
-  "tour.notes.p": "Tá do nótaí go léir anseo: tapáil nóta chun é a oscailt agus a chur in eagar, svaidhpeáil ar chlé é chun é a scriosadh. Le Nóta nua scríobhann tú ceann.",
+  "tour.notes.p": "Tá do nótaí uile anseo: tapáil nóta chun é a oscailt agus scríobh le trom, teidil, boscaí tic agus grianghraif; svaidhp ar chlé chun é a scriosadh. Le Nóta nua scríobhann tú ceann.",
   "mascot.ev.reading": "Ag léamh do chomhad…|Nóiméad amháin, tá mé ag scrúdú le mo ghéaga ar fad!|Ag léamh, ag léamh… beagnach déanta!",
   "mascot.ev.importFail": "Ní féidir liom an comhad seo a léamh. Bainimis triail as ceann eile?|Tá mo dhúch tite i bhfostú: bain triail as comhad eile.",
   "mascot.ev.importNone": "Ní féidir liom nótaí a aimsiú anseo. Féach ar “Conas a easpórtálaim mo nótaí?”|Níl nótaí sna comhaid seo, ach bainfimid triail eile!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Nótaí bainte: {n}",
   "imp.rm.none": "Níl aon nótaí iompórtáilte ann.",
   "imp.rm.note": "Roghnaigh na grúpaí le baint. Imeoidh siad ón scamall ceangailte freisin.",
-  "imp.drive.account": "Fiafraíonn Google cén cuntas le húsáid: roghnaigh an ceann ina bhfuil do nótaí Keep. Má tá an t-easpórtáil i bpáirteanna (…-001.zip, …-002.zip), roghnaigh iad go léir."
+  "imp.drive.account": "I bhfuinneog Google is féidir leat doiciméid agus zipeanna Takeout a roghnú le chéile (gach cuid freisin).",
+  "ed.back": "Dún agus sábháil",
+  "ed.tools": "Formáidiú",
+  "ed.bold": "Trom",
+  "ed.italic": "Iodálach",
+  "ed.heading": "Teideal",
+  "ed.list": "Liosta urchair",
+  "ed.check": "Boscaí tic",
+  "ed.photo": "Cuir grianghraf leis",
+  "ed.ph": "Scríobh anseo…",
+  "imp.drive.switch": "Úsáid cuntas Google eile"
 }

@@ -106,7 +106,7 @@
   "tour.import.t": "Bring your notes",
   "tour.import.p": "Choose where they come from: Evernote, Google Keep or Apple Notes. I'll guide you step by step and show you what I found before saving.",
   "tour.notes.t": "Your notes",
-  "tour.notes.p": "All your notes are here: tap a note to open and edit it, swipe it left to delete it. Use New note to write one.",
+  "tour.notes.p": "All your notes are here: tap a note to open it and write with bold, headings, checkboxes and photos; swipe it left to delete it. Use New note to write one.",
   "mascot.ev.reading": "Reading your files…|One moment, I'm flipping through with all my arms!|Reading, reading… almost done!",
   "mascot.ev.importFail": "I can't read this file. Shall we try another one?|My ink got tangled: try a different file.",
   "mascot.ev.importNone": "I can't find notes in here. Have a look at “How do I export my notes?”|No notes in these files, but we'll try again!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Notes removed: {n}",
   "imp.rm.none": "There are no imported notes.",
   "imp.rm.note": "Choose the groups to remove. They also disappear from your connected cloud.",
-  "imp.drive.account": "Google asks which account to use: pick the one that has your Keep notes. If the export is split into parts (…-001.zip, …-002.zip), select them all."
+  "imp.drive.account": "In Google's window you can pick documents and Takeout zips together (all the parts too).",
+  "ed.back": "Close and save",
+  "ed.tools": "Formatting",
+  "ed.bold": "Bold",
+  "ed.italic": "Italic",
+  "ed.heading": "Heading",
+  "ed.list": "Bulleted list",
+  "ed.check": "Checkboxes",
+  "ed.photo": "Add photo",
+  "ed.ph": "Write here…",
+  "imp.drive.switch": "Use another Google account"
 }

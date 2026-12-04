@@ -106,7 +106,7 @@
   "tour.import.t": "Hol deine Notizen",
   "tour.import.p": "Wähle, woher sie kommen: Evernote, Google Keep oder Apple Notes. Ich führe dich Schritt für Schritt und zeige dir vor dem Speichern, was ich gefunden habe.",
   "tour.notes.t": "Deine Notizen",
-  "tour.notes.p": "Hier sind alle Notizen: Tippe auf eine Notiz, um sie zu öffnen und zu bearbeiten, wische sie nach links, um sie zu löschen. Mit Neue Notiz schreibst du eine.",
+  "tour.notes.p": "Hier findest du alle Notizen: Tippe auf eine Notiz, um sie zu öffnen und mit Fett, Überschriften, Kästchen zum Abhaken und Fotos zu schreiben; wische sie nach links, um sie zu löschen. Mit Neue Notiz schreibst du eine.",
   "mascot.ev.reading": "Ich lese deine Dateien…|Einen Moment, ich blättere mit allen Armen!|Ich lese, ich lese… gleich fertig!",
   "mascot.ev.importFail": "Ich kann diese Datei nicht lesen. Probieren wir eine andere?|Meine Tinte hat sich verheddert: Versuch es mit einer anderen Datei.",
   "mascot.ev.importNone": "Hier finde ich keine Notizen. Schau dir „Wie exportiere ich meine Notizen?“ an.|Keine Notizen in diesen Dateien, aber wir versuchen es nochmal!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Entfernte Notizen: {n}",
   "imp.rm.none": "Es gibt keine importierten Notizen.",
   "imp.rm.note": "Wähle die Gruppen zum Entfernen. Sie verschwinden auch aus der verbundenen Cloud.",
-  "imp.drive.account": "Google fragt, welches Konto verwendet werden soll: Wähle das Konto mit deinen Keep-Notizen. Ist der Export in Teile aufgeteilt (…-001.zip, …-002.zip), wähle alle aus."
+  "imp.drive.account": "Im Google-Fenster kannst du Dokumente und Takeout-Zips zusammen auswählen (auch alle Teile).",
+  "ed.back": "Schließen und speichern",
+  "ed.tools": "Format",
+  "ed.bold": "Fett",
+  "ed.italic": "Kursiv",
+  "ed.heading": "Überschrift",
+  "ed.list": "Aufzählung",
+  "ed.check": "Kästchen zum Abhaken",
+  "ed.photo": "Foto hinzufügen",
+  "ed.ph": "Hier schreiben…",
+  "imp.drive.switch": "Anderes Google-Konto verwenden"
 }

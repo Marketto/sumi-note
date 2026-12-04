@@ -106,7 +106,7 @@
   "tour.import.t": "Komdu með minnismiðana þína",
   "tour.import.p": "Veldu hvaðan þær koma: Evernote, Google Keep eða Apple Notes. Ég leiðbeini þér skref fyrir skref og sýni þér hvað ég fann áður en ég vista.",
   "tour.notes.t": "Minnismiðarnir þínir",
-  "tour.notes.p": "Hér eru allar glósurnar: ýttu á glósu til að opna og breyta henni, strjúktu til vinstri til að eyða henni. Með Ný glósa skrifar þú nýja.",
+  "tour.notes.p": "Hér eru allar glósurnar þínar: ýttu á glósu til að opna hana og skrifa með feitletrun, fyrirsögnum, gátreitum og myndum; strjúktu til vinstri til að eyða henni. Með „Nýr minnismiði“ skrifarðu nýja.",
   "mascot.ev.reading": "Les skrárnar þínar…|Augnablik, ég fletti í gegn með öllum örmunum mínum!|Les, les… næstum búið!",
   "mascot.ev.importFail": "Ég get ekki lesið þessa skrá. Prófum aðra?|Blekið mitt flæktist: prófaðu aðra skrá.",
   "mascot.ev.importNone": "Ég finn enga minnismiða hér. Líttu á „Hvernig flyt ég út minnismiðana mína?“|Engir minnismiðar í þessum skrám, en við reynum aftur!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Glósur fjarlægðar: {n}",
   "imp.rm.none": "Engar innfluttar glósur.",
   "imp.rm.note": "Veldu hópana sem á að fjarlægja. Þeir hverfa líka úr tengdu skýi.",
-  "imp.drive.account": "Google spyr hvaða reikning eigi að nota: veldu þann sem er með Keep-glósurnar. Ef útflutningurinn er í hlutum (…-001.zip, …-002.zip) skaltu velja þá alla."
+  "imp.drive.account": "Í glugga Google geturðu valið skjöl og Takeout-zip saman (líka alla hluta).",
+  "ed.back": "Loka og vista",
+  "ed.tools": "Snið",
+  "ed.bold": "Feitletrað",
+  "ed.italic": "Skáletrað",
+  "ed.heading": "Fyrirsögn",
+  "ed.list": "Punktalisti",
+  "ed.check": "Gátreitir",
+  "ed.photo": "Bæta við mynd",
+  "ed.ph": "Skrifaðu hér…",
+  "imp.drive.switch": "Nota annan Google-reikning"
 }

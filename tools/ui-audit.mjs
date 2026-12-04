@@ -94,9 +94,9 @@ for (const run of RUNS) {
   while (await page.locator(".tour").count()) { await page.keyboard.press("Escape"); await page.waitForTimeout(150); }
   await audit(page, `benvenuto ${theme}@${w}`);
   await page.click("#firstNote"); await page.waitForTimeout(200);
-  await page.fill("#noteTitle", "Nota di prova con un titolo abbastanza lungo da andare a capo"); await page.fill("#noteBody", "Prima riga\n- [ ] da fare");
+  await page.fill("#noteTitle", "Nota di prova con un titolo abbastanza lungo da andare a capo"); await page.click("#noteBody"); await page.keyboard.type("Prima riga"); await page.keyboard.press("Enter"); await page.click('[data-tool="check"]'); await page.keyboard.type("da fare");
   await audit(page, `nuova nota ${theme}@${w}`);
-  await page.click('#noteForm button[value="save"]'); await page.waitForTimeout(300);
+  await page.click("#edBack"); await page.waitForTimeout(300);
   await audit(page, `principale ${theme}@${w}`);
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/principale-${theme}-${w}.png`, fullPage: true });
   await page.click("#settingsBtn"); await page.waitForTimeout(200);

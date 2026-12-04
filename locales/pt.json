@@ -106,7 +106,7 @@
   "tour.import.t": "Traz as tuas notas",
   "tour.import.p": "Escolha de onde vêm: Evernote, Google Keep ou Apple Notes. Guio-o passo a passo e mostro o que encontrei antes de guardar.",
   "tour.notes.t": "As tuas notas",
-  "tour.notes.p": "Aqui estão todas as notas: toca numa nota para a abrir e editar, desliza-a para a esquerda para a eliminar. Com Nova nota escreves uma.",
+  "tour.notes.p": "Aqui estão todas as notas: toca numa nota para a abrir e escrever com negrito, títulos, caixas para marcar e fotos; desliza-a para a esquerda para a eliminar. Com Nova nota escreves uma.",
   "mascot.ev.reading": "A ler os teus ficheiros…|Um momento, estou a folhear com todos os meus braços!|A ler, a ler… quase pronto!",
   "mascot.ev.importFail": "Não consigo ler este ficheiro. Tentamos outro?|A minha tinta ficou toda enrolada: experimenta outro ficheiro.",
   "mascot.ev.importNone": "Não encontro notas aqui. Dá uma vista de olhos a “Como exporto as minhas notas?”|Não há notas nestes ficheiros, mas vamos tentar outra vez!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Notas removidas: {n}",
   "imp.rm.none": "Não há notas importadas.",
   "imp.rm.note": "Escolhe os grupos a remover. Também desaparecem da nuvem ligada.",
-  "imp.drive.account": "A Google pergunta que conta usar: escolhe a que tem as notas do Keep. Se a exportação estiver em várias partes (…-001.zip, …-002.zip), seleciona-as todas."
+  "imp.drive.account": "Na janela da Google podes escolher juntos documentos e zips do Takeout (também todas as partes).",
+  "ed.back": "Fechar e guardar",
+  "ed.tools": "Formatação",
+  "ed.bold": "Negrito",
+  "ed.italic": "Itálico",
+  "ed.heading": "Título",
+  "ed.list": "Lista com marcadores",
+  "ed.check": "Caixas para marcar",
+  "ed.photo": "Adicionar foto",
+  "ed.ph": "Escreve aqui…",
+  "imp.drive.switch": "Usar outra conta Google"
 }

@@ -21,4 +21,8 @@ export const ICONS = {
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle class="f" cx="12" cy="7.8" r="1.2"/>',
   upload: '<path d="M12 15.5v-11M7.5 9L12 4.5 16.5 9"/><path d="M4.5 16.5v1.5a2.5 2.5 0 0 0 2.5 2.5h10a2.5 2.5 0 0 0 2.5-2.5v-1.5"/>',
   cloud: '<path d="M7 18.5h10a4 4 0 0 0 .6-8 6 6 0 0 0-11.4 1.4A3.3 3.3 0 0 0 7 18.5z"/>',
+  back: '<path d="M15 5l-7 7 7 7"/>',
+  list: '<circle class="f" cx="5" cy="6.5" r="1.4"/><circle class="f" cx="5" cy="12" r="1.4"/><circle class="f" cx="5" cy="17.5" r="1.4"/><path d="M9.5 6.5h10M9.5 12h10M9.5 17.5h10"/>',
+  checklist: '<rect x="3" y="4" width="6" height="6" rx="1.5"/><path d="M4.4 15.6l1.4 1.4 2.8-3"/><path d="M12.5 7h8M12.5 16h8"/>',
+  image: '<rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M3.5 17.5l5-4.5 4 3.5 3-2.5 4.5 4"/>',
 };

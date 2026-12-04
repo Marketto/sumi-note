@@ -106,7 +106,7 @@
   "tour.import.t": "Apporte tes notes",
   "tour.import.p": "Choisissez d'où elles viennent : Evernote, Google Keep ou Apple Notes. Je vous guide pas à pas et je vous montre ce que j'ai trouvé avant d'enregistrer.",
   "tour.notes.t": "Tes notes",
-  "tour.notes.p": "Toutes tes notes sont ici : touche une note pour l'ouvrir et la modifier, fais-la glisser vers la gauche pour la supprimer. Avec Nouvelle note, tu en écris une.",
+  "tour.notes.p": "Toutes tes notes sont ici : touche une note pour l'ouvrir et écrire avec du gras, des titres, des cases à cocher et des photos ; fais-la glisser vers la gauche pour la supprimer. Avec Nouvelle note, tu en écris une.",
   "mascot.ev.reading": "Je lis tes fichiers…|Un instant, je feuillette avec tous mes bras !|Je lis, je lis… presque fini !",
   "mascot.ev.importFail": "Je n'arrive pas à lire ce fichier. On en essaie un autre ?|Mon encre s'est emmêlée : essaie un autre fichier.",
   "mascot.ev.importNone": "Je ne trouve pas de notes ici. Jette un œil à « Comment exporter mes notes ? »|Pas de notes dans ces fichiers, mais on réessaiera !",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Notes retirées : {n}",
   "imp.rm.none": "Aucune note importée.",
   "imp.rm.note": "Choisis les groupes à retirer. Ils disparaissent aussi du cloud connecté.",
-  "imp.drive.account": "Google te demande quel compte utiliser : choisis celui qui contient tes notes Keep. Si l'export est en plusieurs parties (…-001.zip, …-002.zip), sélectionne-les toutes."
+  "imp.drive.account": "Dans la fenêtre de Google, tu peux choisir ensemble des documents et des zip Takeout (toutes les parties aussi).",
+  "ed.back": "Fermer et enregistrer",
+  "ed.tools": "Mise en forme",
+  "ed.bold": "Gras",
+  "ed.italic": "Italique",
+  "ed.heading": "Titre",
+  "ed.list": "Liste à puces",
+  "ed.check": "Cases à cocher",
+  "ed.photo": "Ajouter une photo",
+  "ed.ph": "Écris ici…",
+  "imp.drive.switch": "Utiliser un autre compte Google"
 }

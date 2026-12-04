@@ -106,7 +106,7 @@
   "tour.import.t": "Ġib in-noti tiegħek",
   "tour.import.p": "Agħżel minn fejn ġejjin: Evernote, Google Keep jew Apple Notes. Nuruk pass pass u nurik dak li sibt qabel ma nsejvja.",
   "tour.notes.t": "In-noti tiegħek",
-  "tour.notes.p": "Hawn għandek in-noti kollha: agħfas nota biex tiftaħha u teditjaha, kaxkarha lejn ix-xellug biex tħassarha. B'Nota ġdida tikteb waħda.",
+  "tour.notes.p": "Hawn għandek in-noti kollha: agħfas nota biex tiftaħha u tikteb b'grassett, titli, kaxxi li timmarka u ritratti; kaxkarha lejn ix-xellug biex tħassarha. B'Nota ġdida tikteb waħda.",
   "mascot.ev.reading": "Qed naqra l-fajls tiegħek…|Mument, qed inkarkar bil-brazzi kollha tiegħi!|Qed naqra, qed naqra… kważi lest!",
   "mascot.ev.importFail": "Ma nistax naqra dan il-fajl. Nippruvaw ieħor?|L-linka tiegħi tħabblet: ipprova fajl differenti.",
   "mascot.ev.importNone": "Ma nsib l-ebda noti hawn. Ara “Kif nesporta n-noti tiegħi?”|L-ebda noti f'dawn il-fajls, imma nerġgħu nippruvaw!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Noti mneħħija: {n}",
   "imp.rm.none": "M'hemmx noti importati.",
   "imp.rm.note": "Agħżel il-gruppi li trid tneħħi. Jisparixxu wkoll mill-cloud konness.",
-  "imp.drive.account": "Google jistaqsik liema kont tuża: agħżel dak li fih in-noti ta' Keep. Jekk l-esportazzjoni hija f'partijiet (…-001.zip, …-002.zip), agħżilhom kollha."
+  "imp.drive.account": "Fit-tieqa ta' Google tista' tagħżel flimkien dokumenti u zips ta' Takeout (anke l-partijiet kollha).",
+  "ed.back": "Għalaq u salva",
+  "ed.tools": "Formattjar",
+  "ed.bold": "Grassett",
+  "ed.italic": "Korsiv",
+  "ed.heading": "Titlu",
+  "ed.list": "Lista bil-punti",
+  "ed.check": "Kaxxi li timmarka",
+  "ed.photo": "Żid ritratt",
+  "ed.ph": "Ikteb hawn…",
+  "imp.drive.switch": "Uża kont Google ieħor"
 }

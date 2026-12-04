@@ -106,7 +106,7 @@
   "tour.import.t": "Bréng deng Notizen",
   "tour.import.p": "Wiel aus, wou s de se hierhëls: Evernote, Google Keep oder Apple Notizen. Ech féieren dech Schrëtt fir Schrëtt a weisen dir, wat ech fonnt hunn, éier ech et späicheren.",
   "tour.notes.t": "Deng Notizen",
-  "tour.notes.p": "Hei sinn all deng Notizen: tipp op eng Notiz fir se opzemaachen an z'änneren, wisch se no lénks fir se ze läschen. Mat Nei Notiz schreifs de eng.",
+  "tour.notes.p": "Hei sinn all deng Notizen: tipp op eng Notiz fir se opzemaachen a mat Fett, Titelen, Kontrollkäschten a Fotoen ze schreiwen; wësch no lénks fir se ze läschen. Mat „Nei Notiz“ schreifs du eng nei.",
   "mascot.ev.reading": "Ech liesen deng Dateien…|Een Ament, ech blädere mat all menge Äerm!|Liesen, liesen… bal fäerdeg!",
   "mascot.ev.importFail": "Ech kann dës Datei net liesen. Probéiere mer eng aner?|Meng Tënt huet sech verwéckelt: probéier eng aner Datei.",
   "mascot.ev.importNone": "Ech fannen hei keng Notizen. Kuck mol bei „Wéi exportéieren ech meng Notizen?“|Keng Notizen an dësen Dateien, mee mir probéieren et nach eng Kéier!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Ewechgeholl Notizen: {n}",
   "imp.rm.none": "Et gëtt keng importéiert Notizen.",
   "imp.rm.note": "Wiel d'Gruppen, déi ewech sollen. Si verschwannen och aus der verbonnener Cloud.",
-  "imp.drive.account": "Google freet, wéi ee Kont benotzt soll ginn: wiel deen, wou deng Keep-Notizen sinn. Wann den Export an Deeler ass (…-001.zip, …-002.zip), wiel se all."
+  "imp.drive.account": "Am Google-Fënster kanns du Dokumenter an Takeout-Zips zesumme wielen (och all Deeler).",
+  "ed.back": "Zoumaachen a späicheren",
+  "ed.tools": "Formatéierung",
+  "ed.bold": "Fett",
+  "ed.italic": "Kursiv",
+  "ed.heading": "Titel",
+  "ed.list": "Opziedung",
+  "ed.check": "Kontrollkäschten",
+  "ed.photo": "Foto derbäisetzen",
+  "ed.ph": "Schreif hei…",
+  "imp.drive.switch": "En anere Google-Kont benotzen"
 }

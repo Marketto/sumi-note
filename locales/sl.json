@@ -106,7 +106,7 @@
   "tour.import.t": "Prenesi svoje zapiske",
   "tour.import.p": "Izberite, od kod prihajajo: Evernote, Google Keep ali Apple Notes. Vodim vas korak za korakom in pokažem, kaj sem našla, preden shranim.",
   "tour.notes.t": "Tvoji zapiski",
-  "tour.notes.p": "Tukaj so vsi zapiski: tapni zapisek, da ga odpreš in urediš, podrsaj ga levo, da ga izbrišeš. Z Nov zapisek napišeš novega.",
+  "tour.notes.p": "Tukaj so vsi zapiski: tapni zapisek, da ga odpreš in pišeš s krepkim tiskom, naslovi, polji za obkljukanje in fotografijami; podrsaj ga levo, da ga izbrišeš. Z Nov zapisek napišeš novega.",
   "mascot.ev.reading": "Berem tvoje datoteke…|Trenutek, listam z vsemi kraki!|Berem, berem… skoraj končano!",
   "mascot.ev.importFail": "Te datoteke ne morem prebrati. Poskusiva z drugo?|Moje črnilo se je zapletlo: poskusi z drugo datoteko.",
   "mascot.ev.importNone": "Tukaj ne najdem zapiskov. Poglej »Kako izvozim svoje zapiske?«|V teh datotekah ni zapiskov, a poskusimo znova!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Odstranjeni zapiski: {n}",
   "imp.rm.none": "Ni uvoženih zapiskov.",
   "imp.rm.note": "Izberi skupine za odstranitev. Izginejo tudi iz povezanega oblaka.",
-  "imp.drive.account": "Google vpraša, kateri račun uporabiti: izberi tistega, kjer so zapiski iz Keepa. Če je izvoz razdeljen na dele (…-001.zip, …-002.zip), izberi vse."
+  "imp.drive.account": "V Googlovem oknu lahko skupaj izbereš dokumente in zip datoteke Takeout (tudi vse dele).",
+  "ed.back": "Zapri in shrani",
+  "ed.tools": "Oblikovanje",
+  "ed.bold": "Krepko",
+  "ed.italic": "Ležeče",
+  "ed.heading": "Naslov",
+  "ed.list": "Seznam z alinejami",
+  "ed.check": "Polja za obkljukanje",
+  "ed.photo": "Dodaj fotografijo",
+  "ed.ph": "Piši tukaj…",
+  "imp.drive.switch": "Uporabi drug račun Google"
 }

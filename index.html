@@ -144,13 +144,25 @@
   </form>
 </dialog>
 
-<dialog id="noteDlg" aria-labelledby="noteDlgT">
-  <form method="dialog" class="sheet" id="noteForm">
-    <div class="sheet-head"><h2 id="noteDlgT" data-i18n="note.new"></h2><button class="icon-btn" value="cancel" data-i18n-aria="ui.close" formnovalidate><i class="ic ic-close" aria-hidden="true"></i></button></div>
-    <label class="field"><span data-i18n="note.title"></span><input id="noteTitle" autocomplete="off"></label>
-    <label class="field"><span data-i18n="note.text"></span><textarea id="noteBody" rows="8"></textarea></label>
-    <div class="btns"><button class="btn danger" value="delete" id="noteDel" formnovalidate hidden data-i18n="note.delete"></button><button class="btn" value="save" data-i18n="note.save"></button></div>
-  </form>
+<dialog id="noteDlg" class="full" aria-labelledby="noteDlgT">
+  <div class="ed">
+    <div class="ed-bar">
+      <button class="icon-btn" type="button" id="edBack" data-i18n-aria="ed.back"><i class="ic ic-back" aria-hidden="true"></i></button>
+      <h2 id="noteDlgT" class="ed-h" data-i18n="note.new"></h2>
+      <button class="icon-btn" type="button" id="noteDel" data-i18n-aria="note.delete" hidden><i class="ic ic-trash" aria-hidden="true"></i></button>
+    </div>
+    <input id="noteTitle" class="ed-title" autocomplete="off" data-i18n-placeholder="note.title" data-i18n-aria="note.title">
+    <div id="noteBody" class="ed-body" contenteditable="true" role="textbox" aria-multiline="true" data-i18n-aria="note.text"></div>
+    <div class="ed-tools" role="toolbar" data-i18n-aria="ed.tools">
+      <button type="button" class="tool" data-tool="bold" data-i18n-aria="ed.bold"><b aria-hidden="true">B</b></button>
+      <button type="button" class="tool" data-tool="italic" data-i18n-aria="ed.italic"><i aria-hidden="true">I</i></button>
+      <button type="button" class="tool" data-tool="heading" data-i18n-aria="ed.heading"><b aria-hidden="true">H</b></button>
+      <button type="button" class="tool" data-tool="list" data-i18n-aria="ed.list"><i class="ic ic-list" aria-hidden="true"></i></button>
+      <button type="button" class="tool" data-tool="check" data-i18n-aria="ed.check"><i class="ic ic-checklist" aria-hidden="true"></i></button>
+      <button type="button" class="tool" data-tool="photo" data-i18n-aria="ed.photo"><i class="ic ic-image" aria-hidden="true"></i></button>
+    </div>
+    <input type="file" id="edFile" accept="image/*" multiple hidden>
+  </div>
 </dialog>
 
 <dialog id="conflict" aria-labelledby="conflictT">

@@ -106,7 +106,7 @@
   "tour.import.t": "Too oma märkmed",
   "tour.import.p": "Vali, kust need pärinevad: Evernote, Google Keep või Apple Notes. Juhin sind samm-sammult ja näitan enne salvestamist, mida leidsin.",
   "tour.notes.t": "Sinu märkmed",
-  "tour.notes.p": "Siin on kõik märkmed: puuduta märget, et see avada ja muuta, libista seda vasakule, et kustutada. Nupuga Uus märge kirjutad uue.",
+  "tour.notes.p": "Siin on kõik sinu märkmed: puuduta märget, et see avada ja kirjutada rasvase kirja, pealkirjade, märkeruutude ja fotodega; pühi vasakule, et see kustutada. Nupuga „Uus märge“ kirjutad uue.",
   "mascot.ev.reading": "Loen sinu faile…|Üks hetk, lehitsen kõigi kätega!|Loen, loen… peaaegu valmis!",
   "mascot.ev.importFail": "Ma ei saa seda faili lugeda. Proovime teist?|Mu tint läks sassi: proovi teist faili.",
   "mascot.ev.importNone": "Ma ei leia siit märkmeid. Vaata jaotist „Kuidas oma märkmeid eksportida?“|Nendes failides pole märkmeid, aga proovime uuesti!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Eemaldatud märkmeid: {n}",
   "imp.rm.none": "Imporditud märkmeid pole.",
   "imp.rm.note": "Vali eemaldatavad rühmad. Need kaovad ka ühendatud pilvest.",
-  "imp.drive.account": "Google küsib, millist kontot kasutada: vali see, kus on sinu Keepi märkmed. Kui eksport on mitmes osas (…-001.zip, …-002.zip), vali need kõik."
+  "imp.drive.account": "Google’i aknas saad valida korraga dokumendid ja Takeouti zip-failid (ka kõik osad).",
+  "ed.back": "Sulge ja salvesta",
+  "ed.tools": "Vormindus",
+  "ed.bold": "Rasvane",
+  "ed.italic": "Kaldkiri",
+  "ed.heading": "Pealkiri",
+  "ed.list": "Täpploend",
+  "ed.check": "Märkeruudud",
+  "ed.photo": "Lisa foto",
+  "ed.ph": "Kirjuta siia…",
+  "imp.drive.switch": "Kasuta teist Google’i kontot"
 }

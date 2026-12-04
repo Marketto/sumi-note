@@ -106,7 +106,7 @@
   "tour.import.t": "Atnes savas piezīmes",
   "tour.import.p": "Izvēlieties, no kurienes tās nāk: Evernote, Google Keep vai Apple piezīmes. Vadīšu jūs soli pa solim un parādīšu, ko atradu, pirms saglabāt.",
   "tour.notes.t": "Tavas piezīmes",
-  "tour.notes.p": "Šeit ir visas piezīmes: pieskaries piezīmei, lai to atvērtu un rediģētu, pavelc pa kreisi, lai izdzēstu. Ar „Jauna piezīme“ uzraksti jaunu.",
+  "tour.notes.p": "Šeit ir visas piezīmes: pieskaries piezīmei, lai to atvērtu un rakstītu ar treknrakstu, virsrakstiem, atzīmējamām rūtiņām un foto; pavelc pa kreisi, lai izdzēstu. Ar „Jauna piezīme“ uzraksti jaunu.",
   "mascot.ev.reading": "Lasu tavus failus…|Brīdi, šķirstu ar visām rokām!|Lasu, lasu… gandrīz gatavs!",
   "mascot.ev.importFail": "Nevaru izlasīt šo failu. Pamēģināsim citu?|Mana tinte sapinās: izmēģini citu failu.",
   "mascot.ev.importNone": "Šeit piezīmes neatrodu. Apskaties “Kā eksportēt savas piezīmes?”|Šajos failos piezīmju nav, bet pamēģināsim vēlreiz!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Noņemtas piezīmes: {n}",
   "imp.rm.none": "Importētu piezīmju nav.",
   "imp.rm.note": "Izvēlies grupas, ko noņemt. Tās pazudīs arī no savienotā mākoņa.",
-  "imp.drive.account": "Google jautās, kuru kontu izmantot: izvēlies to, kurā ir Keep piezīmes. Ja eksports ir sadalīts daļās (…-001.zip, …-002.zip), atlasi tās visas."
+  "imp.drive.account": "Google logā vari izvēlēties kopā dokumentus un Takeout zip failus (arī visas daļas).",
+  "ed.back": "Aizvērt un saglabāt",
+  "ed.tools": "Formatēšana",
+  "ed.bold": "Treknraksts",
+  "ed.italic": "Kursīvs",
+  "ed.heading": "Virsraksts",
+  "ed.list": "Saraksts ar aizzīmēm",
+  "ed.check": "Atzīmējamas rūtiņas",
+  "ed.photo": "Pievienot foto",
+  "ed.ph": "Raksti šeit…",
+  "imp.drive.switch": "Izmantot citu Google kontu"
 }

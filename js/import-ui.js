@@ -10,7 +10,7 @@ import { CONFIG } from "./config.js";
 import { groups, pickGroups } from "./logic/import/preview.js";
 import { dedupe } from "./logic/note.js";
 import { evernote } from "./import/evernote.js";
-import { drivePickerReady, pickTakeoutFromDrive, pickKeepDocFromDrive } from "./import/drive-picker.js";
+import { drivePickerReady, pickKeepFromDrive } from "./import/drive-picker.js";
 import { parseKeepDoc, noteFromShare } from "./logic/import/keep-doc.js";
 
 const $ = s => document.querySelector(s);
@@ -68,8 +68,7 @@ export function setupImport({ existing, save, remove = async () => {}, say, trac
       title = "Google Keep";
       if (drivePickerReady()) {
         steps.push(t("imp.kd.step1"), t("imp.kd.step2"), t("imp.kd.step3"), t("imp.drive.account"));
-        acts.push(btn(t("imp.keep.fromDrive"), () => fromDrive("keep", pickKeepDocFromDrive, d => analyseNotes(parseKeepDoc(d.html, d.name)))),
-          btn(t("imp.kd.full"), () => openGuide("keep-takeout"), true));
+        acts.push(btn(t("imp.keep.fromDrive"), () => fromDrive("keep")), btn(t("imp.kd.full"), () => openGuide("keep-takeout"), true));
         state = t("imp.kd.note");
       } else svc = "keep-takeout";
     }
@@ -77,7 +76,7 @@ export function setupImport({ existing, save, remove = async () => {}, say, trac
       title = "Google Keep · Takeout";
       steps.push(el("li", {}, t("imp.keep.step1"), el("br"), link(t("imp.keep.openTakeout"), TAKEOUT_KEEP)), t(drivePickerReady() ? "imp.keep.step2" : "imp.keep.step2x"), t("imp.keep.step3"));
       if (drivePickerReady()) steps.push(t("imp.drive.account"));
-      if (drivePickerReady()) acts.push(btn(t("imp.keep.fromDrive"), () => fromDrive("keep-takeout", pickTakeoutFromDrive, fs => analyse(fs))));
+      if (drivePickerReady()) acts.push(btn(t("imp.keep.fromDrive"), () => fromDrive("keep-takeout")));
       else { acts.push(btn(t("imp.pickFile"), () => { guide.close(); pickFiles("keep"); })); alt = ""; }
       alt = drivePickerReady() ? "keep" : "";
     } else if (svc === "apple") {
@@ -94,16 +93,20 @@ export function setupImport({ existing, save, remove = async () => {}, say, trac
     $("#guideProg").textContent = "";
     $("#guideActs").replaceChildren(...acts);
     $("#guideAlt").replaceChildren(...(alt ? [t("welcome.or") + " ", el("button", { type: "button", className: "link", textContent: t("imp.fromPhone"), onclick: () => { guide.close(); pickFiles(alt); } })] : []),
-      ...(svc === "keep" ? [el("br"), t("imp.kd.share")] : []));
+      ...(svc === "keep" ? [el("br"), t("imp.kd.share")] : []),
+      ...(svc.startsWith("keep") && drivePickerReady() ? [el("br"), el("button", { type: "button", className: "link", textContent: t("imp.drive.switch"), onclick: () => fromDrive(svc, { choose: true }) })] : []));
     if (!guide.open) guide.showModal();
     if (autoStart) importEvernote();
   }
 
-  // Il selettore di Google non può stare sopra un <dialog> aperto: chiudo la guida e la riapro se si annulla o non va.
-  async function fromDrive(svc, pick, use) {
+  // Un solo selettore di Google per Keep (documenti e zip insieme). Non può stare sopra un <dialog> aperto:
+  // chiudo la guida e la riapro se si annulla o non va.
+  async function fromDrive(svc, opts) {
     guide.close();
-    try { const d = await pick(lang()); if (d) return await use(d); }
-    catch { toast(t("imp.keep.driveFail")); }
+    try {
+      const d = await pickKeepFromDrive(lang(), opts);
+      if (d) return await analyse(d.files, d.docs.flatMap(x => parseKeepDoc(x.html, x.name)));
+    } catch { toast(t("imp.keep.driveFail")); }
     openGuide(svc);
   }
 
@@ -159,21 +162,21 @@ export function setupImport({ existing, save, remove = async () => {}, say, trac
     if (!files.length) return;
     await analyse(await Promise.all(files.map(async f => ({ name: f.name, bytes: new Uint8Array(await f.arrayBuffer()), date: f.lastModified }))));
   };
-  async function analyse(read) {
+  // read: file (zip, enex, json…); extra: note già pronte (documenti di Keep), unite nella stessa anteprima.
+  async function analyse(read, extra = []) {
     say("reading", "think");
     let r;
     try {
       const { importFiles } = await import("./logic/import/index.js");
-      r = await importFiles(read, await existing());
+      const have = await existing();
+      r = await importFiles(read, have);
+      if (extra.length) {
+        const d = dedupe([...have, ...r.notes], extra);
+        r.notes.push(...d.added); r.duplicates = [...(r.duplicates || []), ...d.duplicates];
+      }
     } catch { say("importFail", "think"); return; }
     if (!r.notes.length) say("importNone", "think");
     preview(r, groups(r.notes));
-  }
-
-  async function analyseNotes(notes) {
-    const d = dedupe(await existing(), notes);
-    if (!d.added.length && !d.duplicates.length) say("importNone", "think");
-    preview({ notes: d.added, duplicates: d.duplicates, skipped: [] }, groups(d.added));
   }
 
   // Nota condivisa da un'altra app (Android: Keep → Invia → Sumi Note): entra subito.

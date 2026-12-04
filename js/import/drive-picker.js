@@ -1,5 +1,5 @@
-// Google Keep: dal selettore di Google (Google Picker) si prende con un tocco il documento creato da «Copia in Documenti Google»
-// (modo veloce) oppure lo zip di Takeout consegnato in Drive. Con il permesso drive.file l'app vede solo il file scelto.
+// Google Keep: dal selettore di Google (Google Picker) si prendono con un tocco i documenti creati da «Copia in Documenti Google»
+// (modo veloce) e/o gli zip di Takeout consegnati in Drive, nella stessa finestra. Con il permesso drive.file l'app vede solo il file scelto.
 import { CONFIG } from "../config.js";
 import { driveToken } from "../sync/gdrive.js";
 
@@ -34,23 +34,23 @@ async function pick(token, lang, { mimes, query, many = false, folders = false }
 }
 const get = async (url, token) => { const r = await fetch(url, { headers: { Authorization: `Bearer ${token}` } }); if (!r.ok) throw new Error("network"); return r; };
 
-/** Zip di Takeout (anche più parti insieme): [{ name, bytes, date }] oppure null se si annulla. Va chiamata da un tocco. */
-export async function pickTakeoutFromDrive(lang) {
-  const token = await driveToken();
-  // Niente filtro sul tipo: in Drive gli zip di Takeout possono essere «application/x-zip», «octet-stream»…; i file non zip li scarta l'import.
-  const files = await pick(token, lang, { query: "takeout", many: true, folders: true });
-  if (!files?.length) return null;
-  return Promise.all(files.map(async file => {
-    const r = await get(`https://www.googleapis.com/drive/v3/files/${encodeURIComponent(file.id)}?alt=media`, token);
-    return { name: file.name, bytes: new Uint8Array(await r.arrayBuffer()), date: Date.now() };
+/** Un solo selettore per Keep: documenti creati da «Copia in Documenti Google» e zip di Takeout, anche più insieme.
+ *  Restituisce { files: [{ name, bytes, date }], docs: [{ name, html }] } oppure null se si annulla. Va chiamata da un tocco.
+ *  Nessun filtro sul tipo: in Drive gli zip di Takeout possono essere «application/x-zip», «octet-stream»…; quello che non
+ *  è una nota lo scarta l'import. choose = true: si sceglie di nuovo l'account Google. */
+export async function pickKeepFromDrive(lang, { choose = false } = {}) {
+  const token = await driveToken({ choose });
+  const picked = await pick(token, lang, { many: true, folders: true });
+  if (!picked?.length) return null;
+  const out = { files: [], docs: [] };
+  await Promise.all(picked.map(async f => {
+    if (f.mimeType === DOC) {
+      const r = await get(`https://www.googleapis.com/drive/v3/files/${encodeURIComponent(f.id)}/export?mimeType=text%2Fhtml`, token);
+      out.docs.push({ name: f.name, html: await r.text() });
+    } else if (!/^application\/vnd\.google-apps\./.test(f.mimeType || "")) {
+      const r = await get(`https://www.googleapis.com/drive/v3/files/${encodeURIComponent(f.id)}?alt=media`, token);
+      out.files.push({ name: f.name, bytes: new Uint8Array(await r.arrayBuffer()), date: Date.now() });
+    }
   }));
-}
-
-/** Documento Google creato da Keep: { name, html } oppure null. Va chiamata da un tocco. */
-export async function pickKeepDocFromDrive(lang) {
-  const token = await driveToken();
-  const file = await pick(token, lang, { mimes: DOC });
-  if (!file) return null;
-  const r = await get(`https://www.googleapis.com/drive/v3/files/${encodeURIComponent(file.id)}/export?mimeType=text%2Fhtml`, token);
-  return { name: file.name, html: await r.text() };
+  return out;
 }

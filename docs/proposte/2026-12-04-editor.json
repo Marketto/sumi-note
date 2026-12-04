@@ -117,7 +117,9 @@
    "dopo": {
     "html": "<div class=\"pp-app\"><div class=\"pp-ed\"><div class=\"pp-row\"><span>‹ Note</span><span class=\"pp-meta\">📒 Casa · #spesa </span><span>⋯</span></div><h3>Spesa</h3><p style=\"margin:0\">Per <b>sabato</b>:</p><div class=\"pp-chk done\"><i>✓</i>pane</div><div class=\"pp-chk\"><i></i>latte</div><div class=\"pp-chk\"><i></i>uova</div><div class=\"pp-img\">foto del frigo</div><div class=\"pp-mer\"><em>Lista</em>→<em>Negozio</em>→<em>Casa</em><small>diagramma</small></div><div class=\"pp-tool\"><span>B</span><span><i>I</i></span><span>H</span><span>•</span><span>☑</span><span>📷</span><span>◇</span><span>⋯</span></div><p class=\"pp-small\">⋯ › «Modifica come Markdown» o «come HTML» per chi vuole il codice.</p></div></div>",
     "altezza": 600
-   }
+   },
+   "esito": "si",
+   "nota": "Scelta dal messaggio del 4/12 ore 14:10 («Editor testo wysiwyg», «Supporto alle checklist»). Prima parte: grassetto, corsivo, titolo, elenchi, caselle, foto; menu Markdown/HTML e diagrammi nella seconda parte."
   },
   {
    "id": "P5",
@@ -189,7 +191,9 @@
    "dopo": {
     "html": "<div class=\"pp-app\"><div class=\"pp-ed\"><div class=\"pp-row\"><span>‹ Note</span><span class=\"pp-meta\">📒 Casa · #spesa </span><span>⋯</span></div><h3>Spesa</h3><div class=\"pp-chk done\"><i>✓</i>pane</div><div class=\"pp-chk\"><i></i>latte</div><div class=\"pp-chk\"><i></i>uova</div><p class=\"pp-small\">Tocchi la casella e si spunta subito, anche senza entrare in modifica. Le spuntate scendono in fondo (come Keep).</p></div></div>",
     "altezza": 420
-   }
+   },
+   "esito": "si",
+   "nota": "Scelta dal messaggio del 4/12 ore 14:10 («Editor testo wysiwyg», «Supporto alle checklist»). Prima parte: grassetto, corsivo, titolo, elenchi, caselle, foto; menu Markdown/HTML e diagrammi nella seconda parte."
   },
   {
    "id": "P8",

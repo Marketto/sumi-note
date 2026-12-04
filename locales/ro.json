@@ -106,7 +106,7 @@
   "tour.import.t": "Adu-ți notițele",
   "tour.import.p": "Alege de unde vin: Evernote, Google Keep sau Apple Notes. Te ghidez pas cu pas și îți arăt ce am găsit înainte de salvare.",
   "tour.notes.t": "Notițele tale",
-  "tour.notes.p": "Aici găsești toate notițele: atinge o notiță ca s-o deschizi și s-o editezi, glisează spre stânga ca s-o ștergi. Cu Notiță nouă scrii una.",
+  "tour.notes.p": "Aici găsești toate notițele: atinge o notiță ca s-o deschizi și să scrii cu aldin, titluri, căsuțe de bifat și fotografii; glisează spre stânga ca s-o ștergi. Cu Notiță nouă scrii una.",
   "mascot.ev.reading": "Citesc fișierele tale…|Un moment, răsfoiesc cu toate brațele!|Citesc, citesc… aproape gata!",
   "mascot.ev.importFail": "Nu pot citi acest fișier. Încercăm altul?|Mi s-a încurcat cerneala: încearcă un alt fișier.",
   "mascot.ev.importNone": "Nu găsesc notițe aici. Aruncă o privire la „Cum îmi export notițele?”|Nicio notiță în aceste fișiere, dar mai încercăm!",
@@ -182,5 +182,15 @@
   "imp.rm.done": "Notițe eliminate: {n}",
   "imp.rm.none": "Nu există notițe importate.",
   "imp.rm.note": "Alege grupurile de eliminat. Dispar și din cloudul conectat.",
-  "imp.drive.account": "Google te întreabă ce cont să folosească: alege-l pe cel cu notițele din Keep. Dacă exportul este în mai multe părți (…-001.zip, …-002.zip), selectează-le pe toate."
+  "imp.drive.account": "În fereastra Google poți alege împreună documente și zip-uri Takeout (și toate părțile).",
+  "ed.back": "Închide și salvează",
+  "ed.tools": "Formatare",
+  "ed.bold": "Aldin",
+  "ed.italic": "Cursiv",
+  "ed.heading": "Titlu",
+  "ed.list": "Listă cu buline",
+  "ed.check": "Căsuțe de bifat",
+  "ed.photo": "Adaugă fotografie",
+  "ed.ph": "Scrie aici…",
+  "imp.drive.switch": "Folosește alt cont Google"
 }
