@@ -1,4 +1,4 @@
-# Ponte per Evernote: pubblicato da .github/workflows/worker.yml (vedi docs/EVERNOTE.md). Nessun segreto.
+# Ponte per Evernote: pubblicato da .github/workflows/worker.yml col solo secret CLOUDFLARE_API_TOKEN (vedi docs/EVERNOTE.md).
 name = "sumi-note-evernote"
 main = "src/index.js"
 compatibility_date = "2026-11-01"
