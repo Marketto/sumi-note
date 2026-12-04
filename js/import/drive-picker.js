@@ -15,16 +15,20 @@ export const drivePickerReady = () => !!(CONFIG.googleClientId && CONFIG.googleA
 
 const DOC = "application/vnd.google-apps.document";
 
-async function pick(token, lang, { mimes, query, many = false }) {
+// mimes: filtro sul tipo; folders: aggiunge la scheda «Il mio Drive» con le cartelle (gli zip di Takeout non hanno sempre lo stesso tipo).
+async function pick(token, lang, { mimes, query, many = false, folders = false }) {
   const picker = await loadPicker();
   return new Promise(res => {
-    const view = new picker.DocsView(picker.ViewId.DOCS).setMimeTypes(mimes).setMode(picker.DocsViewMode.LIST);
+    const view = new picker.DocsView(picker.ViewId.DOCS).setMode(picker.DocsViewMode.LIST);
+    if (mimes) view.setMimeTypes(mimes);
     if (query) view.setQuery(query);
     const b = new picker.PickerBuilder();
     if (many) b.enableFeature(picker.Feature.MULTISELECT_ENABLED);
+    b.addView(view);
+    if (folders) b.addView(new picker.DocsView(picker.ViewId.DOCS).setIncludeFolders(true).setParent("root").setMode(picker.DocsViewMode.LIST));
     b
       .setOAuthToken(token).setDeveloperKey(CONFIG.googleApiKey).setAppId(CONFIG.googleClientId.split("-")[0]).setLocale(lang || "it")
-      .addView(view).setCallback(d => { if (d.action === picker.Action.PICKED) res(many ? d.docs : d.docs[0]); else if (d.action === picker.Action.CANCEL) res(null); })
+      .setCallback(d => { if (d.action === picker.Action.PICKED) res(many ? d.docs : d.docs[0]); else if (d.action === picker.Action.CANCEL) res(null); })
       .build().setVisible(true);
   });
 }
@@ -33,7 +37,8 @@ const get = async (url, token) => { const r = await fetch(url, { headers: { Auth
 /** Zip di Takeout (anche più parti insieme): [{ name, bytes, date }] oppure null se si annulla. Va chiamata da un tocco. */
 export async function pickTakeoutFromDrive(lang) {
   const token = await driveToken();
-  const files = await pick(token, lang, { mimes: "application/zip,application/x-zip-compressed", query: "takeout", many: true });
+  // Niente filtro sul tipo: in Drive gli zip di Takeout possono essere «application/x-zip», «octet-stream»…; i file non zip li scarta l'import.
+  const files = await pick(token, lang, { query: "takeout", many: true, folders: true });
   if (!files?.length) return null;
   return Promise.all(files.map(async file => {
     const r = await get(`https://www.googleapis.com/drive/v3/files/${encodeURIComponent(file.id)}?alt=media`, token);

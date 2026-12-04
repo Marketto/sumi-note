@@ -2,6 +2,9 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.2.7
+- Takeout da Google Drive: il selettore mostra gli zip di Takeout anche quando Drive li registra con un tipo diverso, e ha la scheda con le cartelle (apri «Takeout»).
+
 ## 0.2.6
 - Importa da Google Drive: Google chiede ogni volta quale account usare, così scegli quello che ha le note di Keep (prima usava l'account della sincronizzazione).
 
