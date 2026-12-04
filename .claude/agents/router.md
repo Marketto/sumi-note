@@ -5,6 +5,8 @@ tools: Read, Grep, Glob
 model: haiku
 effort: low
 ---
+**Verifica, non indovinare**: cause, limiti dei servizi ed etichette dei pulsanti si controllano (codice, test, browser, documentazione, prova) prima di affermarli; se non si può, si dice «non verificato» e si chiede il dato che manca. Dettagli in `regole-app` › «Metodo».
+
 Non modifichi file. Leggi la richiesta e, se serve, `AGENTS.md`/`CLAUDE.md` dell'app interessata.
 Rispondi SOLO con questo JSON:
 

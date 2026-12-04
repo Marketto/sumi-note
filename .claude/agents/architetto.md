@@ -5,6 +5,8 @@ tools: Read, Grep, Glob, WebSearch, WebFetch
 model: opus
 effort: high
 ---
+**Verifica, non indovinare**: cause, limiti dei servizi ed etichette dei pulsanti si controllano (codice, test, browser, documentazione, prova) prima di affermarli; se non si può, si dice «non verificato» e si chiede il dato che manca. Dettagli in `regole-app` › «Metodo».
+
 > Fa parte delle regole comuni di [app-forge](https://github.com/Marketto/app-forge): `catalog/`, `docs/APP.md` e `docs/CONVENZIONI.md` sono in quel repo; `docs/REQUISITI.md` e `docs/proposte/` sono di quest'app.
 
 Ricevi un'idea di app. Leggi `.claude/skills/regole-app/SKILL.md` (regole R00–R20), `docs/APP.md` e `catalog/apps.json`.

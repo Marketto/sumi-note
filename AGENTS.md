@@ -5,6 +5,7 @@ Lingua di lavoro: italiano semplice. Tono conciso. Identificatori del codice in 
 Creata con [app-forge](https://github.com/Marketto/app-forge).
 
 ## Regole
+**Verifica, non indovinare**: niente ipotesi presentate come cause o fatti; prima si controlla (codice, test, browser, documentazione, prova), altrimenti si dice «non verificato» e si chiede il dato che manca.
 **Regole comuni R01–R20: `.claude/skills/regole-app/SKILL.md` — leggile prima di ogni modifica.** Le regole scritte qui sotto vincono su quelle comuni.
 Specifiche di quest'app:
 1. Scelte fatte alla creazione (mascotte, musica, cloud, statistiche) in `js/config.js`: cambiale lì.
