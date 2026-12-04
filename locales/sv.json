@@ -223,5 +223,18 @@
   "note.pin": "Fäst högst upp",
   "note.archive": "Arkivera",
   "tour.menu.t": "Anteckningsböcker och etiketter",
-  "tour.menu.p": "I menyn ☰ hittar du anteckningsböcker (även med undermappar), etiketter, fästa anteckningar och arkivet. I en anteckning väljer du anteckningsbok och etiketter under titeln."
+  "tour.menu.p": "I menyn ☰ hittar du anteckningsböcker (även med undermappar), etiketter, fästa anteckningar och arkivet. I en anteckning väljer du anteckningsbok och etiketter under titeln.",
+  "ed.more": "Fler alternativ",
+  "ed.modeT": "Hur vill du skriva?",
+  "ed.visual": "Visuell redigerare",
+  "ed.asMd": "Redigera som Markdown",
+  "ed.asHtml": "Redigera som HTML",
+  "ed.fmtMd": "Anteckningen sparas som Markdown.",
+  "ed.fmtHtml": "Anteckningen sparas som HTML. Om du byter till Markdown försvinner stilar som Markdown inte har.",
+  "ed.diagram": "Diagram",
+  "ed.mmT": "Diagram",
+  "ed.mmHelp": "Skriv diagrammet i språket Mermaid: nedan ser du förhandsvisningen.",
+  "ed.mmEdit": "Redigera diagram",
+  "ed.mmErr": "Diagrammet har ett fel: kontrollera texten.",
+  "ed.mmDel": "Ta bort diagrammet"
 }

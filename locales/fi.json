@@ -223,5 +223,18 @@
   "note.pin": "Kiinnitä ylös",
   "note.archive": "Arkistoi",
   "tour.menu.t": "Muistikirjat ja tunnisteet",
-  "tour.menu.p": "Valikosta ☰ löydät muistikirjat (myös alikansioineen), tunnisteet, kiinnitetyt muistiinpanot ja arkiston. Valitse muistiinpanossa muistikirja ja tunnisteet otsikon alta."
+  "tour.menu.p": "Valikosta ☰ löydät muistikirjat (myös alikansioineen), tunnisteet, kiinnitetyt muistiinpanot ja arkiston. Valitse muistiinpanossa muistikirja ja tunnisteet otsikon alta.",
+  "ed.more": "Lisää asetuksia",
+  "ed.modeT": "Miten haluat kirjoittaa?",
+  "ed.visual": "Visuaalinen editori",
+  "ed.asMd": "Muokkaa Markdownina",
+  "ed.asHtml": "Muokkaa HTML:nä",
+  "ed.fmtMd": "Muistiinpano on tallennettu Markdownina.",
+  "ed.fmtHtml": "Muistiinpano on tallennettu HTML:nä. Markdowniin siirryttäessä menetetään tyylit, joita Markdownissa ei ole.",
+  "ed.diagram": "Kaavio",
+  "ed.mmT": "Kaavio",
+  "ed.mmHelp": "Kirjoita kaavio Mermaid-kielellä: esikatselu näkyy alla.",
+  "ed.mmEdit": "Muokkaa kaaviota",
+  "ed.mmErr": "Kaaviossa on virhe: tarkista teksti.",
+  "ed.mmDel": "Poista kaavio"
 }

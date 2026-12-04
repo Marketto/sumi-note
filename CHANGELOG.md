@@ -2,6 +2,10 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.3.3
+- Editor: dal menu ⋯ puoi scrivere la nota come Markdown o come HTML, e tornare all'editor visuale quando vuoi. Le note in HTML restano in HTML (ripulite da script e codice pericoloso).
+- Diagrammi: il pulsante Diagramma aggiunge un diagramma Mermaid, disegnato nella nota e modificabile con l'anteprima. Funziona anche offline.
+
 ## 0.3.2
 - Menu ☰ come Evernote: taccuini (anche con sottocartelle, es. «Casa / Ricette»), etichette, note fissate e archivio, con i conteggi.
 - Ricerca nelle note sopra l'elenco.

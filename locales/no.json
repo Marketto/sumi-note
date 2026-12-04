@@ -223,5 +223,18 @@
   "note.pin": "Fest øverst",
   "note.archive": "Arkiver",
   "tour.menu.t": "Notatbøker og etiketter",
-  "tour.menu.p": "I menyen ☰ finner du notatbøkene (også med undermapper), etiketter, festede notater og arkivet. I et notat velger du notatbok og etiketter under tittelen."
+  "tour.menu.p": "I menyen ☰ finner du notatbøkene (også med undermapper), etiketter, festede notater og arkivet. I et notat velger du notatbok og etiketter under tittelen.",
+  "ed.more": "Flere valg",
+  "ed.modeT": "Hvordan vil du skrive?",
+  "ed.visual": "Visuell editor",
+  "ed.asMd": "Rediger som Markdown",
+  "ed.asHtml": "Rediger som HTML",
+  "ed.fmtMd": "Notatet er lagret som Markdown.",
+  "ed.fmtHtml": "Notatet er lagret som HTML. Hvis du bytter til Markdown, går stiler som Markdown ikke har, tapt.",
+  "ed.diagram": "Diagram",
+  "ed.mmT": "Diagram",
+  "ed.mmHelp": "Skriv diagrammet i Mermaid-språk: forhåndsvisningen ser du under.",
+  "ed.mmEdit": "Rediger diagram",
+  "ed.mmErr": "Diagrammet har en feil: sjekk teksten.",
+  "ed.mmDel": "Fjern diagrammet"
 }

@@ -32,7 +32,7 @@ let sync = { changed() {} }; // pronto dopo setupSync
 let mascot = { say: (ev) => toast(t(`mascot.ev.${ev}`)) }; // senza mascotte i messaggi diventano avvisi
 
 // Prima riga utile del testo, senza segni Markdown, per l'anteprima nell'elenco.
-const preview = body => body.split("\n").map(l => l.replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/^[#>\-*\s]+|\[[ x]\]\s*|[*_~`]/g, "").trim()).filter(Boolean).slice(0, 2).join(" · ");
+const preview = (body, format) => (format === "html" ? body.replace(/<(br|\/p|\/li|\/h\d|\/div)[^>]*>/gi, "\n").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&") : body).split("\n").map(l => l.replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/^[#>\-*\s]+|\[[ x]\]\s*|[*_~`]/g, "").trim()).filter(Boolean).slice(0, 2).join(" · ");
 
 function render() {
   const has = notes.length > 0;
@@ -54,7 +54,7 @@ function render() {
     if (bgAtt) { const u = URL.createObjectURL(new Blob([bgAtt.bytes], { type: bgAtt.mime })); listUrls.push(u); open.classList.add("has-bg"); open.style.setProperty("--bg-img", `url("${u}")`); }
     const title = Object.assign(document.createElement("b"), { textContent: n.title || t("note.untitled") });
     if (n.pinned) title.prepend(Object.assign(document.createElement("span"), { className: "pin", textContent: "● " }));
-    const meta = Object.assign(document.createElement("span"), { className: "meta", textContent: [n.notebook, preview(n.body)].filter(Boolean).join(" · ") });
+    const meta = Object.assign(document.createElement("span"), { className: "meta", textContent: [n.notebook, preview(n.body, n.format)].filter(Boolean).join(" · ") });
     // P8: miniatura della prima foto nel testo
     const th = thumbOf(n), thAtt = th && n.attachments.find(a => a.name === th && a.bytes);
     if (thAtt) { const u = URL.createObjectURL(new Blob([thAtt.bytes], { type: thAtt.mime })); listUrls.push(u); open.append(Object.assign(document.createElement("img"), { className: "thumb", src: u, alt: "" })); }

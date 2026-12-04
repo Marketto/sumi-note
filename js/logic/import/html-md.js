@@ -33,7 +33,7 @@ export function htmlToMarkdown(html) {
   };
   const write = s => { if (out.endsWith("\n") || !out) out += prefix(); out += s; };
   const text = t => {
-    if (pre) { write(t.replace(/\n/g, "\n" + prefix())); return; }
+    if (pre) { write(decodeEntities(t).replace(/\n/g, "\n" + prefix())); return; }
     let s = decodeEntities(t).replace(/[\s ]+/g, " ");
     if (!s.trim() && (out.endsWith("\n") || !out || out.endsWith(" "))) return;
     if (out.endsWith("\n") || !out || /\s$/.test(lastLine())) s = s.replace(/^ /, "");
@@ -66,7 +66,7 @@ export function htmlToMarkdown(html) {
       else if (name === "i" || name === "em") write("_");
       else if (name === "s" || name === "strike" || name === "del") write("~~");
       else if (name === "code" && !pre) write("`");
-      else if (name === "pre") { nl(true); write("```"); out += "\n"; pre++; }
+      else if (name === "pre") { nl(true); write("```" + (a["data-lang"] || "")); out += "\n"; pre++; }
       else if (name === "blockquote") { nl(true); quote++; }
       else if (name === "a") { links.push(a.href || ""); write("["); }
       else if (name === "img") write(`![${a.alt || ""}](${a.src || ""})`);

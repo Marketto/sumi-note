@@ -223,5 +223,18 @@
   "note.pin": "Greamaigh ar an mbarr",
   "note.archive": "Cartlannaigh",
   "tour.menu.t": "Nótaleabhair agus lipéid",
-  "tour.menu.p": "Sa roghchlár ☰ gheobhaidh tú do nótaleabhair (le fofhillteáin freisin), lipéid, nótaí greamaithe agus an chartlann. I nóta, roghnaigh an nótaleabhar agus na lipéid faoin teideal."
+  "tour.menu.p": "Sa roghchlár ☰ gheobhaidh tú do nótaleabhair (le fofhillteáin freisin), lipéid, nótaí greamaithe agus an chartlann. I nóta, roghnaigh an nótaleabhar agus na lipéid faoin teideal.",
+  "ed.more": "Tuilleadh roghanna",
+  "ed.modeT": "Conas ba mhaith leat scríobh?",
+  "ed.visual": "Eagarthóir amhairc",
+  "ed.asMd": "Cuir in eagar mar Markdown",
+  "ed.asHtml": "Cuir in eagar mar HTML",
+  "ed.fmtMd": "Tá an nóta sábháilte mar Markdown.",
+  "ed.fmtHtml": "Tá an nóta sábháilte mar HTML. Má athraíonn tú go Markdown, caillfear na stíleanna nach bhfuil ag Markdown.",
+  "ed.diagram": "Léaráid",
+  "ed.mmT": "Léaráid",
+  "ed.mmHelp": "Scríobh an léaráid i dteanga Mermaid: feiceann tú réamhamharc thíos.",
+  "ed.mmEdit": "Cuir an léaráid in eagar",
+  "ed.mmErr": "Tá earráid sa léaráid: seiceáil an téacs.",
+  "ed.mmDel": "Bain an léaráid"
 }

@@ -1,5 +1,7 @@
 // Editor delle note a tutto schermo (P4 «editor visuale» + P7 «spunta con un tocco», scelti il 2026-12-04).
-// Si scrive in modo visuale; sotto la nota resta Markdown: md-render.js per aprire, htmlToMarkdown per salvare.
+// Si scrive in modo visuale; sotto la nota resta Markdown (md-render.js per aprire, htmlToMarkdown per salvare) oppure,
+// per le note in formato HTML, HTML ripulito (sanitize.js). Dal menu ⋯: «Modifica come Markdown / come HTML» (codice).
+// Diagrammi: blocchi ```mermaid mostrati disegnati (diagram.js), modificabili in una finestra con anteprima.
 // Barra: grassetto, corsivo, titolo, elenco, caselle, foto, colore e foto di sfondo (P1-A + P3). Le foto si riducono a 1600 px (image.js).
 // Si salva da solo quando si chiude (‹, Esc, tasto indietro). Nota vuota = non si salva (o si elimina se esisteva).
 import { markdownToHtml } from "./logic/md-render.js";
@@ -8,6 +10,8 @@ import { uniqueName } from "./logic/note.js";
 import { shrinkImage } from "./image.js";
 import { COLORS, colorKey } from "./logic/colors.js";
 import { parseTags, cleanNotebook } from "./logic/organize.js";
+import { sanitizeHtml } from "./sanitize.js";
+import { drawDiagram } from "./diagram.js";
 
 const $ = s => document.querySelector(s);
 
@@ -15,6 +19,8 @@ export function setupEditor({ t, onClose }) {
   const dlg = $("#noteDlg"), body = $("#noteBody"), title = $("#noteTitle"), file = $("#edFile");
   const ed = dlg.querySelector(".ed"), sheet = $("#edSheet"), bgFile = $("#edBgFile");
   let note = null, atts = [], urls = [], color = "", bg = "", pinned = false, archived = false;
+  let format = "", mode = "visual"; // format: "" = Markdown, "html"; mode: "visual" | "md" | "html" (codice)
+  const code = $("#edCode"), modeSheet = $("#edModeSheet"), mmDlg = $("#mmDlg"), mmCode = $("#mmCode"), mmView = $("#mmView");
   const pinBtn = $("#edPin"), archBtn = $("#edArchive"), nbIn = $("#noteNb"), tagsIn = $("#noteTags");
   const paintFlags = () => { pinBtn.setAttribute("aria-pressed", String(pinned)); archBtn.setAttribute("aria-pressed", String(archived)); };
   pinBtn.onclick = () => { pinned = !pinned; paintFlags(); };
@@ -71,17 +77,83 @@ export function setupEditor({ t, onClose }) {
   const place = (node, end = false) => { const r = document.createRange(); r.selectNodeContents(node); r.collapse(!end); getSelection().removeAllRanges(); getSelection().addRange(r); };
   const toggle = li => { li.dataset.checked = String(li.dataset.checked !== "true"); if (li.dataset.checked === "true") li.parentElement.append(li); };
 
-  /** HTML dell'editor → Markdown: caselle e immagini tornano nella forma della nota. */
-  function toMarkdown() {
+  /** HTML dell'editor pulito per salvarlo: immagini «att:nome», diagrammi come <pre data-lang="mermaid">, voci vuote tolte. */
+  function cleanHtml() {
     const c = body.cloneNode(true);
     c.querySelectorAll("ul.checklist > li").forEach(li => { if (!li.textContent.trim() && !li.querySelector("img")) li.remove(); });
-    // Le immagini tornano «att:nome» nel testo (sul clone non si cambia src: il browser proverebbe a caricarle).
-    const html = c.innerHTML.replace(/<img\b[^>]*>/g, tag => {
-      const name = /data-att="([^"]*)"/.exec(tag)?.[1];
-      return name ? tag.replace(/\ssrc="[^"]*"/, ` src="att:${encodeURI(name.replace(/&amp;/g, "&").replace(/&quot;/g, '"'))}"`) : tag;
+    c.querySelectorAll("figure.mm").forEach(f => {
+      const pre = document.createElement("pre"); pre.dataset.lang = "mermaid";
+      pre.append(Object.assign(document.createElement("code"), { textContent: f.dataset.code || "" }));
+      f.replaceWith(pre);
     });
-    return htmlToMarkdown(html);
+    c.querySelectorAll("[contenteditable]").forEach(x => x.removeAttribute("contenteditable"));
+    // Le immagini tornano «att:nome» (sul clone non si cambia src: il browser proverebbe a caricarle).
+    return c.innerHTML.replace(/<img\b[^>]*>/g, tag => {
+      const name = /data-att="([^"]*)"/.exec(tag)?.[1];
+      return name ? tag.replace(/\ssrc="[^"]*"/, ` src="att:${encodeURI(name.replace(/&amp;/g, "&").replace(/&quot;/g, '"'))}"`).replace(/\sdata-att="[^"]*"/, "") : tag;
+    });
   }
+  const toMarkdown = () => htmlToMarkdown(cleanHtml());
+  /** Testo della nota nel suo formato, da qualsiasi modo (visuale o codice). */
+  function current() {
+    if (mode === "md") return format === "html" ? sanitizeHtml(markdownToHtml(code.value)) : code.value;
+    if (mode === "html") return format === "html" ? code.value : htmlToMarkdown(code.value);
+    return format === "html" ? cleanHtml() : toMarkdown();
+  }
+  /** Mostra un testo (Markdown o HTML) nell'editor visuale, con caselle e diagrammi. */
+  function fill(text, fmt) {
+    body.innerHTML = fmt === "html" ? sanitizeHtml(text, { img: urlOf }) : markdownToHtml(text, { img: urlOf });
+    normalize(); diagrams();
+  }
+
+  // ---- Diagrammi ----
+  function diagrams() {
+    for (const pre of body.querySelectorAll('pre[data-lang="mermaid"]')) pre.replaceWith(figure(pre.textContent));
+  }
+  function figure(src) {
+    const f = document.createElement("figure");
+    f.className = "mm"; f.contentEditable = "false"; f.dataset.code = src;
+    const view = document.createElement("div"); view.className = "mm-svg";
+    const edit = Object.assign(document.createElement("button"), { type: "button", className: "link", textContent: t("ed.mmEdit") });
+    edit.onclick = () => editDiagram(f);
+    f.append(view, edit);
+    drawDiagram(view, src, t("ed.mmErr"));
+    return f;
+  }
+  let mmFig = null, mmTimer;
+  function editDiagram(f) {
+    mmFig = f; mmCode.value = f.dataset.code; mmDlg.showModal(); mmCode.focus();
+    drawDiagram(mmView, mmCode.value, t("ed.mmErr"));
+  }
+  mmCode.addEventListener("input", () => { clearTimeout(mmTimer); mmTimer = setTimeout(() => drawDiagram(mmView, mmCode.value, t("ed.mmErr")), 400); });
+  $("#mmOk").onclick = () => mmDlg.close("ok");
+  $("#mmDel").onclick = () => mmDlg.close("del");
+  mmDlg.addEventListener("close", () => {
+    if (!mmFig) return;
+    if (mmDlg.returnValue === "del" || !mmCode.value.trim()) mmFig.remove();
+    else if (mmCode.value !== mmFig.dataset.code) mmFig.replaceWith(figure(mmCode.value));
+    mmFig = null; mmView.innerHTML = "";
+  });
+
+  // ---- Modo di scrittura: visuale o codice (Markdown / HTML) ----
+  function setMode(next) {
+    if (next === mode) return;
+    let text = current(); // nel formato attuale
+    if (next === "md" && format === "html") { text = htmlToMarkdown(text); format = ""; }
+    if (next === "html" && format !== "html") { text = sanitizeHtml(markdownToHtml(text)); format = "html"; }
+    mode = next;
+    if (next === "visual") fill(text, format); else code.value = text;
+    body.hidden = next !== "visual"; code.hidden = next === "visual";
+    dlg.querySelectorAll('.ed-tools [data-tool]:not([data-tool="color"])').forEach(b => (b.disabled = next !== "visual"));
+    paintMode();
+  }
+  function paintMode() {
+    for (const b of modeSheet.querySelectorAll("[data-mode]")) b.setAttribute("aria-checked", String(b.dataset.mode === mode));
+    $("#edModeNote").textContent = t(format === "html" ? "ed.fmtHtml" : "ed.fmtMd");
+  }
+  for (const b of modeSheet.querySelectorAll("[data-mode]")) b.onclick = () => setMode(b.dataset.mode);
+  $("#edMore").onclick = () => { paintMode(); modeSheet.showModal(); };
+  $("#edModeOk").onclick = () => modeSheet.close();
 
   /** n: nota da aprire (null = nuova). preset: taccuino/etichetta della vista attuale per una nota nuova. notebooks: per i suggerimenti. */
   function open(n, { preset = {}, notebooks = [] } = {}) {
@@ -97,8 +169,10 @@ export function setupEditor({ t, onClose }) {
     body.dataset.ph = t("ed.ph");
     color = colorKey(n?.color); bg = n?.bg && atts.some(a => a.name === n.bg) ? n.bg : "";
     paint();
-    body.innerHTML = markdownToHtml(n?.body || "", { img: urlOf });
-    normalize();
+    format = n?.format === "html" ? "html" : ""; mode = "visual";
+    body.hidden = false; code.hidden = true; code.value = "";
+    dlg.querySelectorAll(".ed-tools [data-tool]").forEach(b => (b.disabled = false));
+    fill(n?.body || "", format);
     $("#noteDel").hidden = isNew;
     dlg.returnValue = "";
     dlg.showModal();
@@ -162,6 +236,12 @@ export function setupEditor({ t, onClose }) {
       normalize();
     },
     photo: () => file.click(),
+    diagram: () => {
+      const f = figure("flowchart LR\n  A[Idea] --> B[Nota]");
+      const b = block(); const p = document.createElement("p"); p.append(document.createElement("br"));
+      if (b && body.contains(b)) b.after(f, p); else body.append(f, p);
+      editDiagram(f);
+    },
     color: () => sheet.showModal(),
   };
   for (const b of dlg.querySelectorAll("[data-tool]")) {
@@ -192,11 +272,11 @@ export function setupEditor({ t, onClose }) {
   dlg.addEventListener("close", () => {
     const n = note, how = dlg.returnValue;
     note = null;
-    const md = how === "delete" ? "" : toMarkdown();
+    const md = how === "delete" ? "" : current();
     // Allegati che non compaiono più nel testo: tolti (es. foto cancellata).
     const used = atts.filter(a => a.name === bg || md.includes(`att:${encodeURI(a.name)}`) || !/^image\//.test(a.mime));
-    const out = { note: n, how, title: title.value, body: md, attachments: used, color, bg, pinned, archived, notebook: cleanNotebook(nbIn.value), tags: parseTags(tagsIn.value) };
-    if (sheet.open) sheet.close();
+    const out = { note: n, how, title: title.value, body: md, format, attachments: used, color, bg, pinned, archived, notebook: cleanNotebook(nbIn.value), tags: parseTags(tagsIn.value) };
+    for (const d of [sheet, modeSheet, mmDlg]) if (d.open) d.close();
     ed.style.removeProperty("--bg-img"); ed.classList.remove("has-bg");
     body.innerHTML = "";
     urls.forEach(u => URL.revokeObjectURL(u)); urls = [];

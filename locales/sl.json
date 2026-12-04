@@ -223,5 +223,18 @@
   "note.pin": "Pripni na vrh",
   "note.archive": "Arhiviraj",
   "tour.menu.t": "Zvezki in oznake",
-  "tour.menu.p": "V meniju ☰ najdete zvezke (tudi s podmapami), oznake, pripete beležke in arhiv. V beležki pod naslovom izberite zvezek in oznake."
+  "tour.menu.p": "V meniju ☰ najdete zvezke (tudi s podmapami), oznake, pripete beležke in arhiv. V beležki pod naslovom izberite zvezek in oznake.",
+  "ed.more": "Več možnosti",
+  "ed.modeT": "Kako želiš pisati?",
+  "ed.visual": "Vizualni urejevalnik",
+  "ed.asMd": "Uredi kot Markdown",
+  "ed.asHtml": "Uredi kot HTML",
+  "ed.fmtMd": "Zapisek je shranjen v Markdownu.",
+  "ed.fmtHtml": "Zapisek je shranjen v HTML. Pri prehodu na Markdown se izgubijo slogi, ki jih Markdown nima.",
+  "ed.diagram": "Diagram",
+  "ed.mmT": "Diagram",
+  "ed.mmHelp": "Napiši diagram v jeziku Mermaid: spodaj vidiš predogled.",
+  "ed.mmEdit": "Uredi diagram",
+  "ed.mmErr": "Diagram vsebuje napako: preveri besedilo.",
+  "ed.mmDel": "Odstrani diagram"
 }

@@ -223,5 +223,18 @@
   "note.pin": "Uewe unpinnen",
   "note.archive": "Archivéieren",
   "tour.menu.t": "Notizbicher an Etiketten",
-  "tour.menu.p": "Am Menü ☰ fënns du deng Notizbicher (och mat Ënneruerdner), Etiketten, ugepinnten Notizen an d'Archiv. An enger Notiz wiels du Notizbuch an Etiketten ënnert dem Titel."
+  "tour.menu.p": "Am Menü ☰ fënns du deng Notizbicher (och mat Ënneruerdner), Etiketten, ugepinnten Notizen an d'Archiv. An enger Notiz wiels du Notizbuch an Etiketten ënnert dem Titel.",
+  "ed.more": "Méi Optiounen",
+  "ed.modeT": "Wéi wëlls du schreiwen?",
+  "ed.visual": "Visuellen Editeur",
+  "ed.asMd": "Als Markdown änneren",
+  "ed.asHtml": "Als HTML änneren",
+  "ed.fmtMd": "D'Notiz ass als Markdown gespäichert.",
+  "ed.fmtHtml": "D'Notiz ass als HTML gespäichert. Wann s de op Markdown wiesselss, ginn d'Stiler verluer, déi Markdown net huet.",
+  "ed.diagram": "Diagramm",
+  "ed.mmT": "Diagramm",
+  "ed.mmHelp": "Schreif d'Diagramm a Mermaid-Sprooch: ënnendrënner gesäiss de d'Virschau.",
+  "ed.mmEdit": "Diagramm änneren",
+  "ed.mmErr": "D'Diagramm huet e Feeler: kuck den Text no.",
+  "ed.mmDel": "Diagramm ewechhuelen"
 }

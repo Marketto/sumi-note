@@ -100,6 +100,11 @@ for (const run of RUNS) {
   await audit(page, `colore ${theme}@${w}`);
   await page.click('.swatch[data-color="lavender"]'); await page.click("#edSheetOk"); await page.waitForTimeout(150);
   await audit(page, `nota colorata ${theme}@${w}`);
+  await page.click("#edMore"); await page.waitForTimeout(150);
+  await audit(page, `formato ${theme}@${w}`);
+  await page.click('[data-mode="md"]'); await page.click("#edModeOk"); await page.waitForTimeout(100);
+  await audit(page, `codice ${theme}@${w}`);
+  await page.click("#edMore"); await page.click('[data-mode="visual"]'); await page.click("#edModeOk"); await page.waitForTimeout(100);
   await page.click("#edBack"); await page.waitForTimeout(300);
   await page.waitForTimeout(200);
   if (await page.isVisible("#menuBtn")) { await page.click("#menuBtn"); await page.waitForTimeout(150); await audit(page, `menu ${theme}@${w}`); await page.click("#drawerClose"); await page.waitForTimeout(100); }

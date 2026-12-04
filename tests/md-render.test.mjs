@@ -24,3 +24,16 @@ test("andata e ritorno Markdown → HTML → Markdown", () => {
   const md = "# Spesa\n\nPer **sabato** e _domenica_:\n\n- [x] pane\n- [ ] latte\n\n1. uno\n2. due\n\n![frigo](att:frigo.jpg)\n\n[sito](https://example.com)";
   assert.equal(htmlToMarkdown(markdownToHtml(md)), md);
 });
+
+import { noteToMd, mdToNote } from "../js/logic/sync/md.js";
+import { makeNote } from "../js/logic/note.js";
+test("diagramma mermaid: andata e ritorno", () => {
+  const md = "Prima\n\n```mermaid\nflowchart LR\n  A --> B\n```\n\nDopo";
+  assert.equal(htmlToMarkdown(markdownToHtml(md)), md);
+});
+test("nota in HTML: formato e allegati sopravvivono alla sincronizzazione", () => {
+  const n = makeNote({ id: "x1", title: "H", body: '<p style="color: red">ciao</p><img src="att:foto%201.jpg" alt="f">', format: "html", attachments: [{ name: "foto 1.jpg", mime: "image/jpeg" }] }, 0);
+  const back = mdToNote(noteToMd(n), "H.md", 0);
+  assert.equal(back.format, "html");
+  assert.equal(back.body, n.body);
+});

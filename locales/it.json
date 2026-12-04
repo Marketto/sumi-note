@@ -223,5 +223,18 @@
   "note.pin": "Fissa in cima",
   "note.archive": "Archivia",
   "tour.menu.t": "Taccuini ed etichette",
-  "tour.menu.p": "Dal menu ☰ trovi i taccuini (anche con sottocartelle), le etichette, le note fissate e l'archivio. Nella nota scegli taccuino ed etichette sotto il titolo."
+  "tour.menu.p": "Dal menu ☰ trovi i taccuini (anche con sottocartelle), le etichette, le note fissate e l'archivio. Nella nota scegli taccuino ed etichette sotto il titolo.",
+  "ed.more": "Altre opzioni",
+  "ed.modeT": "Come vuoi scrivere?",
+  "ed.visual": "Editor visuale",
+  "ed.asMd": "Modifica come Markdown",
+  "ed.asHtml": "Modifica come HTML",
+  "ed.fmtMd": "La nota è salvata in Markdown.",
+  "ed.fmtHtml": "La nota è salvata in HTML. Passando a Markdown si perdono gli stili che Markdown non ha.",
+  "ed.diagram": "Diagramma",
+  "ed.mmT": "Diagramma",
+  "ed.mmHelp": "Scrivi il diagramma in linguaggio Mermaid: sotto vedi l'anteprima.",
+  "ed.mmEdit": "Modifica diagramma",
+  "ed.mmErr": "Il diagramma ha un errore: controlla il testo.",
+  "ed.mmDel": "Togli il diagramma"
 }

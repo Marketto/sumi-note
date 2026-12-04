@@ -223,5 +223,18 @@
   "note.pin": "Orbot fuq nett",
   "note.archive": "Arkivja",
   "tour.menu.t": "Kwaderni u tikketti",
-  "tour.menu.p": "Mill-menu ☰ issib il-kwaderni (anke b'sottokartelli), it-tikketti, in-noti mmarkati u l-arkivju. Fin-nota agħżel il-kwadern u t-tikketti taħt it-titlu."
+  "tour.menu.p": "Mill-menu ☰ issib il-kwaderni (anke b'sottokartelli), it-tikketti, in-noti mmarkati u l-arkivju. Fin-nota agħżel il-kwadern u t-tikketti taħt it-titlu.",
+  "ed.more": "Aktar għażliet",
+  "ed.modeT": "Kif tixtieq tikteb?",
+  "ed.visual": "Editur viżwali",
+  "ed.asMd": "Editja bħala Markdown",
+  "ed.asHtml": "Editja bħala HTML",
+  "ed.fmtMd": "In-nota hija ssejvjata bħala Markdown.",
+  "ed.fmtHtml": "In-nota hija ssejvjata bħala HTML. Meta taqleb għal Markdown, jintilfu l-istili li Markdown m'għandux.",
+  "ed.diagram": "Dijagramma",
+  "ed.mmT": "Dijagramma",
+  "ed.mmHelp": "Ikteb id-dijagramma bil-lingwa Mermaid: l-previżjoni tidher hawn taħt.",
+  "ed.mmEdit": "Editja d-dijagramma",
+  "ed.mmErr": "Id-dijagramma fiha żball: ikkontrolla t-test.",
+  "ed.mmDel": "Neħħi d-dijagramma"
 }

@@ -223,5 +223,18 @@
   "note.pin": "Fixa a dalt",
   "note.archive": "Arxiva",
   "tour.menu.t": "Quaderns i etiquetes",
-  "tour.menu.p": "Al menú ☰ trobes els quaderns (també amb subcarpetes), les etiquetes, les notes fixades i l'arxiu. A la nota tria el quadern i les etiquetes sota el títol."
+  "tour.menu.p": "Al menú ☰ trobes els quaderns (també amb subcarpetes), les etiquetes, les notes fixades i l'arxiu. A la nota tria el quadern i les etiquetes sota el títol.",
+  "ed.more": "Més opcions",
+  "ed.modeT": "Com vols escriure?",
+  "ed.visual": "Editor visual",
+  "ed.asMd": "Edita com a Markdown",
+  "ed.asHtml": "Edita com a HTML",
+  "ed.fmtMd": "La nota es desa en Markdown.",
+  "ed.fmtHtml": "La nota es desa en HTML. Si passes a Markdown es perden els estils que Markdown no té.",
+  "ed.diagram": "Diagrama",
+  "ed.mmT": "Diagrama",
+  "ed.mmHelp": "Escriu el diagrama en llenguatge Mermaid: a sota veus la vista prèvia.",
+  "ed.mmEdit": "Edita el diagrama",
+  "ed.mmErr": "El diagrama té un error: revisa el text.",
+  "ed.mmDel": "Treu el diagrama"
 }

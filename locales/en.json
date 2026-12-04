@@ -223,5 +223,18 @@
   "note.pin": "Pin to top",
   "note.archive": "Archive",
   "tour.menu.t": "Notebooks and labels",
-  "tour.menu.p": "The ☰ menu has your notebooks (with subfolders too), labels, pinned notes and the archive. In a note, pick the notebook and labels under the title."
+  "tour.menu.p": "The ☰ menu has your notebooks (with subfolders too), labels, pinned notes and the archive. In a note, pick the notebook and labels under the title.",
+  "ed.more": "More options",
+  "ed.modeT": "How do you want to write?",
+  "ed.visual": "Visual editor",
+  "ed.asMd": "Edit as Markdown",
+  "ed.asHtml": "Edit as HTML",
+  "ed.fmtMd": "This note is saved as Markdown.",
+  "ed.fmtHtml": "This note is saved as HTML. Switching to Markdown drops the styles Markdown doesn't have.",
+  "ed.diagram": "Diagram",
+  "ed.mmT": "Diagram",
+  "ed.mmHelp": "Write the diagram in Mermaid language: the preview is below.",
+  "ed.mmEdit": "Edit diagram",
+  "ed.mmErr": "The diagram has an error: check the text.",
+  "ed.mmDel": "Remove the diagram"
 }

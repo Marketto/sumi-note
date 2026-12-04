@@ -301,3 +301,18 @@ dialog.drawer h2 { margin: 0; font-size: 1.15rem; }
 #edPin[aria-pressed="true"], #edArchive[aria-pressed="true"] { background: var(--soft); color: var(--soft-ink); }
 .note-open .thumb { width: calc(100% + 2 * var(--s4)); margin: calc(-1 * var(--s3)) calc(-1 * var(--s4)) var(--s1); max-height: 120px; object-fit: cover; }
 .note-open .tags { font-size: .8rem; color: var(--muted); overflow-wrap: anywhere; }
+
+/* Codice (Markdown / HTML) e diagrammi (P4, seconda parte) */
+.ed-code { flex: 1; width: 100%; min-height: 0; resize: none; border: 0; border-top: 1px solid var(--line); padding: var(--s3) var(--s4); background: var(--bg); color: var(--ink);
+  font: .9rem/1.55 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+.ed-code:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; }
+.tool:disabled { opacity: .45; cursor: not-allowed; }
+.mode-list { display: grid; gap: var(--s1); margin-bottom: var(--s2); }
+.mode-list [aria-checked="true"] { background: var(--soft); color: var(--soft-ink); font-weight: 700; }
+.mode-list [aria-checked="true"]::after { content: "✓"; margin-inline-start: auto; }
+.ed-body figure.mm { margin: var(--s3) 0; padding: var(--s3); border: 1px dashed var(--line); border-radius: var(--radius-s); background: var(--surface); display: grid; gap: var(--s2); justify-items: center; }
+.mm-svg, .mm-view { max-width: 100%; overflow-x: auto; color: var(--muted); }
+.mm-svg svg, .mm-view svg { max-width: 100%; height: auto; }
+.mm-sheet { max-height: 92dvh; overflow-y: auto; }
+.mm-code { min-height: 140px; border: var(--border) solid var(--line); border-radius: var(--radius-s); margin-bottom: var(--s3); }
+.mm-view { min-height: 80px; padding: var(--s2); margin-bottom: var(--s3); border-radius: var(--radius-s); background: var(--bg); display: grid; place-items: center; }

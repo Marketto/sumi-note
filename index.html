@@ -159,6 +159,7 @@
       <h2 id="noteDlgT" class="ed-h" data-i18n="note.new"></h2>
       <button class="icon-btn" type="button" id="edPin" data-i18n-aria="note.pin" aria-pressed="false"><i class="ic ic-pin" aria-hidden="true"></i></button>
       <button class="icon-btn" type="button" id="edArchive" data-i18n-aria="note.archive" aria-pressed="false"><i class="ic ic-archive" aria-hidden="true"></i></button>
+      <button class="icon-btn" type="button" id="edMore" data-i18n-aria="ed.more" aria-haspopup="dialog"><i class="ic ic-more" aria-hidden="true"></i></button>
       <button class="icon-btn" type="button" id="noteDel" data-i18n-aria="note.delete" hidden><i class="ic ic-trash" aria-hidden="true"></i></button>
     </div>
     <input id="noteTitle" class="ed-title" autocomplete="off" data-i18n-placeholder="note.title" data-i18n-aria="note.title">
@@ -168,6 +169,7 @@
       <datalist id="nbList"></datalist>
     </div>
     <div id="noteBody" class="ed-body" contenteditable="true" role="textbox" aria-multiline="true" data-i18n-aria="note.text"></div>
+    <textarea id="edCode" class="ed-code" spellcheck="false" autocapitalize="off" hidden data-i18n-aria="note.text"></textarea>
     <div class="ed-tools" role="toolbar" data-i18n-aria="ed.tools">
       <button type="button" class="tool" data-tool="bold" data-i18n-aria="ed.bold"><b aria-hidden="true">B</b></button>
       <button type="button" class="tool" data-tool="italic" data-i18n-aria="ed.italic"><i aria-hidden="true">I</i></button>
@@ -175,11 +177,29 @@
       <button type="button" class="tool" data-tool="list" data-i18n-aria="ed.list"><i class="ic ic-list" aria-hidden="true"></i></button>
       <button type="button" class="tool" data-tool="check" data-i18n-aria="ed.check"><i class="ic ic-checklist" aria-hidden="true"></i></button>
       <button type="button" class="tool" data-tool="photo" data-i18n-aria="ed.photo"><i class="ic ic-image" aria-hidden="true"></i></button>
+      <button type="button" class="tool" data-tool="diagram" data-i18n-aria="ed.diagram"><i class="ic ic-diagram" aria-hidden="true"></i></button>
       <button type="button" class="tool" data-tool="color" data-i18n-aria="ed.color" aria-haspopup="dialog"><i class="ic ic-palette" aria-hidden="true"></i></button>
     </div>
     <input type="file" id="edFile" accept="image/*" multiple hidden>
     <input type="file" id="edBgFile" accept="image/*" hidden>
   </div>
+  <dialog id="edModeSheet" class="ed-sheet" aria-labelledby="edModeT">
+    <h3 id="edModeT" data-i18n="ed.modeT"></h3>
+    <div class="mode-list" role="radiogroup" data-i18n-aria="ed.modeT">
+      <button type="button" class="nav-item" role="radio" data-mode="visual"><span data-i18n="ed.visual"></span></button>
+      <button type="button" class="nav-item" role="radio" data-mode="md"><span data-i18n="ed.asMd"></span></button>
+      <button type="button" class="nav-item" role="radio" data-mode="html"><span data-i18n="ed.asHtml"></span></button>
+    </div>
+    <p class="muted small" id="edModeNote"></p>
+    <div class="btns"><button type="button" class="btn" id="edModeOk" data-i18n="ed.ok"></button></div>
+  </dialog>
+  <dialog id="mmDlg" class="ed-sheet mm-sheet" aria-labelledby="mmT">
+    <h3 id="mmT" data-i18n="ed.mmT"></h3>
+    <p class="muted small" data-i18n="ed.mmHelp"></p>
+    <textarea id="mmCode" class="ed-code mm-code" spellcheck="false" autocapitalize="off" data-i18n-aria="ed.mmT"></textarea>
+    <div id="mmView" class="mm-view" aria-live="polite"></div>
+    <div class="btns"><button type="button" class="btn danger" id="mmDel" data-i18n="ed.mmDel"></button><button type="button" class="btn" id="mmOk" data-i18n="ed.ok"></button></div>
+  </dialog>
   <dialog id="edSheet" class="ed-sheet" aria-labelledby="edSheetT">
     <h3 id="edSheetT" data-i18n="ed.colorT"></h3>
     <div class="swatches" role="radiogroup" data-i18n-aria="ed.colorT" id="edSwatches"></div>

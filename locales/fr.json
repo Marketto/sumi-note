@@ -223,5 +223,18 @@
   "note.pin": "Épingler en haut",
   "note.archive": "Archiver",
   "tour.menu.t": "Carnets et libellés",
-  "tour.menu.p": "Dans le menu ☰, tu trouves tes carnets (avec sous-dossiers), les libellés, les notes épinglées et les archives. Dans une note, choisis le carnet et les libellés sous le titre."
+  "tour.menu.p": "Dans le menu ☰, tu trouves tes carnets (avec sous-dossiers), les libellés, les notes épinglées et les archives. Dans une note, choisis le carnet et les libellés sous le titre.",
+  "ed.more": "Autres options",
+  "ed.modeT": "Comment veux-tu écrire ?",
+  "ed.visual": "Éditeur visuel",
+  "ed.asMd": "Modifier en Markdown",
+  "ed.asHtml": "Modifier en HTML",
+  "ed.fmtMd": "La note est enregistrée en Markdown.",
+  "ed.fmtHtml": "La note est enregistrée en HTML. En passant à Markdown, on perd les styles que Markdown n'a pas.",
+  "ed.diagram": "Diagramme",
+  "ed.mmT": "Diagramme",
+  "ed.mmHelp": "Écris le diagramme en langage Mermaid : l'aperçu est en dessous.",
+  "ed.mmEdit": "Modifier le diagramme",
+  "ed.mmErr": "Le diagramme contient une erreur : vérifie le texte.",
+  "ed.mmDel": "Retirer le diagramme"
 }

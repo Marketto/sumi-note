@@ -223,5 +223,18 @@
   "note.pin": "置顶",
   "note.archive": "归档",
   "tour.menu.t": "笔记本和标签",
-  "tour.menu.p": "在 ☰ 菜单中可以找到笔记本（也包括子文件夹）、标签、已置顶的笔记和归档。在笔记里，标题下方可以选择笔记本和标签。"
+  "tour.menu.p": "在 ☰ 菜单中可以找到笔记本（也包括子文件夹）、标签、已置顶的笔记和归档。在笔记里，标题下方可以选择笔记本和标签。",
+  "ed.more": "更多选项",
+  "ed.modeT": "你想怎么写？",
+  "ed.visual": "可视化编辑器",
+  "ed.asMd": "以 Markdown 编辑",
+  "ed.asHtml": "以 HTML 编辑",
+  "ed.fmtMd": "这条笔记以 Markdown 保存。",
+  "ed.fmtHtml": "这条笔记以 HTML 保存。切换到 Markdown 会丢失 Markdown 没有的样式。",
+  "ed.diagram": "图表",
+  "ed.mmT": "图表",
+  "ed.mmHelp": "用 Mermaid 语言写图表：下方可预览。",
+  "ed.mmEdit": "编辑图表",
+  "ed.mmErr": "图表有错误：请检查文字。",
+  "ed.mmDel": "移除图表"
 }

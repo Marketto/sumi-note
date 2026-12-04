@@ -223,5 +223,18 @@
   "note.pin": "Oben anpinnen",
   "note.archive": "Archivieren",
   "tour.menu.t": "Notizbücher und Labels",
-  "tour.menu.p": "Im Menü ☰ findest du Notizbücher (auch mit Unterordnern), Labels, angepinnte Notizen und das Archiv. In der Notiz wählst du unter dem Titel Notizbuch und Labels aus."
+  "tour.menu.p": "Im Menü ☰ findest du Notizbücher (auch mit Unterordnern), Labels, angepinnte Notizen und das Archiv. In der Notiz wählst du unter dem Titel Notizbuch und Labels aus.",
+  "ed.more": "Weitere Optionen",
+  "ed.modeT": "Wie möchtest du schreiben?",
+  "ed.visual": "Visueller Editor",
+  "ed.asMd": "Als Markdown bearbeiten",
+  "ed.asHtml": "Als HTML bearbeiten",
+  "ed.fmtMd": "Die Notiz wird als Markdown gespeichert.",
+  "ed.fmtHtml": "Die Notiz wird als HTML gespeichert. Beim Wechsel zu Markdown gehen Stile verloren, die Markdown nicht kennt.",
+  "ed.diagram": "Diagramm",
+  "ed.mmT": "Diagramm",
+  "ed.mmHelp": "Schreibe das Diagramm in der Sprache Mermaid: unten siehst du die Vorschau.",
+  "ed.mmEdit": "Diagramm bearbeiten",
+  "ed.mmErr": "Das Diagramm enthält einen Fehler: prüfe den Text.",
+  "ed.mmDel": "Diagramm entfernen"
 }

@@ -1,5 +1,5 @@
 // Modello della nota e doppioni (R-NOTE-01, R-IMP-03). Logica pura.
-// Nota: { id, title, body (Markdown), notebook, tags[], pinned, archived, color, bg (allegato usato come sfondo), created, updated (ms), attachments[], source }
+// Nota: { id, title, body (Markdown, o HTML se format = "html"), format, notebook, tags[], pinned, archived, color, bg (allegato usato come sfondo), created, updated (ms), attachments[], source }
 // Allegato: { name, mime, bytes (Uint8Array) }. Nel testo: ![nome](att:nome) per le immagini, [📎 nome](att:nome) per il resto.
 
 export function makeNote(f = {}, now = Date.now()) {
@@ -13,6 +13,7 @@ export function makeNote(f = {}, now = Date.now()) {
     pinned: !!f.pinned, archived: !!f.archived,
     color: f.color || "",
     bg: f.bg || "",
+    format: f.format === "html" ? "html" : "",
     created, updated: Number.isFinite(f.updated) ? f.updated : created,
     attachments: f.attachments || [],
     source: f.source || "",
@@ -59,11 +60,12 @@ export function editNote(n, f, now = Date.now()) {
     color: f.color ?? n.color ?? "", bg: f.bg ?? n.bg ?? "",
     notebook: f.notebook ?? n.notebook ?? "", tags: f.tags ?? n.tags ?? [],
     pinned: f.pinned ?? !!n.pinned, archived: f.archived ?? !!n.archived,
+    format: (f.format ?? n.format) === "html" ? "html" : "",
   };
   if (!t && !b && !next.bg) return null;
   const same = (a, c) => JSON.stringify(a) === JSON.stringify(c);
   const sameAtts = next.attachments.length === (n.attachments || []).length && next.attachments.every((a, i) => a.name === n.attachments[i].name);
   if (t === n.title && b === n.body && sameAtts && next.color === (n.color || "") && next.bg === (n.bg || "") && next.notebook === (n.notebook || "")
-    && same(next.tags, n.tags || []) && next.pinned === !!n.pinned && next.archived === !!n.archived) return n;
+    && same(next.tags, n.tags || []) && next.pinned === !!n.pinned && next.archived === !!n.archived && next.format === (n.format || "")) return n;
   return { ...n, ...next, updated: now };
 }

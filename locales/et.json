@@ -223,5 +223,18 @@
   "note.pin": "Kinnita ülesse",
   "note.archive": "Arhiveeri",
   "tour.menu.t": "Märkmikud ja sildid",
-  "tour.menu.p": "Menüüst ☰ leiad märkmikud (ka alamkaustadega), sildid, kinnitatud märkmed ja arhiivi. Märkmes vali pealkirja all märkmik ja sildid."
+  "tour.menu.p": "Menüüst ☰ leiad märkmikud (ka alamkaustadega), sildid, kinnitatud märkmed ja arhiivi. Märkmes vali pealkirja all märkmik ja sildid.",
+  "ed.more": "Veel valikuid",
+  "ed.modeT": "Kuidas soovid kirjutada?",
+  "ed.visual": "Visuaalne redaktor",
+  "ed.asMd": "Muuda Markdownina",
+  "ed.asHtml": "Muuda HTML-ina",
+  "ed.fmtMd": "Märkus on salvestatud Markdownina.",
+  "ed.fmtHtml": "Märkus on salvestatud HTML-ina. Markdownile üle minnes lähevad kaotsi stiilid, mida Markdownis pole.",
+  "ed.diagram": "Diagramm",
+  "ed.mmT": "Diagramm",
+  "ed.mmHelp": "Kirjuta diagramm Mermaid-keeles: allpool näed eelvaadet.",
+  "ed.mmEdit": "Muuda diagrammi",
+  "ed.mmErr": "Diagrammis on viga: kontrolli teksti.",
+  "ed.mmDel": "Eemalda diagramm"
 }

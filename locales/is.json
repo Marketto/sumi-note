@@ -223,5 +223,18 @@
   "note.pin": "Festa efst",
   "note.archive": "Setja í safn",
   "tour.menu.t": "Minnisbækur og merki",
-  "tour.menu.p": "Í valmyndinni ☰ finnurðu minnisbækur (líka með undirmöppum), merki, fasta minnismiða og safnið. Í minnismiða velurðu minnisbók og merki undir titlinum."
+  "tour.menu.p": "Í valmyndinni ☰ finnurðu minnisbækur (líka með undirmöppum), merki, fasta minnismiða og safnið. Í minnismiða velurðu minnisbók og merki undir titlinum.",
+  "ed.more": "Fleiri valkostir",
+  "ed.modeT": "Hvernig viltu skrifa?",
+  "ed.visual": "Sjónrænn ritill",
+  "ed.asMd": "Breyta sem Markdown",
+  "ed.asHtml": "Breyta sem HTML",
+  "ed.fmtMd": "Minnismiðinn er vistaður sem Markdown.",
+  "ed.fmtHtml": "Minnismiðinn er vistaður sem HTML. Þegar skipt er yfir í Markdown glatast stílar sem Markdown hefur ekki.",
+  "ed.diagram": "Skýringarmynd",
+  "ed.mmT": "Skýringarmynd",
+  "ed.mmHelp": "Skrifaðu skýringarmyndina á Mermaid-máli: forskoðunin sést fyrir neðan.",
+  "ed.mmEdit": "Breyta skýringarmynd",
+  "ed.mmErr": "Villa er í skýringarmyndinni: athugaðu textann.",
+  "ed.mmDel": "Fjarlægja skýringarmynd"
 }

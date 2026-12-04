@@ -223,5 +223,18 @@
   "note.pin": "En üste sabitle",
   "note.archive": "Arşivle",
   "tour.menu.t": "Defterler ve etiketler",
-  "tour.menu.p": "☰ menüsünde defterleri (alt klasörlerle birlikte), etiketleri, sabitlenmiş notları ve arşivi bulursun. Notta başlığın altından defteri ve etiketleri seç."
+  "tour.menu.p": "☰ menüsünde defterleri (alt klasörlerle birlikte), etiketleri, sabitlenmiş notları ve arşivi bulursun. Notta başlığın altından defteri ve etiketleri seç.",
+  "ed.more": "Diğer seçenekler",
+  "ed.modeT": "Nasıl yazmak istersin?",
+  "ed.visual": "Görsel düzenleyici",
+  "ed.asMd": "Markdown olarak düzenle",
+  "ed.asHtml": "HTML olarak düzenle",
+  "ed.fmtMd": "Not Markdown olarak kaydedildi.",
+  "ed.fmtHtml": "Not HTML olarak kaydedildi. Markdown'a geçersen Markdown'da olmayan stiller kaybolur.",
+  "ed.diagram": "Diyagram",
+  "ed.mmT": "Diyagram",
+  "ed.mmHelp": "Diyagramı Mermaid diliyle yaz: önizleme aşağıda.",
+  "ed.mmEdit": "Diyagramı düzenle",
+  "ed.mmErr": "Diyagramda hata var: metni kontrol et.",
+  "ed.mmDel": "Diyagramı kaldır"
 }

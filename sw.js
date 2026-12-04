@@ -5,7 +5,7 @@ const CACHE = "sumi-note@" + VERSION; // «@» non può stare in un id: le app s
 const CORE = ["./", "index.html", "manifest.webmanifest", "css/style.css", "css/icons.css", "fonts/app-icons.woff2",
   "js/app.js", "js/config.js", "js/i18n.js", "js/theme.js", "js/ui.js", "js/share.js", "js/install.js", "js/update.js",
   "js/mascot.js", "js/mascot-live.js", "js/tour.js", "js/legal.js", "js/usage.js", "js/music.js", "js/work.js", "js/background.js",
-  "js/version.js", "js/notes-db.js", "js/import-ui.js", "js/logic/backup.js", "js/logic/note.js", "js/notes-list.js", "js/logic/swipe.js", "js/editor.js", "js/image.js", "js/logic/md-render.js", "js/logic/colors.js", "js/logic/organize.js",
+  "js/version.js", "js/notes-db.js", "js/import-ui.js", "js/logic/backup.js", "js/logic/note.js", "js/notes-list.js", "js/logic/swipe.js", "js/editor.js", "js/image.js", "js/logic/md-render.js", "js/logic/colors.js", "js/logic/organize.js", "js/sanitize.js", "js/diagram.js",
   "js/logic/import/index.js", "js/logic/import/evernote.js", "js/logic/import/keep.js", "js/logic/import/plain.js", "js/logic/import/html-md.js",
   "js/logic/import/md5.js", "js/logic/import/zip.js", "js/logic/import/preview.js",
   "js/sync-ui.js", "js/import/evernote.js", "js/import/drive-picker.js", "js/logic/import/evernote-mcp.js", "js/logic/import/keep-doc.js", "js/sync/engine.js", "js/sync/pkce.js", "js/sync/dropbox.js", "js/sync/gdrive.js", "js/logic/sync/md.js", "js/logic/sync/plan.js",

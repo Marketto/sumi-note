@@ -223,5 +223,18 @@
   "note.pin": "Prikači na vrh",
   "note.archive": "Arhiviraj",
   "tour.menu.t": "Bilježnice i oznake",
-  "tour.menu.p": "U meniju ☰ nalaze se bilježnice (i s podmapama), oznake, prikačene bilješke i arhiva. U bilješci odaberi bilježnicu i oznake ispod naslova."
+  "tour.menu.p": "U meniju ☰ nalaze se bilježnice (i s podmapama), oznake, prikačene bilješke i arhiva. U bilješci odaberi bilježnicu i oznake ispod naslova.",
+  "ed.more": "Više opcija",
+  "ed.modeT": "Kako želiš pisati?",
+  "ed.visual": "Vizualni uređivač",
+  "ed.asMd": "Uredi kao Markdown",
+  "ed.asHtml": "Uredi kao HTML",
+  "ed.fmtMd": "Bilješka je spremljena u formatu Markdown.",
+  "ed.fmtHtml": "Bilješka je spremljena u formatu HTML. Prelaskom na Markdown gube se stilovi koje Markdown nema.",
+  "ed.diagram": "Dijagram",
+  "ed.mmT": "Dijagram",
+  "ed.mmHelp": "Napiši dijagram na jeziku Mermaid: ispod vidiš pregled.",
+  "ed.mmEdit": "Uredi dijagram",
+  "ed.mmErr": "Dijagram ima grešku: provjeri tekst.",
+  "ed.mmDel": "Ukloni dijagram"
 }

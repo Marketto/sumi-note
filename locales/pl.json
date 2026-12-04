@@ -223,5 +223,18 @@
   "note.pin": "Przypnij na górze",
   "note.archive": "Archiwizuj",
   "tour.menu.t": "Notesy i etykiety",
-  "tour.menu.p": "W menu ☰ znajdziesz notesy (także z podfolderami), etykiety, przypięte notatki i archiwum. W notatce wybierz notes i etykiety pod tytułem."
+  "tour.menu.p": "W menu ☰ znajdziesz notesy (także z podfolderami), etykiety, przypięte notatki i archiwum. W notatce wybierz notes i etykiety pod tytułem.",
+  "ed.more": "Więcej opcji",
+  "ed.modeT": "Jak chcesz pisać?",
+  "ed.visual": "Edytor wizualny",
+  "ed.asMd": "Edytuj jako Markdown",
+  "ed.asHtml": "Edytuj jako HTML",
+  "ed.fmtMd": "Notatka jest zapisana jako Markdown.",
+  "ed.fmtHtml": "Notatka jest zapisana jako HTML. Po przełączeniu na Markdown tracisz style, których Markdown nie ma.",
+  "ed.diagram": "Diagram",
+  "ed.mmT": "Diagram",
+  "ed.mmHelp": "Napisz diagram w języku Mermaid: podgląd zobaczysz poniżej.",
+  "ed.mmEdit": "Edytuj diagram",
+  "ed.mmErr": "Diagram zawiera błąd: sprawdź tekst.",
+  "ed.mmDel": "Usuń diagram"
 }

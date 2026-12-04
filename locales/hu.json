@@ -223,5 +223,18 @@
   "note.pin": "Kitűzés felülre",
   "note.archive": "Archiválás",
   "tour.menu.t": "Jegyzetfüzetek és címkék",
-  "tour.menu.p": "A ☰ menüben találod a jegyzetfüzeteket (almappákkal is), a címkéket, a kitűzött jegyzeteket és az archívumot. A jegyzetben a cím alatt választhatsz jegyzetfüzetet és címkéket."
+  "tour.menu.p": "A ☰ menüben találod a jegyzetfüzeteket (almappákkal is), a címkéket, a kitűzött jegyzeteket és az archívumot. A jegyzetben a cím alatt választhatsz jegyzetfüzetet és címkéket.",
+  "ed.more": "További lehetőségek",
+  "ed.modeT": "Hogyan szeretnél írni?",
+  "ed.visual": "Vizuális szerkesztő",
+  "ed.asMd": "Szerkesztés Markdownként",
+  "ed.asHtml": "Szerkesztés HTML-ként",
+  "ed.fmtMd": "A jegyzet Markdown formátumban van mentve.",
+  "ed.fmtHtml": "A jegyzet HTML formátumban van mentve. Markdownra váltva elvesznek azok a stílusok, amelyeket a Markdown nem ismer.",
+  "ed.diagram": "Diagram",
+  "ed.mmT": "Diagram",
+  "ed.mmHelp": "Írd meg a diagramot Mermaid nyelven: lent látod az előnézetet.",
+  "ed.mmEdit": "Diagram szerkesztése",
+  "ed.mmErr": "A diagramban hiba van: ellenőrizd a szöveget.",
+  "ed.mmDel": "Diagram eltávolítása"
 }

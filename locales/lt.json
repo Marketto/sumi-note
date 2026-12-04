@@ -223,5 +223,18 @@
   "note.pin": "Prisegti viršuje",
   "note.archive": "Archyvuoti",
   "tour.menu.t": "Sąsiuviniai ir etiketės",
-  "tour.menu.p": "Meniu ☰ rasite sąsiuvinius (taip pat su poaplankiais), etiketes, prisegtus užrašus ir archyvą. Užraše sąsiuvinį ir etiketes pasirinkite po pavadinimu."
+  "tour.menu.p": "Meniu ☰ rasite sąsiuvinius (taip pat su poaplankiais), etiketes, prisegtus užrašus ir archyvą. Užraše sąsiuvinį ir etiketes pasirinkite po pavadinimu.",
+  "ed.more": "Daugiau parinkčių",
+  "ed.modeT": "Kaip norite rašyti?",
+  "ed.visual": "Vizualinis redaktorius",
+  "ed.asMd": "Redaguoti kaip Markdown",
+  "ed.asHtml": "Redaguoti kaip HTML",
+  "ed.fmtMd": "Užrašas išsaugotas Markdown formatu.",
+  "ed.fmtHtml": "Užrašas išsaugotas HTML formatu. Perjungus į Markdown, prarandami stiliai, kurių Markdown neturi.",
+  "ed.diagram": "Diagrama",
+  "ed.mmT": "Diagrama",
+  "ed.mmHelp": "Parašykite diagramą Mermaid kalba: peržiūra matoma apačioje.",
+  "ed.mmEdit": "Redaguoti diagramą",
+  "ed.mmErr": "Diagramoje yra klaida: patikrinkite tekstą.",
+  "ed.mmDel": "Pašalinti diagramą"
 }

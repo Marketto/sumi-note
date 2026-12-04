@@ -223,5 +223,18 @@
   "note.pin": "Fixează sus",
   "note.archive": "Arhivează",
   "tour.menu.t": "Caiete și etichete",
-  "tour.menu.p": "Din meniul ☰ găsești caietele (și cu subfoldere), etichetele, notițele fixate și arhiva. În notiță alege caietul și etichetele sub titlu."
+  "tour.menu.p": "Din meniul ☰ găsești caietele (și cu subfoldere), etichetele, notițele fixate și arhiva. În notiță alege caietul și etichetele sub titlu.",
+  "ed.more": "Mai multe opțiuni",
+  "ed.modeT": "Cum vrei să scrii?",
+  "ed.visual": "Editor vizual",
+  "ed.asMd": "Editează ca Markdown",
+  "ed.asHtml": "Editează ca HTML",
+  "ed.fmtMd": "Nota este salvată în Markdown.",
+  "ed.fmtHtml": "Nota este salvată în HTML. La trecerea la Markdown se pierd stilurile pe care Markdown nu le are.",
+  "ed.diagram": "Diagramă",
+  "ed.mmT": "Diagramă",
+  "ed.mmHelp": "Scrie diagrama în limbajul Mermaid: previzualizarea apare mai jos.",
+  "ed.mmEdit": "Editează diagrama",
+  "ed.mmErr": "Diagrama are o eroare: verifică textul.",
+  "ed.mmDel": "Elimină diagrama"
 }

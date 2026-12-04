@@ -223,5 +223,18 @@
   "note.pin": "Fiksoje në krye",
   "note.archive": "Arkivo",
   "tour.menu.t": "Fletoret dhe etiketat",
-  "tour.menu.p": "Te menyja ☰ gjen fletoret (edhe me nëndosje), etiketat, shënimet e fiksuara dhe arkivin. Te shënimi zgjidh fletoren dhe etiketat nën titull."
+  "tour.menu.p": "Te menyja ☰ gjen fletoret (edhe me nëndosje), etiketat, shënimet e fiksuara dhe arkivin. Te shënimi zgjidh fletoren dhe etiketat nën titull.",
+  "ed.more": "Më shumë opsione",
+  "ed.modeT": "Si dëshiron të shkruash?",
+  "ed.visual": "Redaktor vizual",
+  "ed.asMd": "Ndrysho si Markdown",
+  "ed.asHtml": "Ndrysho si HTML",
+  "ed.fmtMd": "Shënimi është ruajtur në Markdown.",
+  "ed.fmtHtml": "Shënimi është ruajtur në HTML. Kur kalon në Markdown humbasin stilet që Markdown nuk i ka.",
+  "ed.diagram": "Diagram",
+  "ed.mmT": "Diagram",
+  "ed.mmHelp": "Shkruaje diagramin në gjuhën Mermaid: më poshtë shikon pamjen paraprake.",
+  "ed.mmEdit": "Ndrysho diagramin",
+  "ed.mmErr": "Diagrami ka një gabim: kontrollo tekstin.",
+  "ed.mmDel": "Hiqe diagramin"
 }

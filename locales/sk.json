@@ -223,5 +223,18 @@
   "note.pin": "Pripnúť navrch",
   "note.archive": "Archivovať",
   "tour.menu.t": "Zošity a štítky",
-  "tour.menu.p": "V ponuke ☰ nájdete zošity (aj s podpriečinkami), štítky, pripnuté poznámky a archív. V poznámke vyberte zošit a štítky pod nadpisom."
+  "tour.menu.p": "V ponuke ☰ nájdete zošity (aj s podpriečinkami), štítky, pripnuté poznámky a archív. V poznámke vyberte zošit a štítky pod nadpisom.",
+  "ed.more": "Ďalšie možnosti",
+  "ed.modeT": "Ako chceš písať?",
+  "ed.visual": "Vizuálny editor",
+  "ed.asMd": "Upraviť ako Markdown",
+  "ed.asHtml": "Upraviť ako HTML",
+  "ed.fmtMd": "Poznámka je uložená v Markdown.",
+  "ed.fmtHtml": "Poznámka je uložená v HTML. Pri prechode na Markdown sa stratia štýly, ktoré Markdown nemá.",
+  "ed.diagram": "Diagram",
+  "ed.mmT": "Diagram",
+  "ed.mmHelp": "Napíš diagram v jazyku Mermaid: nižšie vidíš ukážku.",
+  "ed.mmEdit": "Upraviť diagram",
+  "ed.mmErr": "Diagram obsahuje chybu: skontroluj text.",
+  "ed.mmDel": "Odstrániť diagram"
 }

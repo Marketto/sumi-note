@@ -223,5 +223,18 @@
   "note.pin": "Finkatu goian",
   "note.archive": "Artxibatu",
   "tour.menu.t": "Koadernoak eta etiketak",
-  "tour.menu.p": "☰ menuan koadernoak (azpikarpetekin ere), etiketak, finkatutako oharrak eta artxiboa daude. Oharrean, aukeratu koadernoa eta etiketak izenburuaren azpian."
+  "tour.menu.p": "☰ menuan koadernoak (azpikarpetekin ere), etiketak, finkatutako oharrak eta artxiboa daude. Oharrean, aukeratu koadernoa eta etiketak izenburuaren azpian.",
+  "ed.more": "Aukera gehiago",
+  "ed.modeT": "Nola idatzi nahi duzu?",
+  "ed.visual": "Editore bisuala",
+  "ed.asMd": "Editatu Markdown gisa",
+  "ed.asHtml": "Editatu HTML gisa",
+  "ed.fmtMd": "Ohar hau Markdown gisa gordeta dago.",
+  "ed.fmtHtml": "Ohar hau HTML gisa gordeta dago. Markdownera pasatzean, Markdownek ez dituen estiloak galtzen dira.",
+  "ed.diagram": "Diagrama",
+  "ed.mmT": "Diagrama",
+  "ed.mmHelp": "Idatzi diagrama Mermaid lengoaian: azpian aurrebista ikusiko duzu.",
+  "ed.mmEdit": "Editatu diagrama",
+  "ed.mmErr": "Diagramak errore bat du: egiaztatu testua.",
+  "ed.mmDel": "Kendu diagrama"
 }

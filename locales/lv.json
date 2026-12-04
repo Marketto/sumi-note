@@ -223,5 +223,18 @@
   "note.pin": "Piespraust augšā",
   "note.archive": "Arhivēt",
   "tour.menu.t": "Piezīmju grāmatas un etiķetes",
-  "tour.menu.p": "Izvēlnē ☰ atradīsi piezīmju grāmatas (arī ar apakšmapēm), etiķetes, piespraustās piezīmes un arhīvu. Piezīmē izvēlies piezīmju grāmatu un etiķetes zem virsraksta."
+  "tour.menu.p": "Izvēlnē ☰ atradīsi piezīmju grāmatas (arī ar apakšmapēm), etiķetes, piespraustās piezīmes un arhīvu. Piezīmē izvēlies piezīmju grāmatu un etiķetes zem virsraksta.",
+  "ed.more": "Citas opcijas",
+  "ed.modeT": "Kā vēlaties rakstīt?",
+  "ed.visual": "Vizuālais redaktors",
+  "ed.asMd": "Rediģēt kā Markdown",
+  "ed.asHtml": "Rediģēt kā HTML",
+  "ed.fmtMd": "Piezīme ir saglabāta Markdown formātā.",
+  "ed.fmtHtml": "Piezīme ir saglabāta HTML formātā. Pārejot uz Markdown, tiek zaudēti stili, kuru Markdown nav.",
+  "ed.diagram": "Diagramma",
+  "ed.mmT": "Diagramma",
+  "ed.mmHelp": "Uzrakstiet diagrammu Mermaid valodā: priekšskatījums ir zemāk.",
+  "ed.mmEdit": "Rediģēt diagrammu",
+  "ed.mmErr": "Diagrammā ir kļūda: pārbaudiet tekstu.",
+  "ed.mmDel": "Noņemt diagrammu"
 }

@@ -1,6 +1,6 @@
 // Una nota = un file .md con intestazione (R-DATI-02), leggibile anche senza l'app. Logica pura.
 // Nome del file: «Titolo [id].md»; allegati accanto: «id~nome». Intestazione YAML con valori JSON (YAML valido).
-const FIELDS = ["id", "title", "notebook", "tags", "pinned", "archived", "color", "bg", "created", "updated", "source", "attachments"];
+const FIELDS = ["id", "title", "notebook", "tags", "pinned", "archived", "color", "bg", "format", "created", "updated", "source", "attachments"];
 
 export const safeName = s => String(s || "").replace(/[\\/:*?"<>|#%\u0000-\u001f]+/g, " ").replace(/\s+/g, " ").trim().slice(0, 60);
 export const fileName = n => `${safeName(n.title) || "Nota"} [${n.id}].md`;
@@ -13,7 +13,8 @@ export const remoteId = name => idFromName(name) || `f${hash(String(name)).toStr
 export function noteToMd(n) {
   const meta = { ...n, created: new Date(n.created).toISOString(), updated: new Date(n.updated).toISOString(), attachments: (n.attachments || []).map(a => ({ name: a.name, mime: a.mime, file: attFile(n.id, a.name) })) };
   const head = FIELDS.map(k => `${k}: ${JSON.stringify(meta[k] ?? "")}`).join("\n");
-  const body = n.body.replace(/\]\(att:([^)]+)\)/g, (_, name) => `](${encodeURI(attFile(n.id, decodeURI(name)))})`);
+  const body = n.body.replace(/\]\(att:([^)]+)\)/g, (_, name) => `](${encodeURI(attFile(n.id, decodeURI(name)))})`)
+    .replace(/src="att:([^"]+)"/g, (_, name) => `src="${encodeURI(attFile(n.id, decodeURI(name)))}"`); // note in HTML
   return `---\n${head}\n---\n\n${body}\n`;
 }
 
@@ -29,7 +30,7 @@ export function mdToNote(text, name = "", now = Date.now()) {
   }
   const atts = Array.isArray(meta.attachments) ? meta.attachments.filter(a => a && a.name) : [];
   let body = (m ? src.slice(m[0].length) : src).replace(/^\n+/, "").replace(/\n+$/, "");
-  for (const a of atts) body = body.split(`](${encodeURI(a.file)})`).join(`](att:${encodeURI(a.name)})`);
+  for (const a of atts) body = body.split(`](${encodeURI(a.file)})`).join(`](att:${encodeURI(a.name)})`).split(`src="${encodeURI(a.file)}"`).join(`src="att:${encodeURI(a.name)}"`);
   const title = typeof meta.title === "string" ? meta.title : String(name).replace(/\s*\[[\w-]+\]\.md$|\.md$/i, "");
   const ms = v => { const t = Date.parse(v); return Number.isFinite(t) ? t : now; };
   return {
@@ -40,6 +41,7 @@ export function mdToNote(text, name = "", now = Date.now()) {
     pinned: meta.pinned === true, archived: meta.archived === true,
     color: typeof meta.color === "string" ? meta.color : "",
     bg: typeof meta.bg === "string" ? meta.bg : "",
+    format: meta.format === "html" ? "html" : "",
     created: ms(meta.created), updated: ms(meta.updated),
     source: typeof meta.source === "string" ? meta.source : "",
     attachments: atts.map(a => ({ name: String(a.name), mime: String(a.mime || ""), file: String(a.file || "") })),

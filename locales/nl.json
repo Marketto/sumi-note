@@ -223,5 +223,18 @@
   "note.pin": "Bovenaan vastpinnen",
   "note.archive": "Archiveren",
   "tour.menu.t": "Notitieboeken en labels",
-  "tour.menu.p": "In het menu ☰ vind je je notitieboeken (ook met submappen), labels, vastgepinde notities en het archief. Kies in een notitie het notitieboek en de labels onder de titel."
+  "tour.menu.p": "In het menu ☰ vind je je notitieboeken (ook met submappen), labels, vastgepinde notities en het archief. Kies in een notitie het notitieboek en de labels onder de titel.",
+  "ed.more": "Meer opties",
+  "ed.modeT": "Hoe wil je schrijven?",
+  "ed.visual": "Visuele editor",
+  "ed.asMd": "Bewerken als Markdown",
+  "ed.asHtml": "Bewerken als HTML",
+  "ed.fmtMd": "De notitie is opgeslagen als Markdown.",
+  "ed.fmtHtml": "De notitie is opgeslagen als HTML. Als je overschakelt naar Markdown, gaan stijlen verloren die Markdown niet heeft.",
+  "ed.diagram": "Diagram",
+  "ed.mmT": "Diagram",
+  "ed.mmHelp": "Schrijf het diagram in de taal Mermaid: hieronder zie je het voorbeeld.",
+  "ed.mmEdit": "Diagram bewerken",
+  "ed.mmErr": "Het diagram bevat een fout: controleer de tekst.",
+  "ed.mmDel": "Diagram verwijderen"
 }

@@ -223,5 +223,18 @@
   "note.pin": "Fixar no topo",
   "note.archive": "Arquivar",
   "tour.menu.t": "Cadernos e etiquetas",
-  "tour.menu.p": "No menu ☰ encontras os cadernos (também com subpastas), as etiquetas, as notas fixadas e o arquivo. Na nota escolhe o caderno e as etiquetas por baixo do título."
+  "tour.menu.p": "No menu ☰ encontras os cadernos (também com subpastas), as etiquetas, as notas fixadas e o arquivo. Na nota escolhe o caderno e as etiquetas por baixo do título.",
+  "ed.more": "Mais opções",
+  "ed.modeT": "Como quer escrever?",
+  "ed.visual": "Editor visual",
+  "ed.asMd": "Editar como Markdown",
+  "ed.asHtml": "Editar como HTML",
+  "ed.fmtMd": "A nota está guardada em Markdown.",
+  "ed.fmtHtml": "A nota está guardada em HTML. Ao mudar para Markdown, perdem-se os estilos que o Markdown não tem.",
+  "ed.diagram": "Diagrama",
+  "ed.mmT": "Diagrama",
+  "ed.mmHelp": "Escreva o diagrama em linguagem Mermaid: a pré-visualização aparece abaixo.",
+  "ed.mmEdit": "Editar diagrama",
+  "ed.mmErr": "O diagrama tem um erro: verifique o texto.",
+  "ed.mmDel": "Remover o diagrama"
 }

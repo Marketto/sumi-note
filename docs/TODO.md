@@ -13,7 +13,7 @@
 - [x] Logica di importazione da Evernote (.enex), Google Keep (Takeout) e Note di Apple (.md/.txt/.html, anche in .zip): `js/logic/import/`, test in `tests/import.test.mjs`.
 - [x] Schermata «Importa» (P1 + P4), archivio note in IndexedDB, elenco note, nuova nota semplice, palette (P6-A).
 - [x] Editor visuale con caselle e foto (P4 + P7, 0.3.0).
-- [ ] Editor: menu «Modifica come Markdown / HTML» e diagrammi mermaid (P4, seconda parte).
+- [x] Editor: Markdown / HTML e diagrammi Mermaid (P4, seconda parte, 0.3.3).
 - [x] Taccuini, etichette, fissate, archivio e ricerca (P2 + P8, 0.3.2).
 - [ ] Cestino (note eliminate recuperabili).
 - [x] Colore e foto di sfondo delle note (P1-A + P3, 0.3.1).
