@@ -181,5 +181,6 @@
   "imp.rm.sure": "Tap again to remove {n} notes",
   "imp.rm.done": "Notes removed: {n}",
   "imp.rm.none": "There are no imported notes.",
-  "imp.rm.note": "Choose the groups to remove. They also disappear from your connected cloud."
+  "imp.rm.note": "Choose the groups to remove. They also disappear from your connected cloud.",
+  "imp.drive.account": "Google asks which account to use: pick the one that has your Keep notes. If the export is split into parts (…-001.zip, …-002.zip), select them all."
 }

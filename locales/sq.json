@@ -181,5 +181,6 @@
   "imp.rm.sure": "Prek përsëri për të hequr {n} shënime",
   "imp.rm.done": "Shënime të hequra: {n}",
   "imp.rm.none": "Nuk ka shënime të importuara.",
-  "imp.rm.note": "Zgjidh grupet që do të heqësh. Zhduken edhe nga reja e lidhur."
+  "imp.rm.note": "Zgjidh grupet që do të heqësh. Zhduken edhe nga reja e lidhur.",
+  "imp.drive.account": "Google të pyet cilën llogari të përdorë: zgjidh atë ku janë shënimet e Keep. Nëse eksporti është në pjesë (…-001.zip, …-002.zip), zgjidhi të gjitha."
 }

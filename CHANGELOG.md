@@ -2,6 +2,9 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.2.6
+- Importa da Google Drive: Google chiede ogni volta quale account usare, così scegli quello che ha le note di Keep (prima usava l'account della sincronizzazione).
+
 ## 0.2.5
 - Note: tocca una nota per aprirla e modificarla; falla scorrere verso sinistra (o «Elimina» nella nota) per eliminarla, con «Annulla».
 

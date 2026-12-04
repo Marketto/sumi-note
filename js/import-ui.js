@@ -67,7 +67,7 @@ export function setupImport({ existing, save, remove = async () => {}, say, trac
     } else if (svc === "keep") {
       title = "Google Keep";
       if (drivePickerReady()) {
-        steps.push(t("imp.kd.step1"), t("imp.kd.step2"), t("imp.kd.step3"));
+        steps.push(t("imp.kd.step1"), t("imp.kd.step2"), t("imp.kd.step3"), t("imp.drive.account"));
         acts.push(btn(t("imp.keep.fromDrive"), () => fromDrive("keep", pickKeepDocFromDrive, d => analyseNotes(parseKeepDoc(d.html, d.name)))),
           btn(t("imp.kd.full"), () => openGuide("keep-takeout"), true));
         state = t("imp.kd.note");
@@ -76,6 +76,7 @@ export function setupImport({ existing, save, remove = async () => {}, say, trac
     if (svc === "keep-takeout") {
       title = "Google Keep · Takeout";
       steps.push(el("li", {}, t("imp.keep.step1"), el("br"), link(t("imp.keep.openTakeout"), TAKEOUT_KEEP)), t(drivePickerReady() ? "imp.keep.step2" : "imp.keep.step2x"), t("imp.keep.step3"));
+      if (drivePickerReady()) steps.push(t("imp.drive.account"));
       if (drivePickerReady()) acts.push(btn(t("imp.keep.fromDrive"), () => fromDrive("keep-takeout", pickTakeoutFromDrive, fs => analyse(fs))));
       else { acts.push(btn(t("imp.pickFile"), () => { guide.close(); pickFiles("keep"); })); alt = ""; }
       alt = drivePickerReady() ? "keep" : "";

@@ -181,5 +181,6 @@
   "imp.rm.sure": "Pieskaries vēlreiz, lai noņemtu piezīmes: {n}",
   "imp.rm.done": "Noņemtas piezīmes: {n}",
   "imp.rm.none": "Importētu piezīmju nav.",
-  "imp.rm.note": "Izvēlies grupas, ko noņemt. Tās pazudīs arī no savienotā mākoņa."
+  "imp.rm.note": "Izvēlies grupas, ko noņemt. Tās pazudīs arī no savienotā mākoņa.",
+  "imp.drive.account": "Google jautās, kuru kontu izmantot: izvēlies to, kurā ir Keep piezīmes. Ja eksports ir sadalīts daļās (…-001.zip, …-002.zip), atlasi tās visas."
 }

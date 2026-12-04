@@ -181,5 +181,6 @@
   "imp.rm.sure": "Puuduta uuesti, et eemaldada märkmeid: {n}",
   "imp.rm.done": "Eemaldatud märkmeid: {n}",
   "imp.rm.none": "Imporditud märkmeid pole.",
-  "imp.rm.note": "Vali eemaldatavad rühmad. Need kaovad ka ühendatud pilvest."
+  "imp.rm.note": "Vali eemaldatavad rühmad. Need kaovad ka ühendatud pilvest.",
+  "imp.drive.account": "Google küsib, millist kontot kasutada: vali see, kus on sinu Keepi märkmed. Kui eksport on mitmes osas (…-001.zip, …-002.zip), vali need kõik."
 }

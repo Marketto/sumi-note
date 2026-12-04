@@ -181,5 +181,6 @@
   "imp.rm.sure": "Tryck igen för att ta bort {n} anteckningar",
   "imp.rm.done": "Borttagna anteckningar: {n}",
   "imp.rm.none": "Det finns inga importerade anteckningar.",
-  "imp.rm.note": "Välj grupperna som ska bort. De försvinner också från ditt anslutna moln."
+  "imp.rm.note": "Välj grupperna som ska bort. De försvinner också från ditt anslutna moln.",
+  "imp.drive.account": "Google frågar vilket konto som ska användas: välj det där dina Keep-anteckningar finns. Om exporten är uppdelad i delar (…-001.zip, …-002.zip) markerar du alla."
 }

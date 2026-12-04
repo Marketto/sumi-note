@@ -181,5 +181,6 @@
   "imp.rm.sure": "Touche à nouveau pour retirer {n} notes",
   "imp.rm.done": "Notes retirées : {n}",
   "imp.rm.none": "Aucune note importée.",
-  "imp.rm.note": "Choisis les groupes à retirer. Ils disparaissent aussi du cloud connecté."
+  "imp.rm.note": "Choisis les groupes à retirer. Ils disparaissent aussi du cloud connecté.",
+  "imp.drive.account": "Google te demande quel compte utiliser : choisis celui qui contient tes notes Keep. Si l'export est en plusieurs parties (…-001.zip, …-002.zip), sélectionne-les toutes."
 }

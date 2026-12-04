@@ -181,5 +181,6 @@
   "imp.rm.sure": "Nach eng Kéier tippen, fir {n} Notizen ewechzehuelen",
   "imp.rm.done": "Ewechgeholl Notizen: {n}",
   "imp.rm.none": "Et gëtt keng importéiert Notizen.",
-  "imp.rm.note": "Wiel d'Gruppen, déi ewech sollen. Si verschwannen och aus der verbonnener Cloud."
+  "imp.rm.note": "Wiel d'Gruppen, déi ewech sollen. Si verschwannen och aus der verbonnener Cloud.",
+  "imp.drive.account": "Google freet, wéi ee Kont benotzt soll ginn: wiel deen, wou deng Keep-Notizen sinn. Wann den Export an Deeler ass (…-001.zip, …-002.zip), wiel se all."
 }

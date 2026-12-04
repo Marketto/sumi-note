@@ -181,5 +181,6 @@
   "imp.rm.sure": "Nochmals tippen, um {n} Notizen zu entfernen",
   "imp.rm.done": "Entfernte Notizen: {n}",
   "imp.rm.none": "Es gibt keine importierten Notizen.",
-  "imp.rm.note": "Wähle die Gruppen zum Entfernen. Sie verschwinden auch aus der verbundenen Cloud."
+  "imp.rm.note": "Wähle die Gruppen zum Entfernen. Sie verschwinden auch aus der verbundenen Cloud.",
+  "imp.drive.account": "Google fragt, welches Konto verwendet werden soll: Wähle das Konto mit deinen Keep-Notizen. Ist der Export in Teile aufgeteilt (…-001.zip, …-002.zip), wähle alle aus."
 }

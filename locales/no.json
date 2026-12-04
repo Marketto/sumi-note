@@ -181,5 +181,6 @@
   "imp.rm.sure": "Trykk igjen for å fjerne {n} notater",
   "imp.rm.done": "Notater fjernet: {n}",
   "imp.rm.none": "Det finnes ingen importerte notater.",
-  "imp.rm.note": "Velg gruppene som skal fjernes. De forsvinner også fra den tilkoblede skyen."
+  "imp.rm.note": "Velg gruppene som skal fjernes. De forsvinner også fra den tilkoblede skyen.",
+  "imp.drive.account": "Google spør hvilken konto som skal brukes: velg den der Keep-notatene dine er. Hvis eksporten er delt opp (…-001.zip, …-002.zip), velger du alle delene."
 }

@@ -181,5 +181,6 @@
   "imp.rm.sure": "Ýttu aftur til að fjarlægja glósur: {n}",
   "imp.rm.done": "Glósur fjarlægðar: {n}",
   "imp.rm.none": "Engar innfluttar glósur.",
-  "imp.rm.note": "Veldu hópana sem á að fjarlægja. Þeir hverfa líka úr tengdu skýi."
+  "imp.rm.note": "Veldu hópana sem á að fjarlægja. Þeir hverfa líka úr tengdu skýi.",
+  "imp.drive.account": "Google spyr hvaða reikning eigi að nota: veldu þann sem er með Keep-glósurnar. Ef útflutningurinn er í hlutum (…-001.zip, …-002.zip) skaltu velja þá alla."
 }

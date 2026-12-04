@@ -181,5 +181,6 @@
   "imp.rm.sure": "Toca de nou per treure {n} notes",
   "imp.rm.done": "Notes tretes: {n}",
   "imp.rm.none": "No hi ha notes importades.",
-  "imp.rm.note": "Tria els grups que vols treure. També desapareixen del núvol connectat."
+  "imp.rm.note": "Tria els grups que vols treure. També desapareixen del núvol connectat.",
+  "imp.drive.account": "Google et pregunta quin compte vols fer servir: tria el que té les notes de Keep. Si l'exportació està en parts (…-001.zip, …-002.zip), selecciona-les totes."
 }

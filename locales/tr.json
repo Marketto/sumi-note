@@ -181,5 +181,6 @@
   "imp.rm.sure": "{n} notu kaldırmak için tekrar dokun",
   "imp.rm.done": "Kaldırılan notlar: {n}",
   "imp.rm.none": "İçe aktarılmış not yok.",
-  "imp.rm.note": "Kaldırılacak grupları seç. Bağlı buluttan da silinirler."
+  "imp.rm.note": "Kaldırılacak grupları seç. Bağlı buluttan da silinirler.",
+  "imp.drive.account": "Google hangi hesabın kullanılacağını sorar: Keep notlarının olduğu hesabı seç. Dışa aktarma parçalara bölündüyse (…-001.zip, …-002.zip) hepsini seç."
 }

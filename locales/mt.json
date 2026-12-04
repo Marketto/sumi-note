@@ -181,5 +181,6 @@
   "imp.rm.sure": "Agħfas għal darb'oħra biex tneħħi {n} noti",
   "imp.rm.done": "Noti mneħħija: {n}",
   "imp.rm.none": "M'hemmx noti importati.",
-  "imp.rm.note": "Agħżel il-gruppi li trid tneħħi. Jisparixxu wkoll mill-cloud konness."
+  "imp.rm.note": "Agħżel il-gruppi li trid tneħħi. Jisparixxu wkoll mill-cloud konness.",
+  "imp.drive.account": "Google jistaqsik liema kont tuża: agħżel dak li fih in-noti ta' Keep. Jekk l-esportazzjoni hija f'partijiet (…-001.zip, …-002.zip), agħżilhom kollha."
 }

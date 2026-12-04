@@ -181,5 +181,6 @@
   "imp.rm.sure": "Toca otra vez para quitar {n} notas",
   "imp.rm.done": "Notas quitadas: {n}",
   "imp.rm.none": "No hay notas importadas.",
-  "imp.rm.note": "Elige los grupos que quieres quitar. También desaparecen de tu nube conectada."
+  "imp.rm.note": "Elige los grupos que quieres quitar. También desaparecen de tu nube conectada.",
+  "imp.drive.account": "Google te pregunta qué cuenta usar: elige la que tiene las notas de Keep. Si la exportación está en varias partes (…-001.zip, …-002.zip), selecciónalas todas."
 }

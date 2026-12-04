@@ -181,5 +181,6 @@
   "imp.rm.sure": "Napauta uudelleen poistaaksesi muistiinpanoja: {n}",
   "imp.rm.done": "Poistettuja muistiinpanoja: {n}",
   "imp.rm.none": "Tuotuja muistiinpanoja ei ole.",
-  "imp.rm.note": "Valitse poistettavat ryhmät. Ne katoavat myös yhdistetystä pilvestä."
+  "imp.rm.note": "Valitse poistettavat ryhmät. Ne katoavat myös yhdistetystä pilvestä.",
+  "imp.drive.account": "Google kysyy, mitä tiliä käytetään: valitse se, jolla Keep-muistiinpanosi ovat. Jos vienti on jaettu osiin (…-001.zip, …-002.zip), valitse ne kaikki."
 }

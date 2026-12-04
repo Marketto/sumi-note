@@ -181,5 +181,6 @@
   "imp.rm.sure": "Ťukni znova na odstránenie poznámok: {n}",
   "imp.rm.done": "Odstránené poznámky: {n}",
   "imp.rm.none": "Nie sú tu žiadne importované poznámky.",
-  "imp.rm.note": "Vyber skupiny na odstránenie. Zmiznú aj z pripojeného cloudu."
+  "imp.rm.note": "Vyber skupiny na odstránenie. Zmiznú aj z pripojeného cloudu.",
+  "imp.drive.account": "Google sa spýta, ktorý účet použiť: vyber ten, kde máš poznámky z Keepu. Ak je export rozdelený na časti (…-001.zip, …-002.zip), vyber všetky."
 }

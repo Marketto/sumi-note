@@ -181,5 +181,6 @@
   "imp.rm.sure": "Atinge din nou ca să elimini {n} notițe",
   "imp.rm.done": "Notițe eliminate: {n}",
   "imp.rm.none": "Nu există notițe importate.",
-  "imp.rm.note": "Alege grupurile de eliminat. Dispar și din cloudul conectat."
+  "imp.rm.note": "Alege grupurile de eliminat. Dispar și din cloudul conectat.",
+  "imp.drive.account": "Google te întreabă ce cont să folosească: alege-l pe cel cu notițele din Keep. Dacă exportul este în mai multe părți (…-001.zip, …-002.zip), selectează-le pe toate."
 }

@@ -181,5 +181,6 @@
   "imp.rm.sure": "Tryk igen for at fjerne {n} noter",
   "imp.rm.done": "Noter fjernet: {n}",
   "imp.rm.none": "Der er ingen importerede noter.",
-  "imp.rm.note": "Vælg de grupper, der skal fjernes. De forsvinder også fra din forbundne sky."
+  "imp.rm.note": "Vælg de grupper, der skal fjernes. De forsvinder også fra din forbundne sky.",
+  "imp.drive.account": "Google spørger, hvilken konto der skal bruges: vælg den, hvor dine Keep-noter er. Hvis eksporten er delt i flere dele (…-001.zip, …-002.zip), så vælg dem alle."
 }

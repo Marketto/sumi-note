@@ -181,5 +181,6 @@
   "imp.rm.sure": "Klepni znovu pro odebrání poznámek: {n}",
   "imp.rm.done": "Odebráno poznámek: {n}",
   "imp.rm.none": "Nejsou tu žádné importované poznámky.",
-  "imp.rm.note": "Vyber skupiny k odebrání. Zmizí i z připojeného cloudu."
+  "imp.rm.note": "Vyber skupiny k odebrání. Zmizí i z připojeného cloudu.",
+  "imp.drive.account": "Google se zeptá, který účet použít: vyber ten, kde máš poznámky z Keepu. Pokud je export rozdělený na části (…-001.zip, …-002.zip), vyber je všechny."
 }

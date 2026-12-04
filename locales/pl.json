@@ -181,5 +181,6 @@
   "imp.rm.sure": "Dotknij ponownie, aby usunąć notatki: {n}",
   "imp.rm.done": "Usunięte notatki: {n}",
   "imp.rm.none": "Brak zaimportowanych notatek.",
-  "imp.rm.note": "Wybierz grupy do usunięcia. Znikną też z połączonej chmury."
+  "imp.rm.note": "Wybierz grupy do usunięcia. Znikną też z połączonej chmury.",
+  "imp.drive.account": "Google zapyta, którego konta użyć: wybierz to, na którym są notatki z Keep. Jeśli eksport jest podzielony na części (…-001.zip, …-002.zip), zaznacz wszystkie."
 }

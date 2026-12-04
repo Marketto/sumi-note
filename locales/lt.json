@@ -181,5 +181,6 @@
   "imp.rm.sure": "Paliesk dar kartą, kad pašalintum užrašų: {n}",
   "imp.rm.done": "Pašalinta užrašų: {n}",
   "imp.rm.none": "Importuotų užrašų nėra.",
-  "imp.rm.note": "Pasirink grupes, kurias pašalinti. Jos dings ir iš prijungto debesies."
+  "imp.rm.note": "Pasirink grupes, kurias pašalinti. Jos dings ir iš prijungto debesies.",
+  "imp.drive.account": "Google paklaus, kurią paskyrą naudoti: pasirink tą, kurioje yra Keep užrašai. Jei eksportas padalytas į dalis (…-001.zip, …-002.zip), pažymėk jas visas."
 }

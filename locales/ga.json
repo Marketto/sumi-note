@@ -181,5 +181,6 @@
   "imp.rm.sure": "Tapáil arís chun nótaí a bhaint: {n}",
   "imp.rm.done": "Nótaí bainte: {n}",
   "imp.rm.none": "Níl aon nótaí iompórtáilte ann.",
-  "imp.rm.note": "Roghnaigh na grúpaí le baint. Imeoidh siad ón scamall ceangailte freisin."
+  "imp.rm.note": "Roghnaigh na grúpaí le baint. Imeoidh siad ón scamall ceangailte freisin.",
+  "imp.drive.account": "Fiafraíonn Google cén cuntas le húsáid: roghnaigh an ceann ina bhfuil do nótaí Keep. Má tá an t-easpórtáil i bpáirteanna (…-001.zip, …-002.zip), roghnaigh iad go léir."
 }

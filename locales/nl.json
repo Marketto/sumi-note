@@ -181,5 +181,6 @@
   "imp.rm.sure": "Tik nog eens om {n} notities te verwijderen",
   "imp.rm.done": "Verwijderde notities: {n}",
   "imp.rm.none": "Er zijn geen geïmporteerde notities.",
-  "imp.rm.note": "Kies de groepen die weg moeten. Ze verdwijnen ook uit je gekoppelde cloud."
+  "imp.rm.note": "Kies de groepen die weg moeten. Ze verdwijnen ook uit je gekoppelde cloud.",
+  "imp.drive.account": "Google vraagt welk account je wilt gebruiken: kies het account met je Keep-notities. Is de export in delen gesplitst (…-001.zip, …-002.zip), selecteer ze dan allemaal."
 }

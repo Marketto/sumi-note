@@ -181,5 +181,6 @@
   "imp.rm.sure": "Ukitu berriro {n} ohar kentzeko",
   "imp.rm.done": "Kendutako oharrak: {n}",
   "imp.rm.none": "Ez dago inportatutako oharrik.",
-  "imp.rm.note": "Aukeratu kendu nahi dituzun taldeak. Konektatutako hodeitik ere desagertuko dira."
+  "imp.rm.note": "Aukeratu kendu nahi dituzun taldeak. Konektatutako hodeitik ere desagertuko dira.",
+  "imp.drive.account": "Googlek zein kontu erabili galdetuko dizu: aukeratu Keep-eko oharrak dituena. Esportazioa zatitan badago (…-001.zip, …-002.zip), hautatu guztiak."
 }
