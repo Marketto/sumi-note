@@ -11,7 +11,7 @@
 - Se qualcosa non torna, nella guida c'è «Copia i dettagli tecnici»: nomi e tipi dei campi delle risposte, **senza** il testo delle note.
 
 ## Da fare una volta (ponte)
-1. **Cloudflare**: account gratuito; *My Profile › API Tokens › Create Token* con il modello **Edit Cloudflare Workers**; annota l'*Account ID* (barra laterale di *Workers & Pages*).
-2. **Segreti del repo** (*Settings › Secrets and variables › Actions › Secrets*): `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`.
-3. **Pubblica**: *Actions › Ponte Evernote › Run workflow* (parte anche da solo a ogni modifica di `worker/`). Indirizzo: `https://sumi-note-evernote.<sottodominio>.workers.dev`.
-4. **Variabile del repo** `EVERNOTE_PROXY_URL` con quell'indirizzo: `pages.yml` lo scrive in `js/config.js`; senza, l'app propone solo il file `.enex`.
+1. **Token Cloudflare** già configurato: [crea il token](https://dash.cloudflare.com/profile/api-tokens?permissionGroupKeys=%5B%7B%22key%22%3A%22workers_scripts%22%2C%22type%22%3A%22edit%22%7D%2C%7B%22key%22%3A%22account_settings%22%2C%22type%22%3A%22read%22%7D%5D&accountId=%2A&zoneId=all&name=sumi-note) (Workers Scripts Edit + Account Settings Read) → *Continua al riepilogo* → *Crea token*.
+2. **Un solo secret del repo**: `CLOUDFLARE_API_TOKEN` (*Settings › Secrets and variables › Actions*). L'account lo trova `tools/cf-worker.mjs` (`CLOUDFLARE_ACCOUNT_ID` serve solo con più account).
+3. **Pubblica**: *Actions › Ponte Evernote › Run workflow* (parte anche da solo a ogni modifica di `worker/`). Alla fine ripubblica il sito.
+4. **Indirizzo del ponte**: `pages.yml` lo chiede a Cloudflare col token e lo scrive in `js/config.js` (la variabile `EVERNOTE_PROXY_URL`, se c'è, vince); senza ponte l'app propone solo il file `.enex`.

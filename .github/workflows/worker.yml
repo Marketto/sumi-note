@@ -1,13 +1,15 @@
 # Pubblica il ponte per Evernote (worker/) su Cloudflare Workers. Guida: docs/EVERNOTE.md
-# Segreti del repo: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID (nessun segreto di Evernote: l'accesso ufficiale non ne usa).
+# Serve solo il secret CLOUDFLARE_API_TOKEN (account e indirizzo li trova tools/cf-worker.mjs).
+# Dopo la pubblicazione ripubblica il sito, che inserisce da solo l'indirizzo del ponte.
 name: Ponte Evernote
 on:
   push:
     branches: [main]
-    paths: ["worker/**", ".github/workflows/worker.yml"]
+    paths: ["worker/**", ".github/workflows/worker.yml", "tools/cf-worker.mjs"]
   workflow_dispatch:
 permissions:
   contents: read
+  actions: write
 concurrency:
   group: worker
   cancel-in-progress: true
@@ -16,26 +18,34 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Controlla i segreti
+      - name: Controlla il token
         id: ok
         env:
           CF: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          missing=""
-          [ -n "$CF" ] || missing="$missing CLOUDFLARE_API_TOKEN"
-          [ -n "$ID" ] || missing="$missing CLOUDFLARE_ACCOUNT_ID"
-          if [ -n "$missing" ]; then echo "::notice::Ponte Evernote non pubblicato: mancano i segreti$missing (docs/EVERNOTE.md)"; echo "go=no" >> "$GITHUB_OUTPUT"; else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
+          if [ -z "$CF" ]; then echo "::notice::Ponte Evernote non pubblicato: manca il secret CLOUDFLARE_API_TOKEN (docs/EVERNOTE.md)"; echo "go=no" >> "$GITHUB_OUTPUT"; else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/setup-node@v4
         if: steps.ok.outputs.go == 'yes'
         with: { node-version: 22 }
       - name: Test
         if: steps.ok.outputs.go == 'yes'
         run: node --test tests/worker.test.mjs
+      - name: Trova l'account
+        id: cf
+        if: steps.ok.outputs.go == 'yes'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node tools/cf-worker.mjs
       - name: Pubblica su Cloudflare
         if: steps.ok.outputs.go == 'yes'
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          accountId: ${{ steps.cf.outputs.account }}
           workingDirectory: worker
+      - name: Ripubblica il sito con l'indirizzo del ponte
+        if: steps.ok.outputs.go == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main
