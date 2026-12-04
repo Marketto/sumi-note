@@ -2,6 +2,10 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.3.5
+- Sincronizzazione: le note salvate prima della 0.3.1 non risultano più «cambiate su due dispositivi» quando sono identiche (un campo nuovo veniva scritto in due modi diversi). I doppioni in sospeso si risolvono da soli alla prossima sincronizzazione.
+- Nella finestra delle differenze il testo si vede come nella nota (foto comprese), non come codice.
+
 ## 0.3.4
 - Cestino: le note eliminate (anche con «Togli note importate») vanno nel cestino del menu ☰ e restano lì finché non lo svuoti. Da lì puoi ripristinarle o eliminarle per sempre.
 

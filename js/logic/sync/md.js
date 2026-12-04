@@ -11,7 +11,8 @@ export const remoteId = name => idFromName(name) || `f${hash(String(name)).toStr
 
 /** Testo del file: intestazione + corpo, con i link agli allegati che puntano ai file accanto. */
 export function noteToMd(n) {
-  const meta = { ...n, created: new Date(n.created).toISOString(), updated: new Date(n.updated).toISOString(), attachments: (n.attachments || []).map(a => ({ name: a.name, mime: a.mime, file: attFile(n.id, a.name) })) };
+  // Campi nuovi con il loro valore di partenza: una nota salvata prima che esistessero dà lo stesso file (e la stessa impronta).
+  const meta = { ...n, bg: n.bg || "", format: n.format === "html" ? "html" : "", trashed: n.trashed > 0 ? n.trashed : 0, created: new Date(n.created).toISOString(), updated: new Date(n.updated).toISOString(), attachments: (n.attachments || []).map(a => ({ name: a.name, mime: a.mime, file: attFile(n.id, a.name) })) };
   const head = FIELDS.map(k => `${k}: ${JSON.stringify(meta[k] ?? "")}`).join("\n");
   const body = n.body.replace(/\]\(att:([^)]+)\)/g, (_, name) => `](${encodeURI(attFile(n.id, decodeURI(name)))})`)
     .replace(/src="att:([^"]+)"/g, (_, name) => `src="${encodeURI(attFile(n.id, decodeURI(name)))}"`); // note in HTML

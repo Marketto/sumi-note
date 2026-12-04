@@ -42,3 +42,10 @@ test("piano a tre vie", () => {
 test("prima sincronizzazione con la stessa nota da tutte e due le parti: conflitto (lo risolve chi esegue se uguale)", () => {
   assert.deepEqual(planSync([{ id: "a", hash: 1 }], [{ id: "a", rev: "r" }], {}).conflicts, ["a"]);
 });
+
+import { noteToMd as toMd2, mdToNote as fromMd2, noteHash as hash2 } from "../js/logic/sync/md.js";
+test("nota salvata prima dei campi nuovi (bg, format, trashed): stessa impronta dopo il giro nel cloud", () => {
+  const old = { id: "a1", title: "T", body: "x", notebook: "", tags: [], pinned: false, archived: false, color: "", created: 0, updated: 0, source: "keep", attachments: [] };
+  assert.equal(hash2(fromMd2(toMd2(old), "T.md", 0)), hash2(old));
+  assert.equal(hash2({ ...old, trashed: 0, bg: "", format: "" }), hash2(old));
+});

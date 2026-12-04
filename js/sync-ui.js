@@ -5,6 +5,8 @@ import { toast } from "./ui.js";
 import { createSync, finishOAuth } from "./sync/engine.js";
 import { dropbox } from "./sync/dropbox.js";
 import { gdrive } from "./sync/gdrive.js";
+import { markdownToHtml } from "./logic/md-render.js";
+import { sanitizeHtml } from "./sanitize.js";
 
 const $ = s => document.querySelector(s);
 const PROVIDERS = [dropbox, gdrive];
@@ -68,6 +70,7 @@ export async function setupSync({ db, onChange, say }) {
   const queue = [];
   let showing = false;
   function askConflict(c) { return new Promise(res => { queue.push({ ...c, res }); if (!showing) nextConflict(); }); }
+  const urls = [];
   function nextConflict() {
     const c = queue.shift();
     if (!c) { showing = false; return; }
@@ -75,14 +78,16 @@ export async function setupSync({ db, onChange, say }) {
     const dlg = $("#conflict"), side = (sel, n, label) => {
       $(`${sel} b`).textContent = label;
       $(`${sel} .cmp-t`).textContent = n.title || t("note.untitled");
-      $(`${sel} .cmp-b`).textContent = n.body.slice(0, 1200);
+      // Testo come si vede nella nota (non il codice): foto con i byte già qui, le altre col solo nome.
+      const img = name => { const a = n.attachments?.find(x => x.name === name && x.bytes); if (!a) return ""; const u = URL.createObjectURL(new Blob([a.bytes], { type: a.mime })); urls.push(u); return u; };
+      $(`${sel} .cmp-b`).innerHTML = n.format === "html" ? sanitizeHtml(n.body.slice(0, 4000), { img }) : markdownToHtml(n.body.slice(0, 4000), { img });
     };
     $("#conflictT").textContent = t("sync.conflictT", { title: c.local.title || t("note.untitled") });
     side("#cmpL", c.local, t("sync.here", { time: time(c.local.updated) }));
     side("#cmpR", c.remote, `${c.provider.name} · ${time(c.remote.updated)}`);
     $("#keepRemote").textContent = t("sync.keepRemote", { cloud: c.provider.name });
     dlg.returnValue = "";
-    dlg.onclose = () => { c.res(["local", "remote", "both"].includes(dlg.returnValue) ? dlg.returnValue : null); nextConflict(); };
+    dlg.onclose = () => { urls.splice(0).forEach(u => URL.revokeObjectURL(u)); c.res(["local", "remote", "both"].includes(dlg.returnValue) ? dlg.returnValue : null); nextConflict(); };
     dlg.showModal();
   }
 

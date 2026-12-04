@@ -80,3 +80,21 @@ test("stessa nota uguale da tutte e due le parti alla prima sincronizzazione: ne
   await s.run();
   assert.equal(asked, 0);
 });
+
+test("nota vecchia (senza trashed/format/bg) identica sui due dispositivi: nessuna domanda di conflitto", async () => {
+  const cloud = fakeCloud();
+  let asked = 0;
+  const mk = () => {
+    const db = new Map(), ls = store();
+    const api = { all: async () => [...db.values()], put: async ns => ns.forEach(x => db.set(x.id, structuredClone(x))), del: async ids => ids.forEach(id => db.delete(id)) };
+    let sync;
+    return { db, async run() { globalThis.localStorage = ls; sync ??= createSync({ providers: [cloud.p], db: api, onStatus() {}, onChange() {}, onConflict: async () => { asked++; return null; } }); await sync.run(); } };
+  };
+  const A = mk(), B = mk();
+  const old = { id: "o1", title: "Vecchia", body: "uguale", notebook: "", tags: [], pinned: false, archived: false, color: "", created: 1, updated: 1, source: "keep", attachments: [] };
+  A.db.set("o1", structuredClone(old)); await A.run();
+  B.db.set("o1", structuredClone(old)); await B.run();      // B la ha già (stessa nota, salvata «alla vecchia»)
+  A.db.set("o1", { ...A.db.get("o1"), updated: 1 }); await A.run();
+  await B.run();
+  assert.equal(asked, 0);
+});
