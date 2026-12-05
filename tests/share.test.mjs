@@ -24,5 +24,5 @@ test("pacchetto della nota per il link: andata e ritorno, solo immagini", () => 
   assert.equal(back.body, n.body); assert.equal(back.color, "sky");
   assert.deepEqual(back.attachments.map(a => [a.name, [...a.bytes]]), [["f.png", [1, 2]]]);
   assert.throws(() => readBundle('{"x":1}', unb64));
-  assert.ok(isEmail("a@b.it")); assert.ok(!isEmail("a@b"));
+  assert.ok(isEmail("anna@example.com")); assert.ok(!isEmail("anna@example"));
 });
