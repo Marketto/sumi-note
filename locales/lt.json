@@ -287,5 +287,6 @@
   "share.badgeFrom": "nuo {owner}",
   "share.badgeWith": "su {n}",
   "share.addShared": "Pridėti iš Google Drive",
-  "nav.shared": "Su manimi pasidalyta"
+  "nav.shared": "Su manimi pasidalyta",
+  "share.dbxScope": "Norint gauti Dropbox nuorodą, reikia dar vieno leidimo: atjunk ir vėl prijunk Dropbox skiltyje Nustatymai › Sinchronizavimas, tada bandyk dar kartą."
 }

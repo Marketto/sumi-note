@@ -20,8 +20,18 @@ export function shareText(n) {
 
 /** Link d'invito (P2): apre Sumi e il selettore di Google sui file della nota (testo + allegati). */
 export const inviteLink = ids => `${APP}?condivisa=${ids.map(encodeURIComponent).join(",")}`;
-/** Link in sola lettura (P3): il file pubblico con la nota impacchettata. */
-export const viewLink = fileId => `${APP}?nota=${encodeURIComponent(fileId)}`;
+// Link in sola lettura (P3): il file pubblico con la nota impacchettata.
+// note.link: id del file su Google Drive, oppure «d:» + link condiviso di Dropbox (letto tramite il ponte su Cloudflare).
+const b64url = s => btoa(unescape(encodeURIComponent(s))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const unb64url = s => decodeURIComponent(escape(atob(s.replace(/-/g, "+").replace(/_/g, "/"))));
+export const viewLink = link => `${APP}?nota=${String(link).startsWith("d:") ? "d." + b64url(link.slice(2)) : encodeURIComponent(link)}`;
+/** Valore di ?nota= → { provider: "gdrive", id } | { provider: "dropbox", url } | null. */
+export function viewTarget(v) {
+  if (/^[\w-]{10,200}$/.test(v) && !v.startsWith("d.")) return { provider: "gdrive", id: v };
+  const m = /^d\.([\w-]{20,2000})$/.exec(v);
+  if (!m) return null;
+  try { const url = unb64url(m[1]); return /^https:\/\/www\.dropbox\.com\/scl\/fi\//.test(url) ? { provider: "dropbox", url } : null; } catch { return null; }
+}
 
 /** Parametri d'avvio: { invite: [id…] } oppure { view: id } oppure null. */
 export function shareParams(search) {
@@ -29,8 +39,8 @@ export function shareParams(search) {
   const safe = s => /^[\w-]{10,200}$/.test(s);
   const inv = (p.get("condivisa") || "").split(",").filter(safe);
   if (inv.length) return { invite: inv.slice(0, 50) };
-  const v = p.get("nota") || "";
-  return safe(v) ? { view: v } : null;
+  const v = viewTarget(p.get("nota") || "");
+  return v ? { view: v } : null;
 }
 
 /** Nome dell'allegato dal nome del suo file nel cloud («id~nome»). */

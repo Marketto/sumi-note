@@ -287,5 +287,6 @@
   "share.badgeFrom": "{owner}(r)en eskutik",
   "share.badgeWith": "{n}(r)ekin",
   "share.addShared": "Gehitu Google Drive-tik",
-  "nav.shared": "Nirekin partekatuak"
+  "nav.shared": "Nirekin partekatuak",
+  "share.dbxScope": "Dropbox estekak baimen gehiago behar du: deskonektatu Dropbox eta konektatu berriro Ezarpenak › Sinkronizazioa atalean, eta saiatu berriro."
 }

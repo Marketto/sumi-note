@@ -287,5 +287,6 @@
   "share.badgeFrom": "ó {owner}",
   "share.badgeWith": "le {n}",
   "share.addShared": "Cuir leis ó Google Drive",
-  "nav.shared": "Comhroinnte liom"
+  "nav.shared": "Comhroinnte liom",
+  "share.dbxScope": "Teastaíonn cead amháin eile le nasc Dropbox: dícheangail Dropbox agus ceangail arís é in Socruithe › Sioncronú, ansin bain triail eile as."
 }

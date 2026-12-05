@@ -287,5 +287,6 @@
   "share.badgeFrom": "jagaja {owner}",
   "share.badgeWith": "{n} inimesega",
   "share.addShared": "Lisa Google Drive'ist",
-  "nav.shared": "Minuga jagatud"
+  "nav.shared": "Minuga jagatud",
+  "share.dbxScope": "Dropboxi link vajab ühte lisaluba: katkesta Dropboxi ühendus ja ühenda uuesti jaotises Seaded › Sünkroonimine, seejärel proovi uuesti."
 }

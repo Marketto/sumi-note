@@ -287,5 +287,6 @@
   "share.badgeFrom": "no {owner}",
   "share.badgeWith": "ar {n}",
   "share.addShared": "Pievienot no Google Drive",
-  "nav.shared": "Kopīgots ar mani"
+  "nav.shared": "Kopīgots ar mani",
+  "share.dbxScope": "Dropbox saitei vajag vēl vienu atļauju: atvieno un atkal pievieno Dropbox sadaļā Iestatījumi › Sinhronizācija, tad mēģini vēlreiz."
 }

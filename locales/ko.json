@@ -287,5 +287,6 @@
   "share.badgeFrom": "{owner}님이 공유",
   "share.badgeWith": "{n}명과 공유",
   "share.addShared": "Google Drive에서 추가",
-  "nav.shared": "나와 공유된 메모"
+  "nav.shared": "나와 공유된 메모",
+  "share.dbxScope": "Dropbox 링크에는 권한이 하나 더 필요해요. 설정 › 동기화에서 Dropbox 연결을 해제한 뒤 다시 연결하고 다시 시도하세요."
 }

@@ -21,6 +21,11 @@ node ../app-forge/tools/icona-cloud.mjs --scatola "#a9cdf5" --sfondo "#2f3b86" -
 4. *Settings* → *Branding*: icone `branding/cloud-icon-64.png` e `cloud-icon-256.png`. ✅
 5. Copia l'*App key* nella variabile `DROPBOX_APP_KEY`. ✅ In *Development* fino a 500 utenti; oltre: *Apply for production*.
 
+### Link in sola lettura con Dropbox (condivisione P3, 2026-12-05, da fare)
+1. https://www.dropbox.com/developers/apps → app «Sumi Note» → *Permissions* → spunta **sharing.write** e **sharing.read** → *Submit*.
+2. In Sumi: *Impostazioni › Sincronizza* → scollega e ricollega Dropbox (il nuovo permesso vale solo per i collegamenti nuovi).
+3. Chi apre il link legge il file tramite il ponte su Cloudflare (`worker/`, rotta `/dropbox`): Dropbox non permette alle pagine web di leggere i link condivisi.
+
 ## Google Drive → variabile `GOOGLE_CLIENT_ID` ✅
 1. https://console.cloud.google.com → progetto «Sumi Note» → abilita **Google Drive API**. ✅
 2. *Google Auth Platform* → *Inizia*: nome «Sumi Note», pubblico **Esterno**. ✅

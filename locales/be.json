@@ -287,5 +287,6 @@
   "share.badgeFrom": "ад {owner}",
   "share.badgeWith": "з {n}",
   "share.addShared": "Дадаць з Google Drive",
-  "nav.shared": "Падзеленыя са мной"
+  "nav.shared": "Падзеленыя са мной",
+  "share.dbxScope": "Для спасылкі Dropbox патрэбны яшчэ адзін дазвол: адключы Dropbox і падключы яго нанова ў Налады › Сінхранізацыя, потым паспрабуй яшчэ раз."
 }

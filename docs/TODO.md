@@ -17,7 +17,7 @@
 - [x] Taccuini, etichette, fissate, archivio e ricerca (P2 + P8, 0.3.2).
 - [x] Cestino (P2, 0.3.4).
 - [x] Condivisione: copia, collaboratori Google Drive, link in sola lettura (0.4.0).
-- [ ] Link in sola lettura con Dropbox: non ufficiale dal browser, decidere (ponte Cloudflare o niente).
+- [x] Link in sola lettura con Dropbox tramite il ponte (0.4.1).
 - [x] Colore e foto di sfondo delle note (P1-A + P3, 0.3.1).
 - [ ] Export in .md/.zip (R-DATI-05). Importazioni grandi in un Worker (R17).
 - [ ] OneDrive: registrazione rimandata (serve un account Azure gratuito, vedi docs/CLOUD.md). Nell'app resta spento finché manca `ONEDRIVE_CLIENT_ID`.

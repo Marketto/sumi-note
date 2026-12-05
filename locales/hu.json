@@ -287,5 +287,6 @@
   "share.badgeFrom": "tőle: {owner}",
   "share.badgeWith": "{n} személlyel",
   "share.addShared": "Hozzáadás a Google Drive-ról",
-  "nav.shared": "Velem megosztottak"
+  "nav.shared": "Velem megosztottak",
+  "share.dbxScope": "A Dropbox-hivatkozáshoz még egy engedély kell: bontsd a Dropbox kapcsolatát, majd kapcsold újra a Beállítások › Szinkronizálás részben, aztán próbáld újra."
 }

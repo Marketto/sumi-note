@@ -73,3 +73,32 @@ export const dropbox = {
   /** Riferimento di un file accanto (allegato) dal nome. */
   findRef: async name => "/" + name,
 };
+
+// ---- Link in sola lettura (condivisione P3, 2026-12-05) ----
+// Servono i permessi sharing.write e sharing.read dell'app Dropbox: chi si è collegato prima deve ricollegarsi.
+// Errore «dropbox-scope» se mancano (senza scollegare Dropbox).
+async function shareRpc(path, o) {
+  const r = await fetch(`${API}/${path}`, { method: "POST", headers: { Authorization: `Bearer ${await token()}`, "Content-Type": "application/json" }, body: JSON.stringify(o) });
+  const j = await r.json().catch(() => ({}));
+  if (r.ok) return j;
+  if (JSON.stringify(j).includes("missing_scope")) throw new Error("dropbox-scope");
+  if (r.status === 409) return { error: j.error || {} };
+  if (r.status === 401) throw new Error("not-connected");
+  throw new Error("network");
+}
+export const dbxShare = {
+  /** Link pubblico in sola lettura per un file della cartella dell'app (lo stesso se c'era già). */
+  async link(name) {
+    const path = "/" + name;
+    const j = await shareRpc("sharing/create_shared_link_with_settings", { path, settings: { audience: { ".tag": "public" }, access: { ".tag": "viewer" }, allow_download: true } });
+    if (j.url) return j.url;
+    const old = j.error?.shared_link_already_exists?.metadata?.url;
+    if (old) return old;
+    const l = await shareRpc("sharing/list_shared_links", { path, direct_only: true });
+    if (l.links?.[0]?.url) return l.links[0].url;
+    throw new Error("network");
+  },
+  async unlink(url) { const j = await shareRpc("sharing/revoke_shared_link", { url }); return !j.error || j.error[".tag"] === "shared_link_not_found"; },
+  write: (name, bytes) => dropbox.writeBytes(name, bytes),
+  remove: name => dropbox.remove("/" + name),
+};

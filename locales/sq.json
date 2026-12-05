@@ -287,5 +287,6 @@
   "share.badgeFrom": "nga {owner}",
   "share.badgeWith": "me {n}",
   "share.addShared": "Shto nga Google Drive",
-  "nav.shared": "Të ndara me mua"
+  "nav.shared": "Të ndara me mua",
+  "share.dbxScope": "Për lidhjen me Dropbox duhet edhe një leje: shkëput dhe lidh sërish Dropbox te Cilësimet › Sinkronizimi, pastaj provo përsëri."
 }

@@ -287,5 +287,6 @@
   "share.badgeFrom": "de {owner}",
   "share.badgeWith": "com {n}",
   "share.addShared": "Adicionar do Google Drive",
-  "nav.shared": "Partilhadas comigo"
+  "nav.shared": "Partilhadas comigo",
+  "share.dbxScope": "Uma ligação do Dropbox precisa de mais uma permissão: desliga e volta a ligar o Dropbox em Definições › Sincronização e tenta outra vez."
 }

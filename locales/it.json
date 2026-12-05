@@ -287,5 +287,6 @@
   "share.badgeFrom": "da {owner}",
   "share.badgeWith": "con {n}",
   "share.addShared": "Aggiungi da Google Drive",
-  "nav.shared": "Condivise con me"
+  "nav.shared": "Condivise con me",
+  "share.dbxScope": "Per il link con Dropbox serve un permesso in più: scollega e ricollega Dropbox in Impostazioni › Sincronizza, poi riprova."
 }

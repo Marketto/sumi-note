@@ -287,5 +287,6 @@
   "share.badgeFrom": "van {owner}",
   "share.badgeWith": "met {n}",
   "share.addShared": "Toevoegen vanuit Google Drive",
-  "nav.shared": "Met mij gedeeld"
+  "nav.shared": "Met mij gedeeld",
+  "share.dbxScope": "Voor een Dropbox-link is één extra toestemming nodig: ontkoppel Dropbox en koppel het opnieuw in Instellingen › Synchronisatie, en probeer het dan nog eens."
 }

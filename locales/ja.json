@@ -287,5 +287,6 @@
   "share.badgeFrom": "{owner}さんから",
   "share.badgeWith": "{n}人と共有",
   "share.addShared": "Google Driveから追加",
-  "nav.shared": "共有されたノート"
+  "nav.shared": "共有されたノート",
+  "share.dbxScope": "Dropboxのリンクには、もうひとつ許可が必要だよ。設定 › 同期でDropboxの連携を解除してからもう一度連携して、やり直してね。"
 }

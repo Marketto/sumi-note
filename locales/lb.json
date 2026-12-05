@@ -287,5 +287,6 @@
   "share.badgeFrom": "vum {owner}",
   "share.badgeWith": "mat {n}",
   "share.addShared": "Vu Google Drive derbäisetzen",
-  "nav.shared": "Mat mir gedeelt"
+  "nav.shared": "Mat mir gedeelt",
+  "share.dbxScope": "Een Dropbox-Link brauch eng zousätzlech Erlaabnis: trenn Dropbox of a verbann et nees an Astellungen › Sync, dann probéier nach eng Kéier."
 }

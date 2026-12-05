@@ -287,5 +287,6 @@
   "share.badgeFrom": "minn {owner}",
   "share.badgeWith": "ma’ {n}",
   "share.addShared": "Żid minn Google Drive",
-  "nav.shared": "Maqsuma miegħi"
+  "nav.shared": "Maqsuma miegħi",
+  "share.dbxScope": "Link ta’ Dropbox jeħtieġ permess wieħed iżjed: skonnetja u erġa’ qabbad Dropbox f’Settings › Sinkronizzazzjoni, imbagħad erġa’ pprova."
 }

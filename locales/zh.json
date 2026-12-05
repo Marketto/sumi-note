@@ -287,5 +287,6 @@
   "share.badgeFrom": "来自 {owner}",
   "share.badgeWith": "共 {n} 人",
   "share.addShared": "从 Google Drive 添加",
-  "nav.shared": "与我共享"
+  "nav.shared": "与我共享",
+  "share.dbxScope": "使用 Dropbox 链接还需要一项权限：请在“设置 › 同步”中断开并重新连接 Dropbox，然后再试一次。"
 }

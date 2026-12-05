@@ -12,7 +12,10 @@ test("link d'invito e di lettura, parametri", () => {
   const ids = ["1AbCdEfGhIjKlMnOp", "2ZyXwVuTsRqPoNm"];
   const u = new URL(inviteLink(ids));
   assert.deepEqual(shareParams(u.search), { invite: ids });
-  assert.deepEqual(shareParams(new URL(viewLink("1AbCdEfGhIjKlMnOp")).search), { view: "1AbCdEfGhIjKlMnOp" });
+  assert.deepEqual(shareParams(new URL(viewLink("1AbCdEfGhIjKlMnOp")).search), { view: { provider: "gdrive", id: "1AbCdEfGhIjKlMnOp" } });
+  const dbx = "https://www.dropbox.com/scl/fi/abc123/condivisa-n1.json?rlkey=k9z&dl=0";
+  assert.deepEqual(shareParams(new URL(viewLink("d:" + dbx)).search), { view: { provider: "dropbox", url: dbx } });
+  assert.equal(shareParams("?nota=d." + Buffer.from("https://evil.example/x").toString("base64url")), null);
   assert.equal(shareParams("?nota=<script>"), null);
   assert.equal(attName("n1~foto 1.jpg"), "foto 1.jpg");
 });

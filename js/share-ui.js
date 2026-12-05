@@ -4,6 +4,7 @@ import { t, lang } from "./i18n.js";
 import { toast } from "./ui.js";
 import { CONFIG } from "./config.js";
 import { share } from "./sync/gdrive.js";
+import { dbxShare } from "./sync/dropbox.js";
 import { saved } from "./sync/pkce.js";
 import { attFile } from "./logic/sync/md.js";
 import { shareText, inviteLink, viewLink, shareParams, makeBundle, readBundle, bundleName, isEmail } from "./logic/share.js";
@@ -37,7 +38,7 @@ export function setupShare({ notes, save, sync, db, reload, setView, track = () 
     for (const a of n.attachments || []) { const r = await share.findRef(attFile(n.id, a.name)); if (r) atts.push(r); }
     return { ref, atts };
   }
-  const fail = e => toast(t({ "no-google": "share.noGoogle", "not-synced": "share.notSynced", expired: "share.expired" }[e?.message] || "share.fail"));
+  const fail = e => toast(t({ "no-google": "share.noGoogle", "not-synced": "share.notSynced", expired: "share.expired", "dropbox-scope": "share.dbxScope" }[e?.message] || "share.fail"));
 
   // ---- P1: Invia una copia ----
   async function sendCopy(n) {
@@ -103,34 +104,38 @@ export function setupShare({ notes, save, sync, db, reload, setView, track = () 
   $("#shareLeave").onclick = async () => { const n = find(cur); dlg.close(); await db.del([n.id]); await reload(); toast(t("share.left")); };
 
   // ---- P3: link in sola lettura ----
-  const linkReady = () => !!CONFIG.googleApiKey;
+  // Google Drive se collegato (file pubblico letto con la chiave API), altrimenti Dropbox (link condiviso letto tramite il ponte).
+  const linkWith = () => (sync.gdriveOn() && CONFIG.googleApiKey ? "gdrive" : sync.dropboxOn?.() && CONFIG.evernoteProxy ? "dropbox" : null);
+  const isDbx = link => String(link).startsWith("d:");
   function paintLink() {
     const n = find(cur), on = !!n.link;
     $("#shareLinkUrl").hidden = !on; $("#shareLinkUrl").textContent = on ? viewLink(n.link) : "";
     $("#shareLinkMake").hidden = on; $("#shareLinkCopy").hidden = !on; $("#shareLinkDel").hidden = !on;
   }
-  /** Scrive (o riscrive) il pacchetto pubblico della nota; restituisce il suo id. */
-  async function writeBundle(n) {
+  /** Scrive (o riscrive) il pacchetto pubblico della nota; restituisce il valore di note.link. */
+  async function writeBundle(n, via = n.link ? (isDbx(n.link) ? "dropbox" : "gdrive") : linkWith()) {
     const bytes = new TextEncoder().encode(makeBundle(n, b64));
+    if (via === "dropbox") { await dbxShare.write(bundleName(n.id), bytes); return n.link || "d:" + await dbxShare.link(bundleName(n.id)); }
     const ref = n.link || await share.findRef(bundleName(n.id));
     return (await share.write(bundleName(n.id), bytes, ref || undefined)).ref;
   }
   $("#shareLinkMake").onclick = async () => {
     try {
-      await google();
-      const n = find(cur), ref = await writeBundle(n);
-      await share.setPublic(ref, true);
-      await save({ ...find(cur), link: ref, updated: Date.now() });
+      const via = linkWith();
+      if (via === "gdrive") await google();
+      const link = await writeBundle(find(cur), via);
+      if (via === "gdrive") await share.setPublic(link, true);
+      await save({ ...find(cur), link, updated: Date.now() });
       paintLink(); track("share-link");
-      try { await navigator.clipboard.writeText(viewLink(ref)); toast(t("share.linkCopied")); } catch {}
+      try { await navigator.clipboard.writeText(viewLink(link)); toast(t("share.linkCopied")); } catch {}
     } catch (e) { fail(e); }
   };
   $("#shareLinkCopy").onclick = async () => { try { await navigator.clipboard.writeText(viewLink(find(cur).link)); toast(t("share.linkCopied")); } catch { toast(t("share.fail")); } };
   $("#shareLinkDel").onclick = async () => {
     try {
-      await google();
       const n = find(cur);
-      await share.setPublic(n.link, false);
+      if (isDbx(n.link)) { await dbxShare.unlink(n.link.slice(2)); await dbxShare.remove(bundleName(n.id)); }
+      else { await google(); await share.setPublic(n.link, false); }
       await save({ ...n, link: "", updated: Date.now() });
       paintLink();
     } catch (e) { fail(e); }
@@ -144,16 +149,17 @@ export function setupShare({ notes, save, sync, db, reload, setView, track = () 
     cur = id;
     const n = find(id); if (!n) return;
     $("#shareT").textContent = t("share.titleOf", { title: n.title || t("note.untitled") });
-    const g = sync.gdriveOn();
-    $("#sharePeopleBox").hidden = !g; $("#shareLinkBox").hidden = !g || !linkReady() || !!n.shared;
+    const g = sync.gdriveOn(), l = !n.shared && (!!n.link || !!linkWith());
+    $("#sharePeopleBox").hidden = !g; $("#shareLinkBox").hidden = !l;
     $("#shareNoGoogle").hidden = g;
-    if (g) { paintPeople(); paintLink(); }
+    if (g) paintPeople();
+    if (l) paintLink();
     dlg.showModal();
   }
 
   /** Dopo un salvataggio: se la nota ha un link, il pacchetto pubblico si aggiorna (senza disturbare). */
   async function refreshLink(n) {
-    if (!n?.link || !sync.gdriveOn() || sync.gdriveTap()) return;
+    if (!n?.link || (isDbx(n.link) ? !sync.dropboxOn?.() : !sync.gdriveOn() || sync.gdriveTap())) return;
     try { await writeBundle(n); } catch { /* riprova al prossimo salvataggio */ }
   }
 
@@ -182,10 +188,12 @@ export function setupShare({ notes, save, sync, db, reload, setView, track = () 
   }
 
   // ---- Link in sola lettura: vista per chi lo apre ----
-  async function viewShared(id) {
+  async function viewShared(v) {
     const d = $("#viewDlg"), urls = [];
     try {
-      const r = await fetch(`https://www.googleapis.com/drive/v3/files/${encodeURIComponent(id)}?alt=media&key=${encodeURIComponent(CONFIG.googleApiKey)}`);
+      const r = await fetch(v.provider === "dropbox"
+        ? `${CONFIG.evernoteProxy}/dropbox?url=${encodeURIComponent(v.url)}`
+        : `https://www.googleapis.com/drive/v3/files/${encodeURIComponent(v.id)}?alt=media&key=${encodeURIComponent(CONFIG.googleApiKey)}`);
       if (!r.ok) throw new Error(String(r.status));
       const b = readBundle(await r.text(), unb64);
       const img = name => { const a = b.attachments.find(x => x.name === name); if (!a) return ""; const u = URL.createObjectURL(new Blob([a.bytes], { type: a.mime })); urls.push(u); return u; };

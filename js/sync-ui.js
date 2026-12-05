@@ -98,5 +98,5 @@ export async function setupSync({ db, onChange, say }) {
   catch (e) { if (e.provider) toast(t("sync.connectFail", { cloud: e.provider.name })); }
   paint(sync.status());
   sync.schedule(800);
-  return { changed: () => sync.schedule(), run: () => sync.run(), gdriveOn: () => gdrive.ready() && gdrive.connected(), gdriveTap: () => gdrive.needsTap(), resumeGdrive: () => gdrive.resume() };
+  return { changed: () => sync.schedule(), run: () => sync.run(), gdriveOn: () => gdrive.ready() && gdrive.connected(), dropboxOn: () => dropbox.ready() && dropbox.connected(), gdriveTap: () => gdrive.needsTap(), resumeGdrive: () => gdrive.resume() };
 }

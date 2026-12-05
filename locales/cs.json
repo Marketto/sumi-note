@@ -287,5 +287,6 @@
   "share.badgeFrom": "od {owner}",
   "share.badgeWith": "s {n}",
   "share.addShared": "Přidat z Google Drive",
-  "nav.shared": "Sdílené se mnou"
+  "nav.shared": "Sdílené se mnou",
+  "share.dbxScope": "Pro odkaz přes Dropbox je potřeba ještě jedno oprávnění: odpoj Dropbox a znovu ho připoj v Nastavení › Synchronizace, pak to zkus znovu."
 }

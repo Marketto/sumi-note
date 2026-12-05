@@ -2,6 +2,10 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.4.1
+- Link in sola lettura anche con Dropbox (se Google Drive non è collegato). Serve ricollegare Dropbox una volta.
+- Privacy aggiornata: con Dropbox il file del link passa dal piccolo servizio su Cloudflare.
+
 ## 0.4.0
 - Condividi, dal pulsante nella nota:
   - «Invia una copia» con il menu del telefono (testo con le caselle e foto);

@@ -287,5 +287,6 @@
   "share.badgeFrom": "fra {owner}",
   "share.badgeWith": "med {n}",
   "share.addShared": "Legg til fra Google Drive",
-  "nav.shared": "Delt med meg"
+  "nav.shared": "Delt med meg",
+  "share.dbxScope": "En Dropbox-lenke trenger én tillatelse til: koble fra og koble til Dropbox igjen under Innstillinger › Synkronisering, og prøv på nytt."
 }

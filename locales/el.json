@@ -287,5 +287,6 @@
   "share.badgeFrom": "από {owner}",
   "share.badgeWith": "με {n}",
   "share.addShared": "Προσθήκη από το Google Drive",
-  "nav.shared": "Κοινοποιημένες σε εμένα"
+  "nav.shared": "Κοινοποιημένες σε εμένα",
+  "share.dbxScope": "Για σύνδεσμο με Dropbox χρειάζεται ένα ακόμη δικαίωμα: αποσύνδεσε το Dropbox και σύνδεσέ το ξανά στις Ρυθμίσεις › Συγχρονισμός και δοκίμασε πάλι."
 }

@@ -287,5 +287,6 @@
   "share.badgeFrom": "frá {owner}",
   "share.badgeWith": "með {n}",
   "share.addShared": "Bæta við úr Google Drive",
-  "nav.shared": "Deilt með mér"
+  "nav.shared": "Deilt með mér",
+  "share.dbxScope": "Dropbox-tengill þarf eina heimild til viðbótar: aftengdu Dropbox og tengdu það aftur undir Stillingar › Samstilling og reyndu svo aftur."
 }

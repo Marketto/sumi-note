@@ -287,5 +287,6 @@
   "share.badgeFrom": "{owner} tarafından",
   "share.badgeWith": "{n} ile",
   "share.addShared": "Google Drive'dan ekle",
-  "nav.shared": "Benimle paylaşılanlar"
+  "nav.shared": "Benimle paylaşılanlar",
+  "share.dbxScope": "Dropbox bağlantısı için bir izin daha gerekiyor: Ayarlar › Senkronizasyon bölümünden Dropbox'ın bağlantısını kesip yeniden bağla, sonra tekrar dene."
 }

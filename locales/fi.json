@@ -287,5 +287,6 @@
   "share.badgeFrom": "jakaja {owner}",
   "share.badgeWith": "{n} kanssa",
   "share.addShared": "Lisää Google Drivesta",
-  "nav.shared": "Jaettu kanssani"
+  "nav.shared": "Jaettu kanssani",
+  "share.dbxScope": "Dropbox-linkki tarvitsee yhden lisäluvan: katkaise Dropbox-yhteys ja yhdistä se uudelleen kohdassa Asetukset › Synkronointi, ja yritä sitten uudelleen."
 }

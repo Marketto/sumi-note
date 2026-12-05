@@ -287,5 +287,6 @@
   "share.badgeFrom": "от {owner}",
   "share.badgeWith": "с {n}",
   "share.addShared": "Добави от Google Drive",
-  "nav.shared": "Споделени с мен"
+  "nav.shared": "Споделени с мен",
+  "share.dbxScope": "За връзка с Dropbox е нужно още едно разрешение: изключи Dropbox и го свържи отново в Настройки › Синхронизиране, после опитай пак."
 }

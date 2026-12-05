@@ -287,5 +287,6 @@
   "share.badgeFrom": "od {owner}",
   "share.badgeWith": "z {n}",
   "share.addShared": "Dodaj z Google Drive",
-  "nav.shared": "Udostępnione mi"
+  "nav.shared": "Udostępnione mi",
+  "share.dbxScope": "Link z Dropbox wymaga jeszcze jednego uprawnienia: odłącz i ponownie połącz Dropbox w Ustawienia › Synchronizacja, a potem spróbuj jeszcze raz."
 }

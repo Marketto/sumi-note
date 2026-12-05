@@ -287,5 +287,6 @@
   "share.badgeFrom": "von {owner}",
   "share.badgeWith": "mit {n}",
   "share.addShared": "Aus Google Drive hinzufügen",
-  "nav.shared": "Mit mir geteilt"
+  "nav.shared": "Mit mir geteilt",
+  "share.dbxScope": "Für einen Dropbox-Link braucht es eine zusätzliche Berechtigung: Trenne Dropbox und verbinde es unter Einstellungen › Sync neu, dann versuche es noch einmal."
 }

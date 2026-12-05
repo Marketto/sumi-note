@@ -287,5 +287,6 @@
   "share.badgeFrom": "de {owner}",
   "share.badgeWith": "amb {n}",
   "share.addShared": "Afegeix des de Google Drive",
-  "nav.shared": "Compartides amb mi"
+  "nav.shared": "Compartides amb mi",
+  "share.dbxScope": "Per a l'enllaç amb Dropbox cal un permís més: desconnecta Dropbox i torna'l a connectar a Configuració › Sincronització, i torna-ho a provar."
 }

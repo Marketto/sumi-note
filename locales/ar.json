@@ -287,5 +287,6 @@
   "share.badgeFrom": "من {owner}",
   "share.badgeWith": "مع {n}",
   "share.addShared": "إضافة من Google Drive",
-  "nav.shared": "المشاركة معي"
+  "nav.shared": "المشاركة معي",
+  "share.dbxScope": "لرابط Dropbox مطلوب إذن إضافي: افصل Dropbox ثم اربطه من جديد في الإعدادات › المزامنة، ثم حاول مرة أخرى."
 }

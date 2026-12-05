@@ -287,5 +287,6 @@
   "share.badgeFrom": "od {owner}",
   "share.badgeWith": "z {n}",
   "share.addShared": "Dodaj iz Google Drive",
-  "nav.shared": "Deljeno z mano"
+  "nav.shared": "Deljeno z mano",
+  "share.dbxScope": "Za povezavo prek Dropboxa je potrebno še eno dovoljenje: odklopi in znova poveži Dropbox v Nastavitve › Sinhronizacija, nato poskusi znova."
 }
