@@ -33,7 +33,7 @@
     ],
     [
       "p",
-      "Synchronizacja jest opcjonalna. Jeśli połączysz Dropbox (Dropbox Inc.), Google Drive (Google LLC) lub OneDrive (Microsoft Corporation), aplikacja komunikuje się z tą usługą bezpośrednio z Twojej przeglądarki, bez serwera pośredniczącego, i zapisuje notatki jako pliki w folderze „Sumi Note” na Twoim koncie, prosząc tylko o uprawnienia potrzebne dla tego folderu. Kod dostępu wydany przez usługę zostaje tylko na tym urządzeniu. W każdej chwili możesz się rozłączyć w Ustawieniach, a także cofnąć dostęp w ustawieniach swojego konta. Pliki w chmurze są przetwarzane przez dostawcę zgodnie z jego własną informacją o prywatności, być może poza Unią Europejską."
+      "Synchronizacja jest opcjonalna. Jeśli połączysz Dropbox (Dropbox Inc.), Google Drive (Google LLC) lub OneDrive (Microsoft Corporation), aplikacja komunikuje się z tą usługą bezpośrednio z Twojej przeglądarki, bez serwera pośredniczącego, i zapisuje notatki jako pliki w folderze „Sumi Note” na Twoim koncie, prosząc tylko o uprawnienia potrzebne dla tego folderu. Kod dostępu wydany przez usługę zostaje tylko na tym urządzeniu. W każdej chwili możesz się rozłączyć w Ustawieniach, a także cofnąć dostęp w ustawieniach swojego konta. Pliki w chmurze są przetwarzane przez dostawcę zgodnie z jego własną informacją o prywatności, być może poza Unią Europejską. Jeśli udostępnisz notatkę przez Google Drive, wpisany adres e-mail trafia do Google, który wysyła zaproszenie i daje tej osobie dostęp do pliku notatki i jej załączników; z opcją „Link tylko do odczytu” każdy, kto ma link, może czytać notatkę, dopóki go nie usuniesz. „Wyślij kopię” korzysta z menu udostępniania Twojego urządzenia."
     ],
     [
       "h",

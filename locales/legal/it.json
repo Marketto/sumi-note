@@ -33,7 +33,7 @@
     ],
     [
       "p",
-      "La sincronizzazione è facoltativa. Se colleghi Dropbox (Dropbox Inc.), Google Drive (Google LLC) o OneDrive (Microsoft Corporation), l'app comunica direttamente dal tuo browser con quel servizio, senza server intermedi, e salva le note come file nella cartella «Sumi Note» del tuo account, chiedendo solo i permessi necessari per quella cartella. Il codice di accesso rilasciato dal servizio resta solo su questo dispositivo. Puoi scollegarti in qualsiasi momento dalle Impostazioni e revocare l'accesso anche dalle impostazioni del tuo account. I file nel cloud sono trattati dal fornitore secondo la sua informativa, anche fuori dall'Unione europea."
+      "La sincronizzazione è facoltativa. Se colleghi Dropbox (Dropbox Inc.), Google Drive (Google LLC) o OneDrive (Microsoft Corporation), l'app comunica direttamente dal tuo browser con quel servizio, senza server intermedi, e salva le note come file nella cartella «Sumi Note» del tuo account, chiedendo solo i permessi necessari per quella cartella. Il codice di accesso rilasciato dal servizio resta solo su questo dispositivo. Puoi scollegarti in qualsiasi momento dalle Impostazioni e revocare l'accesso anche dalle impostazioni del tuo account. I file nel cloud sono trattati dal fornitore secondo la sua informativa, anche fuori dall'Unione europea. Se condividi una nota con Google Drive, l'indirizzo email che inserisci va a Google, che manda l'invito e dà a quella persona l'accesso al file della nota e ai suoi allegati; con «Link in sola lettura» chiunque abbia il link può leggere la nota finché non togli il link. «Invia una copia» usa il menu di condivisione del tuo dispositivo."
     ],
     [
       "h",

@@ -18,6 +18,7 @@ import { allNotes, putNotes, deleteNotes, replaceAll } from "./notes-db.js";
 import { makeNote, editNote } from "./logic/note.js";
 import { attachNoteList } from "./notes-list.js";
 import { setupEditor } from "./editor.js";
+import { setupShare } from "./share-ui.js";
 import { colorKey } from "./logic/colors.js";
 import { notebookTree, tagCounts, filterNotes, splitPath, thumbOf } from "./logic/organize.js";
 let view = "all", query = ""; // vista scelta nel menu laterale (P2) e testo cercato
@@ -29,6 +30,7 @@ import { setupSync } from "./sync-ui.js";
 const $ = s => document.querySelector(s);
 let notes = [];
 let sync = { changed() {} }; // pronto dopo setupSync
+let shareUi = null; // condivisione (share-ui.js), pronta dopo setupSync
 let mascot = { say: (ev) => toast(t(`mascot.ev.${ev}`)) }; // senza mascotte i messaggi diventano avvisi
 
 // Prima riga utile del testo, senza segni Markdown, per l'anteprima nell'elenco.
@@ -44,7 +46,8 @@ function render() {
   $("#notesT").textContent = viewName(view);
   $("#noMatch").hidden = sorted.length > 0;
   const inTrash = view === "trash";
-  $("#newNote").hidden = inTrash; $("#emptyTrash").hidden = !inTrash || !sorted.length; $("#trashNote").hidden = !inTrash;
+  $("#newNote").hidden = inTrash || view === "shared"; $("#emptyTrash").hidden = !inTrash || !sorted.length; $("#trashNote").hidden = !inTrash;
+  $("#addShared").hidden = view !== "shared";
   listUrls.splice(0).forEach(u => URL.revokeObjectURL(u));
   if (inTrash) { renderTrash(sorted); $("#count").textContent = t("notes.count", { n: sorted.length }); paintNav(); return; }
   $("#notes").replaceChildren(...sorted.slice(0, 200).map(n => {
@@ -63,6 +66,8 @@ function render() {
     if (thAtt) { const u = URL.createObjectURL(new Blob([thAtt.bytes], { type: thAtt.mime })); listUrls.push(u); open.append(Object.assign(document.createElement("img"), { className: "thumb", src: u, alt: "" })); }
     open.append(title, meta);
     if (n.tags?.length) open.append(Object.assign(document.createElement("span"), { className: "tags", textContent: n.tags.map(x => "#" + x).join(" ") }));
+    const badge = n.shared ? t("share.badgeFrom", { owner: n.shared.owner || "Google" }) : n.sharedWith?.length ? t("share.badgeWith", { n: n.sharedWith.length }) : "";
+    if (badge || n.link) open.append(Object.assign(document.createElement("span"), { className: "share-badge", textContent: [badge && "👥 " + badge, n.link && "🔗"].filter(Boolean).join("  ") }));
     li.append(open);
     return li;
   }));
@@ -115,6 +120,7 @@ function viewName(v) {
   if (v === "pinned") return t("nav.pinned");
   if (v === "archived") return t("nav.archive");
   if (v === "trash") return t("nav.trash");
+  if (v === "shared") return t("nav.shared");
   if (v.startsWith("nb:")) return splitPath(v.slice(3)).pop();
   if (v.startsWith("tag:")) return "#" + v.slice(4);
   return t("notes.title");
@@ -133,12 +139,14 @@ function paintNav() {
   const head = k => Object.assign(document.createElement("h3"), { className: "nav-h", textContent: t(k) });
   const live = notes.filter(n => !n.archived && !n.trashed);
   const nbs = notebookTree(notes), tags = tagCounts(notes);
+  const sharedN = live.filter(n => n.shared).length;
   const archived = notes.filter(n => n.archived && !n.trashed).length, pinned = live.filter(n => n.pinned).length, trashed = notes.filter(n => n.trashed).length;
   $("#navList").replaceChildren(
     item("all", "notes", t("nav.all"), live.length),
     ...(nbs.length ? [head("nav.notebooks"), ...nbs.map(x => item("nb:" + x.path, "book", x.name, x.count, x.depth))] : []),
     ...(tags.length ? [head("nav.tags"), ...tags.map(x => item("tag:" + x.tag, "tag", x.tag, x.count))] : []),
-    ...(pinned || archived || trashed ? [head("nav.more")] : []),
+    ...(pinned || archived || trashed || sharedN || sync?.gdriveOn?.() ? [head("nav.more")] : []),
+    ...(sharedN || sync?.gdriveOn?.() ? [item("shared", "share", t("nav.shared"), sharedN)] : []),
     ...(pinned ? [item("pinned", "pin", t("nav.pinned"), pinned)] : []),
     ...(archived ? [item("archived", "archive", t("nav.archive"), archived)] : []),
     ...(trashed ? [item("trash", "trash", t("nav.trash"), trashed)] : []),
@@ -168,16 +176,18 @@ function setupNotes() {
   const editor = setupEditor({ t, onClose: async ({ note: n, how, ...f }) => {
     const { title, body, bg } = f;
     if (how === "delete") return n && remove(n.id);
+    const after = async id => { if (how === "share" && id) shareUi?.open(id); const x = notes.find(y => y.id === id); if (x?.link) shareUi?.refreshLink(x); };
     if (n) {
       const e = editNote(n, f);
       if (!e) return remove(n.id);
-      if (e === n) return;
-      await putNotes([e]); await reload(); sync.changed(); usage.track("edit");
-      return;
+      if (e !== n) { await putNotes([e]); await reload(); sync.changed(); usage.track("edit"); }
+      return after(n.id);
     }
     if (!title.trim() && !body.trim() && !bg) return;
-    await putNotes([makeNote({ ...f, title: title.trim(), body: body.trim(), source: "sumi" })]); await reload(); sync.changed();
+    const created = makeNote({ ...f, title: title.trim(), body: body.trim(), source: "sumi" });
+    await putNotes([created]); await reload(); sync.changed();
     mascot.say("added"); usage.track("add");
+    return after(created.id);
   } });
   const ctx = () => ({ notebooks: notebookTree(notes).map(x => x.path),
     preset: view.startsWith("nb:") ? { notebook: view.slice(3) } : view.startsWith("tag:") ? { tags: [view.slice(4)] } : {} });
@@ -253,6 +263,10 @@ async function start() {
     remove: ids => toTrash(ids), say: (e, m) => mascot.say(e, m), track: usage.track });
   sync = await setupSync({ db: { all: allNotes, put: putNotes, del: deleteNotes }, onChange: reload, say: (e, m) => mascot.say(e, m) });
   await reload();
+  shareUi = setupShare({ notes: () => notes, sync, db: { put: putNotes, del: deleteNotes }, reload,
+    save: async n => { await putNotes([n]); await reload(); sync.changed(); },
+    setView: v => { view = v; render(); }, track: e => usage.track(e) });
+  $("#addShared").onclick = () => shareUi.addShared();
 
   const ok = await gate({ mascotSvg: CONFIG.mascot ? mascotSVG({ size: 72 }) : "", askStats: usage.available() && usage.consent() === null });
   if (ok && usage.available()) usage.setConsent(ok.stats);
@@ -260,5 +274,6 @@ async function start() {
   tour(pick(seen(), APP_VERSION));
   mascot.say("hello");
   setupUpdates();
+  shareUi.start(); // ?condivisa=… (invito) o ?nota=… (link in sola lettura)
 }
 start();

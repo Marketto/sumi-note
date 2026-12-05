@@ -2,6 +2,13 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.4.0
+- Condividi, dal pulsante nella nota:
+  - «Invia una copia» con il menu del telefono (testo con le caselle e foto);
+  - «Persone con accesso» come in Keep, con Google Drive: chi aggiungi riceve un'email, apre la nota in Sumi e la modificate insieme (menu ☰ › «Condivise con me»);
+  - «Link in sola lettura»: chi ha il link vede la nota anche senza Sumi e può salvarne una copia.
+- Privacy aggiornata (condivisione): va accettata di nuovo.
+
 ## 0.3.6
 - Aprire e chiudere una nota senza toccarla non la segna più come modificata (prima l'editor riscriveva il testo con piccole differenze, es. una riga vuota prima degli elenchi).
 - Sincronizzazione: due versioni con lo stesso contenuto non chiedono più «quale tieni?», anche se hanno date diverse o il testo è scritto in modo leggermente diverso.

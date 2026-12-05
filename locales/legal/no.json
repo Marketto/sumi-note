@@ -33,7 +33,7 @@
     ],
     [
       "p",
-      "Synkronisering er valgfritt. Hvis du kobler til Dropbox (Dropbox Inc.), Google Drive (Google LLC) eller OneDrive (Microsoft Corporation), snakker appen direkte med tjenesten fra nettleseren din, uten server imellom, og lagrer notater som filer i mappen «Sumi Note» på kontoen din, og ber bare om tillatelsene som trengs for den mappen. Tilgangskoden tjenesten utsteder, blir bare på denne enheten. Du kan koble fra når som helst i Innstillinger og også trekke tilbake tilgangen fra kontoinnstillingene dine. Filer i skyen behandles av leverandøren i henhold til dens egen personvernerklæring, muligens utenfor Den europeiske union."
+      "Synkronisering er valgfritt. Hvis du kobler til Dropbox (Dropbox Inc.), Google Drive (Google LLC) eller OneDrive (Microsoft Corporation), snakker appen direkte med tjenesten fra nettleseren din, uten server imellom, og lagrer notater som filer i mappen «Sumi Note» på kontoen din, og ber bare om tillatelsene som trengs for den mappen. Tilgangskoden tjenesten utsteder, blir bare på denne enheten. Du kan koble fra når som helst i Innstillinger og også trekke tilbake tilgangen fra kontoinnstillingene dine. Filer i skyen behandles av leverandøren i henhold til dens egen personvernerklæring, muligens utenfor Den europeiske union. Hvis du deler et notat med Google Drive, sendes e-postadressen du skriver inn, til Google, som sender invitasjonen og gir personen tilgang til notatfilen og vedleggene; med «Lenke med bare lesetilgang» kan alle som har lenken, lese notatet til du fjerner lenken. «Send en kopi» bruker delingsmenyen på enheten din."
     ],
     [
       "h",

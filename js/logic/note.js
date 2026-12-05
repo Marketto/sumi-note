@@ -15,6 +15,7 @@ export function makeNote(f = {}, now = Date.now()) {
     bg: f.bg || "",
     format: f.format === "html" ? "html" : "",
     trashed: Number.isFinite(f.trashed) && f.trashed > 0 ? f.trashed : 0,
+    link: f.link || "", sharedWith: Array.isArray(f.sharedWith) ? f.sharedWith : [],
     created, updated: Number.isFinite(f.updated) ? f.updated : created,
     attachments: f.attachments || [],
     source: f.source || "",

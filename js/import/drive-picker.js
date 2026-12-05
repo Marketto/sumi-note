@@ -16,12 +16,14 @@ export const drivePickerReady = () => !!(CONFIG.googleClientId && CONFIG.googleA
 const DOC = "application/vnd.google-apps.document";
 
 // mimes: filtro sul tipo; folders: aggiunge la scheda «Il mio Drive» con le cartelle (gli zip di Takeout non hanno sempre lo stesso tipo).
-async function pick(token, lang, { mimes, query, many = false, folders = false }) {
+async function pick(token, lang, { mimes, query, many = false, folders = false, ids = null, sharedWithMe = false }) {
   const picker = await loadPicker();
   return new Promise(res => {
     const view = new picker.DocsView(picker.ViewId.DOCS).setMode(picker.DocsViewMode.LIST);
     if (mimes) view.setMimeTypes(mimes);
     if (query) view.setQuery(query);
+    if (ids) view.setFileIds(ids.join(","));       // invito: solo i file della nota condivisa
+    if (sharedWithMe) view.setOwnedByMe(false);    // «Condivise con me»
     const b = new picker.PickerBuilder();
     if (many) b.enableFeature(picker.Feature.MULTISELECT_ENABLED);
     b.addView(view);
@@ -53,4 +55,12 @@ export async function pickKeepFromDrive(lang, { choose = false } = {}) {
     }
   }));
   return out;
+}
+
+/** Note condivise con me (P2): con ids (dal link d'invito) il selettore mostra solo quei file, da selezionare tutti;
+ *  senza, mostra i file condivisi con me. Restituisce [{ id, name, mimeType }] o null. Va chiamata da un tocco. */
+export async function pickSharedFromDrive(lang, ids = null) {
+  const token = await driveToken();
+  const picked = await pick(token, lang, { many: true, ...(ids ? { ids } : { sharedWithMe: true }) });
+  return picked?.length ? picked.map(f => ({ id: f.id, name: f.name, mimeType: f.mimeType })) : null;
 }

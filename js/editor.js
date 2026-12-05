@@ -172,7 +172,9 @@ export function setupEditor({ t, onClose }) {
     paint();
     format = n?.format === "html" ? "html" : ""; mode = "visual";
     body.hidden = false; code.hidden = true; code.value = "";
-    dlg.querySelectorAll(".ed-tools [data-tool]").forEach(b => (b.disabled = false));
+    // Nota condivisa con me: le foto nuove non arriverebbero a chi l'ha condivisa (non posso aggiungere file al suo Drive).
+    dlg.querySelectorAll(".ed-tools [data-tool]").forEach(b => (b.disabled = !!n?.shared && b.dataset.tool === "photo"));
+    $("#edBgPick").disabled = !!n?.shared;
     fill(n?.body || "", format);
     dirty = false;
     $("#noteDel").hidden = isNew;
@@ -273,6 +275,7 @@ export function setupEditor({ t, onClose }) {
 
   $("#edBack").onclick = () => dlg.close("save");
   $("#noteDel").onclick = () => dlg.close("delete");
+  $("#edShare").onclick = () => dlg.close("share"); // si salva, poi si apre Condividi
   dlg.addEventListener("cancel", e => { e.preventDefault(); dlg.close("save"); });
   dlg.addEventListener("close", () => {
     const n = note, how = dlg.returnValue;

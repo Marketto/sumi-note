@@ -117,6 +117,43 @@ export const gdrive = {
   },
 };
 
+// ---- Condivisione (proposte 2026-12-05: P2 collaboratori, P3 link in sola lettura) ----
+// Con drive.file Sumi può condividere i file che ha creato (permissions.create). Chi riceve li apre col selettore.
+const J = { "Content-Type": "application/json" };
+export const share = {
+  /** Persone con accesso al file: [{ id, email, name, role }]. */
+  async people(ref) {
+    const j = await (await call(`${API}/files/${ref}/permissions?fields=permissions(id,emailAddress,displayName,role,type)`)).json();
+    return j.permissions.filter(x => x.type === "user").map(x => ({ id: x.id, email: x.emailAddress || "", name: x.displayName || "", role: x.role }));
+  },
+  /** Aggiunge una persona (può modificare). notify: email di Google con il messaggio. */
+  async add(ref, email, message, notify = true) {
+    await call(`${API}/files/${ref}/permissions?` + new URLSearchParams({ sendNotificationEmail: String(notify), ...(notify ? { emailMessage: message } : {}) }),
+      { method: "POST", headers: J, body: JSON.stringify({ type: "user", role: "writer", emailAddress: email }) });
+  },
+  async removePerm(ref, permId) { try { await call(`${API}/files/${ref}/permissions/${permId}`, { method: "DELETE" }); } catch (e) { if (e.message !== "not-found") throw e; } },
+  /** Toglie una persona per email (anche dagli allegati). */
+  async removeEmail(ref, email) {
+    for (const p of await this.people(ref)) if (p.email.toLowerCase() === email.toLowerCase() && p.role !== "owner") await this.removePerm(ref, p.id);
+  },
+  /** Chiunque abbia il link può leggere (true) o no (false). */
+  async setPublic(ref, on) {
+    if (on) { await call(`${API}/files/${ref}/permissions`, { method: "POST", headers: J, body: JSON.stringify({ type: "anyone", role: "reader" }) }); return; }
+    const j = await (await call(`${API}/files/${ref}/permissions?fields=permissions(id,type)`)).json();
+    for (const x of j.permissions.filter(x => x.type === "anyone")) await this.removePerm(ref, x.id);
+  },
+  /** Dati di un file condiviso con me: { version, trashed, owner }. */
+  async meta(ref) {
+    const j = await (await call(`${API}/files/${ref}?fields=version,trashed,owners(displayName,emailAddress)`)).json();
+    return { version: j.version, trashed: !!j.trashed, owner: j.owners?.[0]?.displayName || j.owners?.[0]?.emailAddress || "" };
+  },
+  /** Sovrascrive il contenuto di un file (anche di un altro proprietario, se posso modificarlo). */
+  async put(ref, bytes) { const j = await (await call(`${UP}/files/${ref}?uploadType=media&fields=version`, { method: "PATCH", body: new Blob([bytes]) })).json(); return j.version; },
+  read: ref => gdrive.readBytes(ref),
+  findRef: name => gdrive.findRef(name),
+  write: (name, bytes, ref) => gdrive.writeBytes(name, bytes, ref),
+};
+
 function multipart(meta, bytes) {
   const b = "sumi" + Math.random().toString(36).slice(2);
   const body = new Blob([`--${b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify(meta)}\r\n--${b}\r\nContent-Type: application/octet-stream\r\n\r\n`, bytes, `\r\n--${b}--`]);

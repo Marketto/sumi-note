@@ -53,7 +53,7 @@
   </section>
 
   <section class="card" id="notesCard" hidden>
-    <div class="row between"><h2 id="notesT" data-i18n="notes.title"></h2><button class="btn ghost" type="button" id="emptyTrash" hidden data-i18n="trash.empty"></button><button class="btn" type="button" id="newNote"><i class="ic ic-plus" aria-hidden="true"></i><span data-i18n="notes.new"></span></button></div>
+    <div class="row between"><h2 id="notesT" data-i18n="notes.title"></h2><button class="btn ghost" type="button" id="emptyTrash" hidden data-i18n="trash.empty"></button><button class="btn" type="button" id="addShared" hidden data-i18n="share.addShared"></button><button class="btn" type="button" id="newNote"><i class="ic ic-plus" aria-hidden="true"></i><span data-i18n="notes.new"></span></button></div>
     <p class="muted small" id="trashNote" hidden data-i18n="trash.note"></p>
     <input type="search" id="search" class="search" autocomplete="off" data-i18n-placeholder="nav.search" data-i18n-aria="nav.search">
     <ul id="notes" class="notes"></ul>
@@ -155,6 +155,51 @@
   </form>
 </dialog>
 
+<dialog id="shareDlg" class="ed-sheet share-sheet" aria-labelledby="shareT">
+  <div class="row between"><h2 id="shareT"></h2><button class="icon-btn" type="button" id="shareClose" data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
+  <section>
+    <h3 data-i18n="share.copyT"></h3>
+    <button type="button" class="btn ghost" id="shareCopy"><i class="ic ic-share" aria-hidden="true"></i><span data-i18n="share.copy"></span></button>
+  </section>
+  <section id="sharePeopleBox">
+    <h3 data-i18n="share.peopleT"></h3>
+    <p class="muted small" id="shareFrom" hidden></p>
+    <ul class="people" id="sharePeople" aria-live="polite"></ul>
+    <form class="row" id="shareAddForm">
+      <input type="email" id="shareEmail" class="search" autocomplete="email" data-i18n-placeholder="share.emailPh" data-i18n-aria="share.emailPh">
+      <button class="btn" type="submit" data-i18n="share.add"></button>
+    </form>
+    <p class="muted small" data-i18n="share.peopleNote" id="sharePeopleNote"></p>
+    <button type="button" class="btn danger" id="shareLeave" hidden data-i18n="share.leave"></button>
+  </section>
+  <section id="shareLinkBox">
+    <h3 data-i18n="share.linkT"></h3>
+    <p class="link-box" id="shareLinkUrl" hidden></p>
+    <div class="btns">
+      <button type="button" class="btn" id="shareLinkMake" data-i18n="share.linkMake"></button>
+      <button type="button" class="btn" id="shareLinkCopy" hidden data-i18n="share.linkCopy"></button>
+      <button type="button" class="btn ghost" id="shareLinkDel" hidden data-i18n="share.linkDel"></button>
+    </div>
+    <p class="muted small" data-i18n="share.linkNote"></p>
+  </section>
+  <p class="muted small" id="shareNoGoogle" hidden data-i18n="share.noGoogle"></p>
+</dialog>
+
+<dialog id="inviteDlg" aria-labelledby="inviteT">
+  <h2 id="inviteT" data-i18n="share.inviteT"></h2>
+  <p id="inviteTxt"></p>
+  <div class="btns"><button type="button" class="btn ghost" id="inviteNo" data-i18n="ui.cancel"></button><button type="button" class="btn" id="inviteGo"></button></div>
+</dialog>
+
+<dialog id="viewDlg" class="full" aria-labelledby="viewT">
+  <div class="ed">
+    <div class="ed-bar"><button class="icon-btn" type="button" id="viewClose" data-i18n-aria="ui.close"><i class="ic ic-back" aria-hidden="true"></i></button><h2 class="ed-h" data-i18n="share.viewH"></h2></div>
+    <h1 id="viewT" class="ed-title"></h1>
+    <div id="viewBody" class="ed-body"></div>
+    <div class="ed-tools"><button type="button" class="btn" id="viewSave" data-i18n="share.viewSave"></button></div>
+  </div>
+</dialog>
+
 <dialog id="drawer" class="drawer" aria-labelledby="drawerT">
   <div class="row between"><h2 id="drawerT" data-i18n="nav.title"></h2><button class="icon-btn" type="button" id="drawerClose" data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
   <nav id="navList" data-i18n-aria="nav.title"></nav>
@@ -167,6 +212,7 @@
       <h2 id="noteDlgT" class="ed-h" data-i18n="note.new"></h2>
       <button class="icon-btn" type="button" id="edPin" data-i18n-aria="note.pin" aria-pressed="false"><i class="ic ic-pin" aria-hidden="true"></i></button>
       <button class="icon-btn" type="button" id="edArchive" data-i18n-aria="note.archive" aria-pressed="false"><i class="ic ic-archive" aria-hidden="true"></i></button>
+      <button class="icon-btn" type="button" id="edShare" data-i18n-aria="share.title" aria-haspopup="dialog"><i class="ic ic-share" aria-hidden="true"></i></button>
       <button class="icon-btn" type="button" id="edMore" data-i18n-aria="ed.more" aria-haspopup="dialog"><i class="ic ic-more" aria-hidden="true"></i></button>
       <button class="icon-btn" type="button" id="noteDel" data-i18n-aria="note.delete" hidden><i class="ic ic-trash" aria-hidden="true"></i></button>
     </div>

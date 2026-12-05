@@ -33,7 +33,7 @@
     ],
     [
       "p",
-      "Synchronizácia je voliteľná. Ak pripojíš Dropbox (Dropbox Inc.), Google Drive (Google LLC) alebo OneDrive (Microsoft Corporation), aplikácia komunikuje s touto službou priamo z tvojho prehliadača, bez sprostredkujúceho servera, a ukladá poznámky ako súbory do priečinka „Sumi Note“ vo tvojom účte, pričom žiada iba oprávnenia potrebné pre tento priečinok. Prístupový kód vydaný službou ostáva iba na tomto zariadení. Môžeš sa kedykoľvek odpojiť v Nastaveniach a prístup môžeš odvolať aj v nastaveniach svojho účtu. Súbory v cloude spracúva poskytovateľ podľa vlastných zásad ochrany súkromia, prípadne mimo Európskej únie."
+      "Synchronizácia je voliteľná. Ak pripojíš Dropbox (Dropbox Inc.), Google Drive (Google LLC) alebo OneDrive (Microsoft Corporation), aplikácia komunikuje s touto službou priamo z tvojho prehliadača, bez sprostredkujúceho servera, a ukladá poznámky ako súbory do priečinka „Sumi Note“ vo tvojom účte, pričom žiada iba oprávnenia potrebné pre tento priečinok. Prístupový kód vydaný službou ostáva iba na tomto zariadení. Môžeš sa kedykoľvek odpojiť v Nastaveniach a prístup môžeš odvolať aj v nastaveniach svojho účtu. Súbory v cloude spracúva poskytovateľ podľa vlastných zásad ochrany súkromia, prípadne mimo Európskej únie. Ak zdieľaš poznámku cez Google Drive, e-mailová adresa, ktorú zadáš, ide ku Google, ktorý pošle pozvánku a dá tejto osobe prístup k súboru poznámky a jej prílohám; pri „Odkaz iba na čítanie“ si môže poznámku prečítať každý, kto má odkaz, kým odkaz neodstrániš. „Poslať kópiu“ používa ponuku zdieľania tvojho zariadenia."
     ],
     [
       "h",

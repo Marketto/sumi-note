@@ -2,7 +2,7 @@
 import { markdownToHtml } from "../md-render.js";
 import { htmlToMarkdown } from "../import/html-md.js";
 // Nome del file: «Titolo [id].md»; allegati accanto: «id~nome». Intestazione YAML con valori JSON (YAML valido).
-const FIELDS = ["id", "title", "notebook", "tags", "pinned", "archived", "color", "bg", "format", "trashed", "created", "updated", "source", "attachments"];
+const FIELDS = ["id", "title", "notebook", "tags", "pinned", "archived", "color", "bg", "format", "trashed", "link", "sharedWith", "created", "updated", "source", "attachments"];
 
 export const safeName = s => String(s || "").replace(/[\\/:*?"<>|#%\u0000-\u001f]+/g, " ").replace(/\s+/g, " ").trim().slice(0, 60);
 export const fileName = n => `${safeName(n.title) || "Nota"} [${n.id}].md`;
@@ -14,7 +14,7 @@ export const remoteId = name => idFromName(name) || `f${hash(String(name)).toStr
 /** Testo del file: intestazione + corpo, con i link agli allegati che puntano ai file accanto. */
 export function noteToMd(n) {
   // Campi nuovi con il loro valore di partenza: una nota salvata prima che esistessero dà lo stesso file (e la stessa impronta).
-  const meta = { ...n, bg: n.bg || "", format: n.format === "html" ? "html" : "", trashed: n.trashed > 0 ? n.trashed : 0, created: new Date(n.created).toISOString(), updated: new Date(n.updated).toISOString(), attachments: (n.attachments || []).map(a => ({ name: a.name, mime: a.mime, file: attFile(n.id, a.name) })) };
+  const meta = { ...n, bg: n.bg || "", format: n.format === "html" ? "html" : "", trashed: n.trashed > 0 ? n.trashed : 0, link: n.link || "", sharedWith: Array.isArray(n.sharedWith) ? n.sharedWith : [], created: new Date(n.created).toISOString(), updated: new Date(n.updated).toISOString(), attachments: (n.attachments || []).map(a => ({ name: a.name, mime: a.mime, file: attFile(n.id, a.name) })) };
   const head = FIELDS.map(k => `${k}: ${JSON.stringify(meta[k] ?? "")}`).join("\n");
   const body = n.body.replace(/\]\(att:([^)]+)\)/g, (_, name) => `](${encodeURI(attFile(n.id, decodeURI(name)))})`)
     .replace(/src="att:([^"]+)"/g, (_, name) => `src="${encodeURI(attFile(n.id, decodeURI(name)))}"`); // note in HTML
@@ -46,6 +46,8 @@ export function mdToNote(text, name = "", now = Date.now()) {
     bg: typeof meta.bg === "string" ? meta.bg : "",
     format: meta.format === "html" ? "html" : "",
     trashed: Number.isFinite(meta.trashed) && meta.trashed > 0 ? meta.trashed : 0,
+    link: typeof meta.link === "string" ? meta.link : "",
+    sharedWith: Array.isArray(meta.sharedWith) ? meta.sharedWith.map(String) : [],
     created: ms(meta.created), updated: ms(meta.updated),
     source: typeof meta.source === "string" ? meta.source : "",
     attachments: atts.map(a => ({ name: String(a.name), mime: String(a.mime || ""), file: String(a.file || "") })),

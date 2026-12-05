@@ -37,6 +37,7 @@ export function filterNotes(notes, view = "all", q = "") {
     if (view === "archived") { if (!n.archived) return false; }
     else if (n.archived) return false;
     if (view === "pinned" && !n.pinned) return false;
+    if (view === "shared" && !n.shared) return false;
     if (view.startsWith("nb:")) { const p = splitPath(view.slice(3)), mine = splitPath(n.notebook); if (p.some((x, i) => norm(mine[i]) !== norm(x))) return false; }
     if (view.startsWith("tag:") && !(n.tags || []).includes(view.slice(4))) return false;
     if (!words.length) return true;

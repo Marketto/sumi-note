@@ -57,3 +57,11 @@ test("stesso contenuto: date diverse e Markdown scritto in modo diverso non cont
   assert.ok(!sameContent(a, { ...a, body: "Primavalle:\n\n- Pizzeria al taglio" }));
   assert.ok(!sameContent(a, { ...a, notebook: "Roma" }));
 });
+
+test("campi della condivisione (link, sharedWith): nota vecchia, stessa impronta", () => {
+  const old = { id: "a2", title: "T", body: "x", notebook: "", tags: [], pinned: false, archived: false, color: "", created: 0, updated: 0, source: "", attachments: [] };
+  assert.equal(hash2(fromMd2(toMd2(old), "T.md", 0)), hash2(old));
+  const s = { ...old, link: "abc", sharedWith: ["a@b.it"] };
+  const back = fromMd2(toMd2(s), "T.md", 0);
+  assert.deepEqual([back.link, back.sharedWith], ["abc", ["a@b.it"]]);
+});

@@ -33,7 +33,7 @@
     ],
     [
       "p",
-      "Sinkronizimi është opsional. Nëse lidh Dropbox (Dropbox Inc.), Google Drive (Google LLC) ose OneDrive (Microsoft Corporation), aplikacioni komunikon drejtpërdrejt me atë shërbim nga shfletuesi yt, pa server ndërmjet, dhe i ruan shënimet si skedarë në dosjen «Sumi Note» të llogarisë sate, duke kërkuar vetëm lejet e nevojshme për atë dosje. Kodi i qasjes i lëshuar nga shërbimi qëndron vetëm në këtë pajisje. Mund të shkëputesh në çdo kohë te Cilësimet dhe mund ta revokosh qasjen edhe nga cilësimet e llogarisë sate. Skedarët në re përpunohen nga ofruesi sipas njoftimit të tij të privatësisë, ndoshta jashtë Bashkimit Evropian."
+      "Sinkronizimi është opsional. Nëse lidh Dropbox (Dropbox Inc.), Google Drive (Google LLC) ose OneDrive (Microsoft Corporation), aplikacioni komunikon drejtpërdrejt me atë shërbim nga shfletuesi yt, pa server ndërmjet, dhe i ruan shënimet si skedarë në dosjen «Sumi Note» të llogarisë sate, duke kërkuar vetëm lejet e nevojshme për atë dosje. Kodi i qasjes i lëshuar nga shërbimi qëndron vetëm në këtë pajisje. Mund të shkëputesh në çdo kohë te Cilësimet dhe mund ta revokosh qasjen edhe nga cilësimet e llogarisë sate. Skedarët në re përpunohen nga ofruesi sipas njoftimit të tij të privatësisë, ndoshta jashtë Bashkimit Evropian. Nëse e ndan një shënim përmes Google Drive, adresa e emailit që fut shkon te Google, i cili dërgon ftesën dhe i jep atij personi qasje te skedari i shënimit dhe bashkëngjitjet e tij; me «Lidhje vetëm për lexim» kushdo që ka lidhjen mund ta lexojë shënimin derisa ta heqësh lidhjen. «Dërgo një kopje» përdor menunë e ndarjes të pajisjes sate."
     ],
     [
       "h",

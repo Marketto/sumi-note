@@ -108,6 +108,10 @@ for (const run of RUNS) {
   await page.click("#edBack"); await page.waitForTimeout(300);
   await page.waitForTimeout(200);
   if (await page.isVisible("#menuBtn")) { await page.click("#menuBtn"); await page.waitForTimeout(150); await audit(page, `menu ${theme}@${w}`); await page.click("#drawerClose"); await page.waitForTimeout(100);
+    // condividi: la finestra (senza Google: solo «Invia una copia» e l'invito a collegare Drive)
+    await page.click(".note-open"); await page.waitForTimeout(150); await page.click("#edShare"); await page.waitForTimeout(250);
+    await audit(page, `condividi ${theme}@${w}`);
+    await page.click("#shareClose"); await page.waitForTimeout(100);
     // cestino: una nota nel cestino, la vista Cestino e la domanda di conferma
     await page.click(".note-open"); await page.waitForTimeout(150); await page.click("#noteDel"); await page.waitForTimeout(300);
     await page.click("#menuBtn"); await page.click('.nav-item[data-view="trash"]'); await page.waitForTimeout(200);

@@ -34,6 +34,11 @@ Serve a «Prendi da Google Drive» (guida di Google Keep): Sumi apre il selettor
 2. *Credenziali › Crea credenziali › Chiave API*. Limitazioni: *Siti web* `https://marketto.github.io/*`; *Limita chiave* → solo **Google Picker API**.
 3. Copia la chiave nella variabile `GOOGLE_API_KEY` (è pubblica per natura: la proteggono le limitazioni). Senza, la guida di Keep usa lo zip dal telefono.
 
+### Link in sola lettura (condivisione P3) → la stessa `GOOGLE_API_KEY` (2026-12-05, da fare)
+Chi apre un link «?nota=…» legge il file pubblico con la chiave API: alla chiave va aggiunta la Drive API.
+1. https://console.cloud.google.com/apis/credentials (progetto «Sumi Note») → la chiave API → *Limitazioni API* → aggiungi **Google Drive API** accanto a Google Picker API → *Salva*.
+2. Nient'altro: la Drive API è già abilitata nel progetto. Senza questo passo il link si crea ma chi lo apre vede «Non riesco ad aprire la nota».
+
 ## OneDrive → variabile `ONEDRIVE_CLIENT_ID` (rimandato, 2026-12-03)
 Con un account Microsoft personale il portale Entra dà l'errore AADSTS16000: serve una directory propria, che si ottiene attivando un account Azure gratuito (telefono e carta solo come verifica; la registrazione dell'app è gratis). Finché `ONEDRIVE_CLIENT_ID` è vuoto, OneDrive non compare nell'app.
 

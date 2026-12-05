@@ -325,3 +325,21 @@ dialog.drawer h2 { margin: 0; font-size: 1.15rem; }
 .trash-card .acts { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s2); }
 .trash-card .btn { min-height: var(--tap); padding-inline: var(--s3); font-size: .9rem; background: var(--surface); }
 :root[data-theme="contrast"] .trash-card[data-color] { background: var(--bg); border-left: 8px solid var(--n); }
+
+/* Condivisione (P1 copia, P2 collaboratori, P3 link) */
+.share-sheet { max-height: 92dvh; overflow-y: auto; }
+.share-sheet section { display: grid; gap: var(--s2); padding: var(--s3) 0; border-top: 1px solid var(--line); }
+.share-sheet h2 { margin: 0; font-size: 1.1rem; overflow-wrap: anywhere; }
+.share-sheet h3 { margin: 0; font-size: 1rem; }
+.share-sheet .row { display: flex; gap: var(--s2); align-items: center; }
+.share-sheet .row .search { margin: 0; flex: 1; min-width: 0; }
+.people { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s1); }
+.people li { display: flex; align-items: center; gap: var(--s3); min-height: var(--tap); }
+.people .av { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: var(--soft); color: var(--soft-ink); flex: none; }
+.people .who { flex: 1; overflow-wrap: anywhere; }
+.link-box { margin: 0; padding: var(--s2) var(--s3); border-radius: var(--radius-s); background: var(--bg); border: 1px solid var(--line); font: .85rem/1.4 ui-monospace, monospace; overflow-wrap: anywhere; }
+.share-badge { font-size: .8rem; color: var(--muted); }
+#viewDlg .ed-tools { justify-content: flex-end; }
+.ed-bar .icon-btn { flex: none; }
+.ed-h { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+@media (max-width: 400px) { .ed-bar { gap: 0; padding-inline: 4px; } .ed-bar .ed-h { visibility: hidden; } }

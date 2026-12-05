@@ -6,10 +6,10 @@ import { makeNote } from "../logic/note.js";
 import { saved } from "./pkce.js";
 
 /**
- * providers: [dropbox, gdrive]; db: { all, put, del }; onStatus(s); onConflict({ local, remote, provider }) → "local"|"remote"|"both"; onChange()
+ * providers: [dropbox, gdrive]; db: { all, put, del }; extra: { [id]: async ({ db, onConflict }) → changed } (es. note condivise con me); onStatus(s); onConflict({ local, remote, provider }) → "local"|"remote"|"both"; onChange()
  * Stati: { state: "off" } nessun cloud · "syncing" · "ok" (at) · "offline" · "tap" (provider: serve un tocco) · "error" (provider)
  */
-export function createSync({ providers, db, onStatus, onConflict, onChange }) {
+export function createSync({ providers, db, onStatus, onConflict, onChange, extra = {} }) {
   let running = null, timer = 0, again = false;
   const active = () => providers.filter(p => p.ready() && p.connected());
   const status = s => { saved.set("status", s); onStatus(s); };
@@ -17,7 +17,7 @@ export function createSync({ providers, db, onStatus, onConflict, onChange }) {
   async function syncOne(p) {
     const stateKey = `state.${p.id}`, base = saved.get(stateKey) || {};
     const save = () => saved.set(stateKey, base);
-    const notes = new Map((await db.all()).map(n => [n.id, n]));
+    const notes = new Map((await db.all()).filter(n => !n.shared).map(n => [n.id, n])); // le condivise con me hanno la loro sincronizzazione (shared.js)
     const remote = new Map();
     for (const f of await p.list()) { const id = remoteId(f.name); if (!remote.has(id)) remote.set(id, { ...f, id }); }
     const plan = planSync([...notes.values()].map(n => ({ id: n.id, hash: noteHash(n) })), [...remote.values()], base);
@@ -80,7 +80,7 @@ export function createSync({ providers, db, onStatus, onConflict, onChange }) {
       let changed = false, problem = null;
       for (const p of list) {
         if (p.needsTap?.()) { problem ??= { state: "tap", provider: p.id }; continue; }
-        try { changed = (await syncOne(p)) || changed; }
+        try { changed = (await syncOne(p)) || changed; if (extra[p.id]) changed = (await extra[p.id]({ db, onConflict })) || changed; }
         catch (e) {
           if (e.message === "expired") problem ??= { state: "tap", provider: p.id };
           else if (!navigator.onLine || e.message === "network" || e instanceof TypeError) problem ??= { state: "offline" };

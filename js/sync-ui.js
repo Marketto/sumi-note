@@ -5,6 +5,7 @@ import { toast } from "./ui.js";
 import { createSync, finishOAuth } from "./sync/engine.js";
 import { dropbox } from "./sync/dropbox.js";
 import { gdrive } from "./sync/gdrive.js";
+import { syncShared } from "./sync/shared.js";
 import { markdownToHtml } from "./logic/md-render.js";
 import { sanitizeHtml } from "./sanitize.js";
 
@@ -37,7 +38,8 @@ export async function setupSync({ db, onChange, say }) {
     paintSettings();
   };
 
-  const sync = createSync({ providers: PROVIDERS, db, onStatus: paint, onChange, onConflict: askConflict });
+  const sync = createSync({ providers: PROVIDERS, db, onStatus: paint, onChange, onConflict: askConflict,
+    extra: { gdrive: args => syncShared({ ...args, onGone: n => toast(t("share.gone", { title: n.title || t("note.untitled") })) }) } });
 
   act.onclick = async () => {
     const p = byId(last.provider);
@@ -96,5 +98,5 @@ export async function setupSync({ db, onChange, say }) {
   catch (e) { if (e.provider) toast(t("sync.connectFail", { cloud: e.provider.name })); }
   paint(sync.status());
   sync.schedule(800);
-  return { changed: () => sync.schedule() };
+  return { changed: () => sync.schedule(), run: () => sync.run(), gdriveOn: () => gdrive.ready() && gdrive.connected(), gdriveTap: () => gdrive.needsTap(), resumeGdrive: () => gdrive.resume() };
 }

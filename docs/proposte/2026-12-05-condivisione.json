@@ -33,7 +33,8 @@
    "dopo": {
     "html": "<div class=\"pp-app\"><div class=\"pp-edbar\"><span>‹</span><span style=\"flex:1;color:var(--muted)\">Modifica nota</span><span>📌</span><span>🗄</span><span class=\"on\">⤴</span><span>⋯</span><span>🗑</span></div><div class=\"pp-ed\" style=\"background:#fff3a8;color:#1b2340;min-height:220px\"><h3>Spesa</h3><div class=\"pp-chk\"><i></i>latte</div><div class=\"pp-chk\"><i></i>uova</div><div class=\"pp-chk\"><i></i>pane</div></div><div class=\"pp-veil\"></div><div class=\"pp-sheet\"><b>Invia «Spesa» con…</b><div class=\"pp-apps\"><span><i>💬</i>Messaggi</span><span><i>✉️</i>Email</span><span><i>📝</i>Altre note</span><span><i>📋</i>Copia</span></div><p class=\"pp-small\">Il menu di condivisione del telefono: parte il testo della nota (caselle come ☐/☑) e le foto. Chi la riceve ne ha una copia, non resta collegata.</p></div></div>",
     "altezza": 640
-   }
+   },
+   "esito": "si"
   },
   {
    "id": "P2",
@@ -78,7 +79,9 @@
       "altezza": 420
      }
     }
-   ]
+   ],
+   "esito": "si",
+   "variante": "A"
   },
   {
    "id": "P3",
@@ -105,7 +108,9 @@
    "dopo": {
     "html": "<div class=\"pp-app\"><div class=\"pp-edbar\"><span>‹</span><span style=\"flex:1;color:var(--muted)\">Modifica nota</span><span>📌</span><span>🗄</span><span class=\"on\">🔗</span><span>⋯</span><span>🗑</span></div><div class=\"pp-ed\" style=\"background:#fff3a8;color:#1b2340;min-height:220px\"><h3>Spesa</h3><div class=\"pp-chk\"><i></i>latte</div><div class=\"pp-chk\"><i></i>uova</div><div class=\"pp-chk\"><i></i>pane</div></div><div class=\"pp-veil\"></div><div class=\"pp-sheet\"><b>Link alla nota</b><div class=\"pp-link\">https://marketto.github.io/sumi-note/?nota=1aB…</div><div class=\"btns\"><span class=\"btn\">Copia il link</span><span class=\"btn ghost\">Togli il link</span></div><p class=\"pp-small\">Chi apre il link vede la nota in sola lettura (anche senza Sumi installata) e può «Salvarne una copia». Funziona da Google Drive e da Dropbox.</p></div></div>",
     "altezza": 640
-   }
+   },
+   "esito": "si",
+   "nota": "Realizzata per Google Drive. Dropbox: verificato dopo la scelta che dal browser non si può leggere un link di Dropbox in modo ufficiale (niente CORS su www.dropbox.com, dl.dropboxusercontent.com non supportato): in attesa di decisione."
   }
  ]
 }

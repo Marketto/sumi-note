@@ -33,7 +33,7 @@
     ],
     [
       "p",
-      "Sincronizarea este opțională. Dacă conectezi Dropbox (Dropbox Inc.), Google Drive (Google LLC) sau OneDrive (Microsoft Corporation), aplicația comunică direct cu acel serviciu din browserul tău, fără server intermediar, și salvează notițele ca fișiere în folderul „Sumi Note” din contul tău, cerând doar permisiunile necesare pentru acel folder. Codul de acces emis de serviciu rămâne doar pe acest dispozitiv. Te poți deconecta oricând din Setări și poți revoca accesul și din setările contului tău. Fișierele din cloud sunt prelucrate de furnizor conform propriei note de confidențialitate, posibil în afara Uniunii Europene."
+      "Sincronizarea este opțională. Dacă conectezi Dropbox (Dropbox Inc.), Google Drive (Google LLC) sau OneDrive (Microsoft Corporation), aplicația comunică direct cu acel serviciu din browserul tău, fără server intermediar, și salvează notițele ca fișiere în folderul „Sumi Note” din contul tău, cerând doar permisiunile necesare pentru acel folder. Codul de acces emis de serviciu rămâne doar pe acest dispozitiv. Te poți deconecta oricând din Setări și poți revoca accesul și din setările contului tău. Fișierele din cloud sunt prelucrate de furnizor conform propriei note de confidențialitate, posibil în afara Uniunii Europene. Dacă distribui o notiță cu Google Drive, adresa de email introdusă ajunge la Google, care trimite invitația și dă persoanei acces la fișierul notiței și la atașamentele ei; cu „Link doar pentru citire” oricine are linkul poate citi notița până scoți linkul. „Trimite o copie” folosește meniul de distribuire al dispozitivului tău."
     ],
     [
       "h",

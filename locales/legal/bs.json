@@ -33,7 +33,7 @@
     ],
     [
       "p",
-      "Sinhronizacija je opcionalna. Ako povežeš Dropbox (Dropbox Inc.), Google Drive (Google LLC) ili OneDrive (Microsoft Corporation), aplikacija komunicira direktno s tom uslugom iz tvog preglednika, bez posrednog servera, i sprema bilješke kao datoteke u folder „Sumi Note“ tvog računa, tražeći samo dozvole potrebne za taj folder. Pristupni kod koji izda usluga ostaje samo na ovom uređaju. Vezu možeš prekinuti u bilo kojem trenutku u Postavkama, a pristup možeš opozvati i u postavkama svog računa. Datoteke u oblaku obrađuje pružalac usluge prema vlastitoj obavijesti o privatnosti, moguće izvan Evropske unije."
+      "Sinhronizacija je opcionalna. Ako povežeš Dropbox (Dropbox Inc.), Google Drive (Google LLC) ili OneDrive (Microsoft Corporation), aplikacija komunicira direktno s tom uslugom iz tvog preglednika, bez posrednog servera, i sprema bilješke kao datoteke u folder „Sumi Note“ tvog računa, tražeći samo dozvole potrebne za taj folder. Pristupni kod koji izda usluga ostaje samo na ovom uređaju. Vezu možeš prekinuti u bilo kojem trenutku u Postavkama, a pristup možeš opozvati i u postavkama svog računa. Datoteke u oblaku obrađuje pružalac usluge prema vlastitoj obavijesti o privatnosti, moguće izvan Evropske unije. Ako podijeliš bilješku putem Google Drivea, email adresa koju upišeš ide Googleu, koji šalje pozivnicu i toj osobi daje pristup datoteci bilješke i njenim prilozima; s «Link samo za čitanje» bilo ko s linkom može čitati bilješku dok ne ukloniš link. «Pošalji kopiju» koristi meni za dijeljenje tvog uređaja."
     ],
     [
       "h",
