@@ -205,6 +205,43 @@ export function setupEditor({ t, onClose }) {
     }
     requestAnimationFrame(() => { const n = caretLi(); if (n && n !== li) n.dataset.checked = "false"; });
   });
+  // Rientro degli elenchi: Tab sposta la voce sotto quella di sopra, Maiusc+Tab la riporta su (anche negli elenchi con caselle).
+  // Fuori dagli elenchi Tab resta quello del browser (passa al controllo successivo), così la tastiera non resta bloccata.
+  const anyLi = () => { let n = getSelection()?.anchorNode; while (n && n !== body && n.nodeName !== "LI") n = n.parentNode; return n?.nodeName === "LI" ? n : null; };
+  const keepCaret = fn => { const s = getSelection(), a = s.anchorNode, o = s.anchorOffset; fn(); if (a?.isConnected) { const r = document.createRange(); r.setStart(a, Math.min(o, a.length ?? a.childNodes.length)); r.collapse(true); s.removeAllRanges(); s.addRange(r); } };
+  function indent(li) {
+    const prev = li.previousElementSibling;
+    if (!prev) return false;
+    let sub = [...prev.children].reverse().find(c => /^(UL|OL)$/.test(c.tagName));
+    if (!sub) { sub = document.createElement(li.parentElement.tagName); if (li.parentElement.className) sub.className = li.parentElement.className; prev.append(sub); }
+    keepCaret(() => sub.append(li));
+    return true;
+  }
+  function outdent(li) {
+    const list = li.parentElement, up = list.parentElement;
+    if (up?.tagName !== "LI") return false;
+    keepCaret(() => {
+      const rest = [];
+      for (let n = li.nextElementSibling; n; n = n.nextElementSibling) rest.push(n);
+      if (rest.length) {
+        let sub = [...li.children].reverse().find(c => /^(UL|OL)$/.test(c.tagName));
+        if (!sub) { sub = document.createElement(list.tagName); if (list.className) sub.className = list.className; li.append(sub); }
+        sub.append(...rest);
+      }
+      up.after(li);
+      if (!list.children.length) list.remove();
+    });
+    return true;
+  }
+  body.addEventListener("keydown", e => {
+    if (e.key !== "Tab" || e.ctrlKey || e.metaKey || e.altKey) return;
+    const li = anyLi();
+    if (!li) return;
+    // Tab dentro un elenco non porta via il cursore; Maiusc+Tab al primo livello sì (via d'uscita con la tastiera, WCAG 2.1.2).
+    const moved = e.shiftKey ? outdent(li) : indent(li);
+    if (moved || !e.shiftKey) e.preventDefault();
+    if (moved) { dirty = true; normalize(); }
+  });
   body.addEventListener("input", normalize);
   for (const el of [body, title, code, nbIn, tagsIn]) el.addEventListener("input", () => (dirty = true));
   dlg.addEventListener("click", e => { if (e.target.closest("[data-tool], .swatch, #edPin, #edArchive, #edBgDel, [data-mode], #mmOk, #mmDel")) dirty = true; }, true);

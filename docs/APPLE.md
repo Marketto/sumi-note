@@ -1,18 +1,13 @@
-# Comando rapido «Esporta in Sumi» (Note di Apple)
+# Note di Apple
 
-Note di Apple non ha un accesso per le app: si esportano le note con un Comando rapido e Sumi prende il file.
-Si crea una volta sull'iPhone (o Mac), si condivide come link iCloud e il link va nella variabile del repo
-`APPLE_SHORTCUT_URL` (`https://www.icloud.com/shortcuts/…`): la guida di Sumi mostra «Aggiungi il Comando rapido».
-Senza link, la guida spiega l'esportazione a mano.
+Verificato il 6/12/2026: Apple non offre un accesso alle Note per altre app (nessuna API, niente login o chiave; da iOS 9 le Note di iCloud non passano più da IMAP). Quindi si esportano i file e Sumi li importa.
 
-## Azioni (app Comandi rapidi)
-1. **Trova note** — nessun filtro (tutte le note).
-2. **Ripeti con ogni elemento** — su «Note».
-   1. **Crea HTML da RTF** (*Make HTML from Rich Text*) — input: «Elemento ripetuto».
-   2. **Imposta nome** — input: «HTML», nome: «Elemento ripetuto › Nome» + `.html`.
-3. **Fine ripetizione**.
-4. **Crea archivio** — formato `.zip`, nome `Note Sumi`, input: «Risultati della ripetizione».
-5. **Salva file** — chiedi dove salvare: disattivato, cartella *File › iCloud Drive* (o *Sul mio iPhone*).
+La guida nell'app sceglie da sola il dispositivo (`js/logic/device.js`), con i link per cambiarlo:
 
-Nome del comando: **Esporta in Sumi**. Poi *Condividi › Copia link iCloud* e incolla il link in `APPLE_SHORTCUT_URL`.
-Sumi riconosce lo zip (file `.html`, uno per nota; il titolo dal nome del file) con la logica già esistente (`js/logic/import/plain.js`).
+| Dispositivo | Come | Note |
+|---|---|---|
+| iPhone / iPad | Nota › Condividi › «Esporta come Markdown» › Salva in File; poi «Scegli il file» con tutti i file | Serve iOS 26; una nota alla volta |
+| Mac | App gratuita [Exporter](https://apps.apple.com/app/exporter/id1099120373) (macOS 10.15+): esporta tutto in Markdown in una cartella; Finder › Comprimi; si sceglie lo .zip | Le cartelle diventano taccuini. Va bene anche sui Mac vecchi (es. MacBook Air 2015 → al massimo macOS Monterey) |
+| Android / PC | Meglio da un dispositivo Apple; altrimenti icloud.com/notes: seleziona tutto, copia, incolla in una nota nuova | Una nota alla volta |
+
+Il Comando rapido «Esporta in Sumi» e la variabile `APPLE_SHORTCUT_URL` sono stati tolti (0.4.2): andava costruito a mano.

@@ -68,6 +68,25 @@ export async function setupSync({ db, onChange, say }) {
     }));
   }
 
+  // Nuovo dispositivo (2026-12-06 P7): «Ritrova le mie note» nel benvenuto → scegli il cloud, accesso, sincronizza.
+  function openRestore() {
+    const dlg = $("#restoreDlg"), ready = PROVIDERS.filter(p => p.ready());
+    $("#restoreList").replaceChildren(...ready.map(p => {
+      const b = Object.assign(document.createElement("button"), { type: "button", className: "btn soft" });
+      b.innerHTML = '<i class="ic ic-cloud" aria-hidden="true"></i>';
+      b.append(Object.assign(document.createElement("span"), { textContent: p.name }));
+      b.onclick = async () => {
+        if (!p.connected()) { try { await p.connect(); } catch { toast(t("sync.connectFail", { cloud: p.name })); return; } } // Dropbox lascia la pagina e torna qui
+        dlg.close(); say("syncOn", "wow"); toast(t("restore.going", { cloud: p.name })); sync.run();
+      };
+      return b;
+    }));
+    if (!ready.length) $("#restoreList").append(Object.assign(document.createElement("p"), { className: "muted small", textContent: t("sync.none") }));
+    $("#restoreFile").onclick = () => { dlg.close(); $("#importFile").click(); };
+    dlg.showModal();
+  }
+  $("#restoreBtn").onclick = openRestore;
+
   // Conflitti (P8): una finestra per nota, con le due versioni affiancate.
   const queue = [];
   let showing = false;

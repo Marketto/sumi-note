@@ -27,5 +27,8 @@
 - [x] Ponte Evernote (`worker/`) rifatto come semplice inoltro per l'accesso MCP ufficiale (nessun segreto Evernote). Servono solo i segreti Cloudflare e la variabile EVERNOTE_PROXY_URL (docs/EVERNOTE.md).
 - [x] Client Evernote MCP (provato con un Evernote simulato: registrazione, accesso, SSE, ricerca a pagine, note e allegati) e guide per servizio (P2 + P3). Da provare con un account vero: gli schemi reali degli strumenti si vedono solo lì.
 - [ ] Privacy: ponte Evernote in 42 lingue prima di attivare l'import diretto.
-- [x] Keep da Drive (Google Picker) e guida Apple. Servono le variabili GOOGLE_API_KEY e APPLE_SHORTCUT_URL (docs/CLOUD.md, docs/APPLE.md).
+- [x] Keep da Drive (Google Picker) e guida Apple. Serve la variabile GOOGLE_API_KEY (docs/CLOUD.md).
+- [x] Guida Apple per dispositivo (iPhone/iPad, Mac con Exporter, Android/PC con iCloud) e «Ritrova le mie note» (0.4.2). Comando rapido tolto: la variabile APPLE_SHORTCUT_URL non serve più.
+- [x] Tab / Maiusc+Tab negli elenchi (0.4.2).
+- [ ] In attesa di scelta (docs/proposte/2026-12-06-nome-tabelle.html): nome SeppyNote + indirizzo nuovo, rientro dal telefono, tabelle.
 - [x] Keep veloce con «Copia in Documenti Google» e condivisione da Android (0.2.1). Da verificare con un documento vero come Google separa le note (titoli? linee?): se si dividono male, sistemare `keep-doc.js`.

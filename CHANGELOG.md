@@ -2,6 +2,11 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.4.2
+- Nuovo dispositivo: nel benvenuto c'è «Ritrova le mie note» per ricollegare Dropbox o Google Drive (o aprire un file di backup).
+- Note di Apple: la guida cambia in base al dispositivo. iPhone/iPad con «Esporta come Markdown» (iOS 26), Mac anche vecchi con l'app gratuita Exporter (da macOS 10.15), Android o PC con iCloud Note. Tolto il Comando rapido.
+- Elenchi: Tab sposta la voce più dentro, Maiusc+Tab la riporta fuori (anche negli elenchi con caselle).
+
 ## 0.4.1
 - Link in sola lettura anche con Dropbox (se Google Drive non è collegato). Serve ricollegare Dropbox una volta.
 - Privacy aggiornata: con Dropbox il file del link passa dal piccolo servizio su Cloudflare.

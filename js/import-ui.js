@@ -2,7 +2,7 @@
 //   Evernote: «Collega Evernote» (ponte worker/), poi resta collegato e «Importa le novità» prende solo le note cambiate.
 //   Google Keep (scelta A, 2026-12-04): modo veloce «Copia in Documenti Google» → «Prendi da Google Drive»;
 //     per portare anche etichette e allegati, Takeout (consegna in Drive); da Android, «Invia» → Sumi Note (share_target).
-//   Note di Apple: Comando rapido «Esporta in Sumi» → file in File → scegli il file.
+//   Note di Apple (2026-12-06 P8): guida per dispositivo — iPhone/iPad «Esporta come Markdown», Mac con Exporter (zip), altri da iCloud.
 // Sempre: «oppure scegli un file dal telefono». Prima di salvare, l'anteprima per provenienza e taccuino (P4).
 import { t, lang } from "./i18n.js";
 import { toast } from "./ui.js";
@@ -11,6 +11,7 @@ import { groups, pickGroups } from "./logic/import/preview.js";
 import { dedupe } from "./logic/note.js";
 import { evernote } from "./import/evernote.js";
 import { drivePickerReady, pickKeepFromDrive } from "./import/drive-picker.js";
+import { appleRoute } from "./logic/device.js";
 import { parseKeepDoc, noteFromShare } from "./logic/import/keep-doc.js";
 
 const $ = s => document.querySelector(s);
@@ -18,6 +19,8 @@ const ACCEPT = { evernote: ".enex,.xml,.zip", keep: ".zip,.json", apple: ".md,.m
 const ALL = ".enex,.xml,.zip,.json,.md,.markdown,.txt,.html,.htm";
 const SOURCE = { evernote: "Evernote", keep: "Google Keep" };
 const SOURCES = { evernote: 1, keep: 1, apple: 1 };
+const EXPORTER = "https://apps.apple.com/app/exporter/id1099120373"; // gratis, macOS 10.15+ (verificato 6/12)
+const ICLOUD_NOTES = "https://www.icloud.com/notes";
 const TAKEOUT_KEEP = "https://takeout.google.com/settings/takeout/custom/keep";
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter(Boolean)); return e; };
 const day = ms => new Date(ms).toLocaleDateString(document.documentElement.lang || undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
@@ -45,7 +48,7 @@ export function setupImport({ existing, save, remove = async () => {}, say, trac
   // ---- Guida per servizio (P2) ----
   function openGuide(svc, { autoStart = false } = {}) {
     const steps = [], acts = [];
-    let title = t("imp.apple"), state = "", alt = svc;
+    let title = t("imp.apple"), state = "", alt = svc, appleSwitch = "";
     const btn = (text, onclick, soft = false) => el("button", { type: "button", className: soft ? "btn soft" : "btn", textContent: text, onclick });
     const link = (text, href) => el("a", { className: "btn soft", href, target: "_blank", rel: "noopener", textContent: text });
     if (svc === "evernote") {
@@ -79,11 +82,15 @@ export function setupImport({ existing, save, remove = async () => {}, say, trac
       if (drivePickerReady()) acts.push(btn(t("imp.keep.fromDrive"), () => fromDrive("keep-takeout")));
       else { acts.push(btn(t("imp.pickFile"), () => { guide.close(); pickFiles("keep"); })); alt = ""; }
       alt = drivePickerReady() ? "keep" : "";
-    } else if (svc === "apple") {
-      const s1 = el("li", {}, t(CONFIG.appleShortcutUrl ? "imp.apple.step1" : "imp.apple.step1x"));
-      if (CONFIG.appleShortcutUrl) s1.append(el("br"), link(t("imp.apple.addShortcut"), CONFIG.appleShortcutUrl));
-      steps.push(s1, t("imp.apple.step2"), t("imp.apple.step3"));
-      acts.push(btn(t("imp.pickFile"), () => { guide.close(); pickFiles("apple"); }));
+    } else if (svc === "apple" || svc.startsWith("apple-")) {
+      // Guida per il dispositivo (P8 + migliorie): iPhone/iPad con «Esporta come Markdown», Mac con Exporter, altri con iCloud.
+      const route = svc.split("-")[1] || appleRoute(navigator.userAgent, navigator.maxTouchPoints || 0);
+      title = `${t("imp.apple")} · ${t(`imp.apple.${route}`)}`;
+      if (route === "ios") steps.push(t("imp.apple.ios1"), t("imp.apple.ios2"), t("imp.apple.ios3"));
+      else if (route === "mac") steps.push(el("li", {}, t("imp.apple.mac1"), el("br"), link(t("imp.apple.macLink"), EXPORTER)), t("imp.apple.mac2"), t("imp.apple.mac3"), t("imp.apple.mac4"));
+      else steps.push(t("imp.apple.other1"), el("li", {}, t("imp.apple.other2"), el("br"), link(t("imp.apple.icloud"), ICLOUD_NOTES)));
+      acts.push(btn(t("imp.pickFile"), () => { guide.close(); pickFiles("apple"); }, route === "other"));
+      appleSwitch = route;
       alt = "";
     }
     $("#guideT").textContent = title;
@@ -92,7 +99,9 @@ export function setupImport({ existing, save, remove = async () => {}, say, trac
     $("#guideSteps").hidden = !steps.length;
     $("#guideProg").textContent = "";
     $("#guideActs").replaceChildren(...acts);
-    $("#guideAlt").replaceChildren(...(alt ? [t("welcome.or") + " ", el("button", { type: "button", className: "link", textContent: t("imp.fromPhone"), onclick: () => { guide.close(); pickFiles(alt); } })] : []),
+    $("#guideAlt").replaceChildren(...(appleSwitch ? [t("imp.apple.for") + " ", ...["ios", "mac", "other"].filter(r => r !== appleSwitch)
+        .flatMap((r, k) => [k ? " · " : "", el("button", { type: "button", className: "link", textContent: t(`imp.apple.${r}`), onclick: () => openGuide(`apple-${r}`) })])] : []),
+      ...(alt ? [t("welcome.or") + " ", el("button", { type: "button", className: "link", textContent: t("imp.fromPhone"), onclick: () => { guide.close(); pickFiles(alt); } })] : []),
       ...(svc === "keep" ? [el("br"), t("imp.kd.share")] : []),
       ...(svc.startsWith("keep") && drivePickerReady() ? [el("br"), el("button", { type: "button", className: "link", textContent: t("imp.drive.switch"), onclick: () => fromDrive(svc, { choose: true }) })] : []));
     if (!guide.open) guide.showModal();

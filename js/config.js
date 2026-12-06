@@ -19,6 +19,5 @@ export const CONFIG = {
   // Indirizzo del ponte per Evernote (worker/, docs/EVERNOTE.md): variabile del repo EVERNOTE_PROXY_URL.
   "evernoteProxy": "",
   // Chiave API di Google per il selettore di Drive (Takeout di Keep): variabile GOOGLE_API_KEY. Comando rapido per Note di Apple: APPLE_SHORTCUT_URL.
-  "googleApiKey": "",
-  "appleShortcutUrl": ""
+  "googleApiKey": ""
 };

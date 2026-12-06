@@ -43,6 +43,9 @@
 
   <section class="card" id="welcome" hidden>
     <h2 data-i18n="welcome.title"></h2>
+    <p class="muted small" data-i18n="welcome.restoreHint"></p>
+    <div class="btns start"><button class="btn" type="button" id="restoreBtn" aria-haspopup="dialog"><i class="ic ic-cloud" aria-hidden="true"></i><span data-i18n="welcome.restore"></span></button></div>
+    <p class="muted small" data-i18n="welcome.import"></p>
     <div class="src" role="group" data-i18n-aria="imp.from">
       <button class="btn soft" type="button" data-svc="evernote"><i class="ic ic-upload" aria-hidden="true"></i><span>Evernote</span><small data-svc-state="evernote"></small></button>
       <button class="btn soft" type="button" data-svc="keep"><i class="ic ic-upload" aria-hidden="true"></i><span>Google Keep</span></button>
@@ -125,6 +128,15 @@
     </div>
     <p class="muted small"><span data-i18n="welcome.or"></span> <button class="link" type="button" data-src="any" data-i18n="imp.fromPhone"></button></p>
     <p class="muted small"><button class="link" type="button" id="impRemove" data-i18n="imp.rm.link"></button></p>
+  </form>
+</dialog>
+
+<dialog id="restoreDlg" aria-labelledby="restoreT">
+  <form method="dialog" class="sheet">
+    <div class="sheet-head"><h2 id="restoreT" data-i18n="welcome.restore"></h2><button class="icon-btn" value="close" data-i18n-aria="ui.close"><i class="ic ic-close" aria-hidden="true"></i></button></div>
+    <p class="muted" data-i18n="restore.p"></p>
+    <div class="src" id="restoreList"></div>
+    <p class="muted small"><span data-i18n="welcome.or"></span> <button class="link" type="button" id="restoreFile" data-i18n="restore.file"></button></p>
   </form>
 </dialog>
 

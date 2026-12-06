@@ -7,6 +7,7 @@ import { reducedMotion } from "./ui.js";
 export const STEPS = [
   { id: "welcome", v: "0.1.0" },
   { id: "mascot", v: "0.1.0", sel: "#mascot" },
+  { id: "restore", v: "0.4.2", sel: "#restoreBtn" },
   { id: "import", v: "0.2.0", sel: "#welcome .src" },
   { id: "notes", v: "0.3.0", sel: "#notesCard" },
   { id: "menu", v: "0.3.2", sel: "#menuBtn" },
