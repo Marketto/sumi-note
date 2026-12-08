@@ -2,6 +2,9 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.4.4
+- Icona sui telefoni che la ritagliano a cerchio: mascotte e oggetto interi, con margine.
+
 ## 0.4.3
 - Icona nuova sul modello di Ottoteca: mascotte centrata sugli occhi, rifinita (contorno, ombre, lucido), gradiente pastello.
 
