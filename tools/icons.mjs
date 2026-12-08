@@ -11,6 +11,11 @@ const inner = mascotSVG({ size: 120 }).replace(/<svg[^>]*>|<\/svg>/g, "");
 const icon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" rx="28" fill="${bg}"/><g transform="translate(9 7) scale(.85)">${inner}</g></svg>`;
 const maskable = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" fill="${bg}"/><g transform="translate(18 16) scale(.7)">${inner}</g></svg>`;
 fs.mkdirSync("icons", { recursive: true });
+// Icona disegnata con app-forge (R04, proposte del 2026-12-08, modello Ottoteca): se c'è, questo strumento non la tocca.
+if (fs.existsSync("icons/icon.svg") && fs.readFileSync("icons/icon.svg", "utf8").includes("data-app-forge=")) {
+  console.log("icone di app-forge: non rigenerate (per rifarle: proposte in app-forge, skill mascotte-e-icone)");
+  process.exit(0);
+}
 fs.writeFileSync("icons/icon.svg", icon);
 
 const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});

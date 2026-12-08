@@ -2,6 +2,9 @@
 
 Una voce per versione, la più recente in alto. Ogni funzione visibile ha anche un passo nel wizard (`js/tour.js`).
 
+## 0.4.3
+- Icona nuova sul modello di Ottoteca: mascotte centrata sugli occhi, rifinita (contorno, ombre, lucido), gradiente pastello.
+
 ## 0.4.2
 - Nuovo dispositivo: nel benvenuto c'è «Ritrova le mie note» per ricollegare Dropbox o Google Drive (o aprire un file di backup).
 - Note di Apple: la guida cambia in base al dispositivo. iPhone/iPad con «Esporta come Markdown» (iOS 26), Mac anche vecchi con l'app gratuita Exporter (da macOS 10.15), Android o PC con iCloud Note. Tolto il Comando rapido.
