@@ -6,7 +6,7 @@ Creata con [app-forge](https://github.com/Marketto/app-forge).
 
 ## Regole
 **Verifica, non indovinare**: niente ipotesi presentate come cause o fatti; prima si controlla (codice, test, browser, documentazione, prova), altrimenti si dice «non verificato» e si chiede il dato che manca.
-**Regole comuni R01–R20: `.claude/skills/regole-app/SKILL.md` — leggile prima di ogni modifica.** Le regole scritte qui sotto vincono su quelle comuni.
+**Regole comuni: skill `regole-app` del plugin app-forge — leggile prima di ogni modifica.** Le regole scritte qui sotto vincono su quelle comuni.
 Specifiche di quest'app:
 1. Scelte fatte alla creazione (mascotte, musica, cloud, statistiche) in `js/config.js`: cambiale lì.
 2. Prima i requisiti (`docs/REQUISITI.md`), poi il codice. Lavoro in sospeso in `docs/TODO.md`.
@@ -25,7 +25,7 @@ Specifiche di quest'app:
 | revisione completa | `revisione` (plugin app-forge) | `revisore` | opus · high |
 | richiesta ambigua | — | `router` | haiku · low |
 
-Skill in `.claude/skills/<nome>/SKILL.md`, agenti in `.claude/agents/<nome>.md`. Agenti diversi da Claude Code: leggi quei file e seguili (ignora `model`/`effort`).
+Skill e agenti arrivano dal plugin app-forge (attivo da `.claude/settings.json`, prefisso `app-forge:`). Agenti diversi da Claude Code: leggi `https://raw.githubusercontent.com/Marketto/app-forge/main/.claude/skills/<nome>/SKILL.md` (agenti: `.claude/agents/<nome>.md`) e seguilo, ignorando `model`/`effort`.
 Una riga o un controllo noto: fallo direttamente.
 
 ## Mappa

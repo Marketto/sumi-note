@@ -4,7 +4,7 @@
   "type": "module",
   "description": "Note con sync su Dropbox, Google Drive e OneDrive; import da Keep e Note di Apple",
   "scripts": {
-    "test": "node --test tests/*.test.mjs && node tools/i18n-check.mjs && node tools/legal-check.mjs && node tools/privacy-check.mjs",
+    "test": "node --test --test-reporter=./tools/test-reporter.mjs tests/*.test.mjs && node tools/i18n-check.mjs && node tools/legal-check.mjs && node tools/privacy-check.mjs",
     "check": "node tools/i18n-check.mjs --tutte && node tools/legal-check.mjs --tutte && npm run ui",
     "ui": "node tools/ui-audit.mjs",
     "icons": "node tools/icons.mjs",
